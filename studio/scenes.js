@@ -492,6 +492,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "gold") extra = goldArt(svg, 1400, 540);
   if (v.art === "chip") extra = chipArt(svg, 1400, 520);
   if (v.art === "shop") extra = shopArt(svg, 1400, 520);
+  if (v.art === "cart") extra = cartArt(svg, 1400, 520);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -863,3 +864,54 @@ function shopArt(svg, ox, oy) {
     const b = E.back((ts - 1.4) / 0.5); sign.setAttribute("opacity", E.clamp(b * 2)); sign.setAttribute("transform", `translate(${ox + 10},${oy + 20}) rotate(${-6 * E.clamp(b)}) scale(${0.6 + 0.4 * E.clamp(b)})`);
   } };
 }
+
+// ---------------------------------------------------------------- added 2026-11-29 (japan-gdp): cart art + share (waffle) component
+function cartArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 210, rx: 330, ry: 50, fill: "#000", opacity: .07 }, g);
+  const cart = E.el("g", {}, g);                                                    // shopping cart
+  E.el("path", { d: `M${ox - 330},${oy - 190} L${ox - 250},${oy - 190} L${ox - 170},${oy + 110} L${ox + 210},${oy + 110}`, fill: "none", stroke: "#1A365D", "stroke-width": 14, "stroke-linecap": "round", "stroke-linejoin": "round" }, cart);
+  E.el("path", { d: `M${ox - 235},${oy - 130} L${ox + 270},${oy - 130} L${ox + 220},${oy + 50} L${ox - 185},${oy + 50} Z`, fill: "#FFFFFF", stroke: "#1A365D", "stroke-width": 8, "stroke-linejoin": "round" }, cart);
+  for (let k = 1; k < 5; k++) E.el("line", { x1: ox - 235 + k * 101, y1: oy - 130, x2: ox - 185 + k * 81, y2: oy + 50, stroke: "#C8CCD4", "stroke-width": 4 }, cart);
+  E.el("circle", { cx: ox - 130, cy: oy + 170, r: 30, fill: "#1A365D" }, cart);
+  E.el("circle", { cx: ox + 170, cy: oy + 170, r: 30, fill: "#1A365D" }, cart);
+  const goods = E.el("g", {}, g);                                                   // a few goods, half empty
+  E.el("rect", { x: ox - 170, y: oy - 230, width: 110, height: 130, rx: 10, fill: "#FFAA3C" }, goods);
+  E.el("rect", { x: ox - 40, y: oy - 190, width: 120, height: 90, rx: 10, fill: "#2E9E6B" }, goods);
+  const tagg = E.el("g", {}, g);                                                    // price tag
+  E.el("polygon", { points: "0,0 150,0 190,45 150,90 0,90", fill: "#DE4A28" }, tagg);
+  E.el("circle", { cx: 160, cy: 45, r: 9, fill: "#FFFFFF" }, tagg);
+  const tt = E.el("text", { x: 72, y: 62, "text-anchor": "middle", "font-size": 50, "font-weight": 900, fill: "#FFFFFF", "font-family": "Inter" }, tagg); tt.textContent = "¥↑";
+  const arrow = E.el("g", {}, g);                                                   // spending going down
+  E.el("rect", { x: -18, y: -110, width: 36, height: 120, fill: "#DE4A28" }, arrow);
+  E.el("polygon", { points: "-56,0 0,80 56,0", fill: "#DE4A28" }, arrow);
+  return { update(ts) {
+    const p = E.back((ts - 0.2) / 0.6); cart.setAttribute("opacity", E.clamp(p * 2)); cart.setAttribute("transform", `translate(0,${(1 - E.clamp(p)) * 40})`);
+    const b = E.back((ts - 0.5) / 0.6); goods.setAttribute("opacity", E.clamp(b * 2)); goods.setAttribute("transform", `translate(0,${(1 - E.clamp(b)) * -40})`);
+    const t = E.back((ts - 0.9) / 0.5); tagg.setAttribute("opacity", E.clamp(t * 2)); tagg.setAttribute("transform", `translate(${ox + 60},${oy - 300}) rotate(${-8 * E.clamp(t)})`);
+    const q = E.easeIO((ts - 1.3) / 0.9); arrow.setAttribute("opacity", E.clamp(q * 3));
+    arrow.setAttribute("transform", `translate(${ox + 330},${oy - 160 + q * 110})`);
+  } };
+}
+
+// share: a 10x10 waffle; pct squares fill in red. {title, title_jp, pct, label, jp, note, at:[beat index when filling starts]}
+SCENES.share = (root, v) => {
+  const svg = stageSvg(root);
+  const head = header(root, v);
+  const X0 = 330, Y0 = 280, S = 44, G = 6, cells = [];
+  for (let i = 0; i < 100; i++) {
+    const r = 9 - Math.floor(i / 10), c = i % 10;                                   // fill from the bottom row up
+    cells.push(E.el("rect", { x: X0 + c * (S + G), y: Y0 + r * (S + G), width: S, height: S, rx: 7, fill: "#DADDE3" }, svg));
+  }
+  const side = div(root, "left:960px;top:330px;width:720px", `<div style="font:900 170px Inter;color:#DE4A28;line-height:1" class="shareNum"></div>
+    <div style="font:800 50px Inter;margin-top:10px">${v.label || ""}</div><div class="jpS" style="font-size:32px;margin-top:8px">${v.jp || ""}</div>
+    <div class="src" style="margin-top:26px">${v.note || ""}</div>`);
+  const numEl = side.querySelector(".shareNum");
+  return { update(ts, { cues }) {
+    if (head) head.style.opacity = E.ease(ts / 0.4);
+    const t0 = showAt(v, 0, cues, Math.min(1, cues.length - 1)), p = E.easeIO((ts - t0 - 0.2) / 1.6), lit = (v.pct || 0) * p;
+    cells.forEach((c, i) => { c.setAttribute("opacity", E.ease((ts - 0.1 - i * 0.004) / 0.3)); c.setAttribute("fill", i < lit ? "#DE4A28" : "#DADDE3"); });
+    side.style.opacity = ts > t0 ? E.ease((ts - t0) / 0.4) : 0;
+    numEl.textContent = `${Math.round(lit)}%`;
+  } };
+};

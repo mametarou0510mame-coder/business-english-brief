@@ -1,0 +1,90 @@
+{
+ "title": "Japan GDP (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'>日本経済が<br><b>縮んだ</b>。英語で?</div><div class='e'>contract</div>"
+ },
+ "scenes": [
+  {
+   "id": "cart",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Japan's real GDP, Jul–Sep 2026 (annualised)",
+    "value": -0.1,
+    "decimals": 1,
+    "suffix": "%",
+    "tag": "First fall in a year",
+    "sub": "日本の実質GDP(2026年7〜9月期・年率)",
+    "src": "Source: Cabinet Office (via Reuters)",
+    "art": "cart",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "Japan's economy got a little smaller this summer.",
+     "jp": "日本経済は、この夏、少しだけ縮みました。",
+     "hl": [
+      "a little smaller",
+      "少しだけ縮み"
+     ]
+    },
+    {
+     "en": "Real GDP fell 0.1 percent at an annual rate.",
+     "jp": "実質GDPは年率0.1%のマイナス。",
+     "hl": [
+      "fell 0.1 percent",
+      "0.1%のマイナス"
+     ]
+    },
+    {
+     "en": "People spent less as prices stayed high.",
+     "jp": "物価高で、人々が買い物を控えました。",
+     "hl": [
+      "spent less",
+      "買い物を控え"
+     ]
+    },
+    {
+     "en": "In English, we say the economy contracted.",
+     "jp": "英語では「the economy contracted」と言います。",
+     "hl": [
+      "contracted",
+      "縮小した"
+     ]
+    },
+    {
+     "en": "At work: The market contracted last year, so we need new customers.",
+     "jp": "仕事なら「市場が縮小したので、新規顧客が必要」。",
+     "hl": [
+      "contracted",
+      "縮小した"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "The market contracted.",
+    "jp": "市場が縮小しました",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Why did shoppers hold back? Watch the full video.",
+     "jp": "なぜ消費が冷えたのか。くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}
