@@ -1,0 +1,91 @@
+{
+ "title": "AI Shopping (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'>売上を<b>押し上げる</b>。<br>英語で?</div><div class='e'>drive</div>"
+ },
+ "scenes": [
+  {
+   "id": "phone",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "U.S. Black Friday online sales, 2026",
+    "value": 13.1,
+    "decimals": 1,
+    "prefix": "$",
+    "suffix": "B",
+    "tag": "+11% · a record",
+    "sub": "米ブラックフライデーのネット売上",
+    "src": "Source: Adobe Analytics (via Techstrong.ai)",
+    "art": "phone",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "This Black Friday, Americans spent a record 13.1 billion dollars online.",
+     "jp": "今年のブラックフライデー、アメリカのネット売上は過去最高の131億ドル。",
+     "hl": [
+      "a record",
+      "過去最高"
+     ]
+    },
+    {
+     "en": "Visits from AI shopping tools doubled.",
+     "jp": "AIの買い物ツールからの訪問は2倍に。",
+     "hl": [
+      "doubled",
+      "2倍"
+     ]
+    },
+    {
+     "en": "Shoppers ask AI first, then buy.",
+     "jp": "まずAIに聞いて、それから買うのです。",
+     "hl": [
+      "ask AI first",
+      "まずAIに聞いて"
+     ]
+    },
+    {
+     "en": "In English, we say AI is driving online sales.",
+     "jp": "英語では「AI is driving online sales」と言います。",
+     "hl": [
+      "driving",
+      "押し上げて"
+     ]
+    },
+    {
+     "en": "At work: Our new app is driving more online orders.",
+     "jp": "仕事なら「新しいアプリがネット注文を押し上げている」。",
+     "hl": [
+      "driving",
+      "押し上げて"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "AI is driving sales.",
+    "jp": "AIが売上を押し上げている",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "What does this mean for Japan? Watch the full video.",
+     "jp": "日本への意味は? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0} #t{position:relative;width:1280px;height:720px;overflow:hidden;background:#F7F5F0;font-family:Inter,"Noto Sans CJK JP",sans-serif;
+background-image:linear-gradient(#ECE8E0 1px,transparent 1px),linear-gradient(90deg,#ECE8E0 1px,transparent 1px);background-size:48px 48px}
+.a{position:absolute}
+.l1{left:56px;top:70px;font:900 118px "Noto Sans CJK JP";color:#1C1C1E;line-height:1.05;letter-spacing:-.02em}
+.l1 b{color:#DE4A28}
+.num{left:60px;top:345px;font:900 104px Inter;color:#DE4A28;letter-spacing:-.03em}
+.sub{left:64px;top:470px;font:700 34px "Noto Sans CJK JP";color:#606068}
+.pill{left:60px;top:560px;background:#1A365D;color:#fff;font:800 46px Inter;border-radius:44px;padding:10px 34px}
+.logo{left:40px;top:24px;display:flex;gap:10px;align-items:center;font:700 22px Inter;color:#1C1C1E}
+.logo i{width:34px;height:34px;border-radius:8px;background:#DE4A28;color:#fff;display:grid;place-items:center;font:900 22px Inter;font-style:normal}
+.tag{right:36px;top:26px;background:#DE4A28;color:#fff;font:900 30px "Noto Sans CJK JP";border-radius:12px;padding:6px 18px;transform:rotate(3deg)}
+</style></head><body><div id="t">
+<svg class="a" style="left:0;top:0" width="1280" height="720" id="s"></svg>
+<div class="a logo"><i>B</i>Business English Brief</div>
+<div class="a l1">AIが<br><b>買い物</b>を変える</div>
+<div class="a num">$13.1B</div>
+<div class="a sub">米ブラックフライデーのネット売上(過去最高)</div>
+<div class="a pill">drive sales</div>
+<div class="a tag">英語で学ぶ世界経済</div>
+</div>
+<script>
+const s=document.getElementById('s'),ns='http://www.w3.org/2000/svg';
+function el(t,a,p){const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);(p||s).appendChild(n);return n}
+const ox=1065,oy=400;
+el('ellipse',{cx:ox,cy:oy+250,rx:230,ry:36,fill:'#000',opacity:.07});
+el('rect',{x:ox-140,y:oy-250,width:250,height:460,rx:38,fill:'#1A365D'});
+el('rect',{x:ox-125,y:oy-225,width:220,height:410,rx:24,fill:'#FFFFFF'});
+el('rect',{x:ox-55,y:oy-200,width:140,height:48,rx:16,fill:'#DADDE3'});
+const q=el('text',{x:ox+15,y:oy-168,'text-anchor':'middle','font-size':23,'font-weight':800,fill:'#1C1C1E','font-family':'Inter'});q.textContent='Best deal?';
+el('rect',{x:ox-112,y:oy-135,width:170,height:100,rx:16,fill:'#FFF1E8',stroke:'#DE4A28','stroke-width':3});
+const X=ox-88,Y=oy-85;el('polygon',{points:`${X},${Y-24} ${X+7},${Y-7} ${X+24},${Y} ${X+7},${Y+7} ${X},${Y+24} ${X-7},${Y+7} ${X-24},${Y} ${X-7},${Y-7}`,fill:'#DE4A28'});
+for(let k=0;k<3;k++)el('rect',{x:ox-55,y:oy-115+k*25,width:95-k*25,height:12,rx:6,fill:'#F0B8A4'});
+el('rect',{x:ox-112,y:oy-15,width:195,height:125,rx:16,fill:'#F7F5F0',stroke:'#C8CCD4','stroke-width':3});
+el('rect',{x:ox-98,y:oy,width:66,height:66,rx:10,fill:'#FFAA3C'});
+const p=el('text',{x:ox-20,y:oy+50,'font-size':30,'font-weight':900,fill:'#DE4A28','font-family':'Inter'});p.textContent='−30%';
+el('rect',{x:ox-98,y:oy+76,width:165,height:24,rx:12,fill:'#1A365D'});
+const g=el('g',{transform:`translate(${ox+135},${oy+130}) rotate(8) scale(.85)`});
+el('path',{d:'M-34,-52 Q-34,-95 0,-95 Q34,-95 34,-52',fill:'none',stroke:'#1C1C1E','stroke-width':8},g);
+el('rect',{x:-68,y:-60,width:136,height:145,rx:12,fill:'#DE4A28'},g);
+const d=el('text',{x:0,y:35,'text-anchor':'middle','font-size':50,'font-weight':900,fill:'#FFFFFF','font-family':'Inter'},g);d.textContent='$';
+</script></body></html>

@@ -493,6 +493,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "chip") extra = chipArt(svg, 1400, 520);
   if (v.art === "shop") extra = shopArt(svg, 1400, 520);
   if (v.art === "cart") extra = cartArt(svg, 1400, 520);
+  if (v.art === "phone") extra = phoneArt(svg, 1400, 500);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -915,3 +916,38 @@ SCENES.share = (root, v) => {
     numEl.textContent = `${Math.round(lit)}%`;
   } };
 };
+
+// ---------------------------------------------------------------- added 2026-11-30 (ai-shopping): phone art (AI chat on a smartphone + shopping bag)
+function phoneArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 230, rx: 320, ry: 46, fill: "#000", opacity: .07 }, g);
+  const phone = E.el("g", {}, g);
+  E.el("rect", { x: ox - 170, y: oy - 300, width: 300, height: 520, rx: 44, fill: "#1A365D" }, phone);
+  E.el("rect", { x: ox - 152, y: oy - 270, width: 264, height: 460, rx: 28, fill: "#FFFFFF" }, phone);
+  E.el("rect", { x: ox - 60, y: oy - 290, width: 80, height: 10, rx: 5, fill: "#0F2440" }, phone);
+  const b1 = E.el("g", {}, phone);                                                   // user bubble
+  E.el("rect", { x: ox - 70, y: oy - 240, width: 160, height: 56, rx: 18, fill: "#DADDE3" }, b1);
+  const q = E.el("text", { x: ox + 10, y: oy - 202, "text-anchor": "middle", "font-size": 26, "font-weight": 800, fill: "#1C1C1E", "font-family": "Inter" }, b1); q.textContent = "Best deal?";
+  const b2 = E.el("g", {}, phone);                                                   // AI bubble with sparkle
+  E.el("rect", { x: ox - 136, y: oy - 160, width: 200, height: 120, rx: 18, fill: "#FFF1E8", stroke: "#DE4A28", "stroke-width": 3 }, b2);
+  E.el("polygon", { points: `${ox - 110},${oy - 135} ${ox - 102},${oy - 115} ${ox - 82},${oy - 107} ${ox - 102},${oy - 99} ${ox - 110},${oy - 79} ${ox - 118},${oy - 99} ${ox - 138},${oy - 107} ${ox - 118},${oy - 115}`, fill: "#DE4A28" }, b2);
+  for (let k = 0; k < 3; k++) E.el("rect", { x: ox - 76, y: oy - 138 + k * 30, width: 120 - k * 30, height: 14, rx: 7, fill: "#F0B8A4" }, b2);
+  const card = E.el("g", {}, phone);                                                 // product card with price
+  E.el("rect", { x: ox - 136, y: oy - 20, width: 232, height: 150, rx: 18, fill: "#F7F5F0", stroke: "#C8CCD4", "stroke-width": 3 }, card);
+  E.el("rect", { x: ox - 120, y: oy - 4, width: 80, height: 80, rx: 12, fill: "#FFAA3C" }, card);
+  E.el("rect", { x: ox - 26, y: oy + 6, width: 104, height: 14, rx: 7, fill: "#C8CCD4" }, card);
+  const pr = E.el("text", { x: ox - 26, y: oy + 64, "font-size": 34, "font-weight": 900, fill: "#DE4A28", "font-family": "Inter" }, card); pr.textContent = "−30%";
+  E.el("rect", { x: ox - 120, y: oy + 92, width: 200, height: 28, rx: 14, fill: "#1A365D" }, card);
+  const bag = E.el("g", {}, g);                                                      // shopping bag
+  E.el("path", { d: "M-40,-60 Q-40,-110 0,-110 Q40,-110 40,-60", fill: "none", stroke: "#1C1C1E", "stroke-width": 9 }, bag);
+  E.el("rect", { x: -80, y: -70, width: 160, height: 170, rx: 14, fill: "#DE4A28" }, bag);
+  const bt = E.el("text", { x: 0, y: 40, "text-anchor": "middle", "font-size": 56, "font-weight": 900, fill: "#FFFFFF", "font-family": "Inter" }, bag); bt.textContent = "$";
+  return { update(ts) {
+    const p = E.back((ts - 0.2) / 0.6); phone.setAttribute("opacity", E.clamp(p * 2)); phone.setAttribute("transform", `translate(0,${(1 - E.clamp(p)) * 40})`);
+    b1.setAttribute("opacity", E.ease((ts - 0.7) / 0.3));
+    b2.setAttribute("opacity", E.ease((ts - 1.1) / 0.3));
+    card.setAttribute("opacity", E.ease((ts - 1.5) / 0.3));
+    const b = E.back((ts - 1.9) / 0.5); bag.setAttribute("opacity", E.clamp(b * 2));
+    bag.setAttribute("transform", `translate(${ox + 230},${oy + 110}) rotate(${8 * E.clamp(b)}) scale(${0.6 + 0.4 * E.clamp(b)})`);
+  } };
+}
