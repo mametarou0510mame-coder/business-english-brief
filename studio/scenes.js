@@ -494,6 +494,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "shop") extra = shopArt(svg, 1400, 520);
   if (v.art === "cart") extra = cartArt(svg, 1400, 520);
   if (v.art === "phone") extra = phoneArt(svg, 1400, 500);
+  if (v.art === "yen") extra = yenArt(svg, 1400, 560);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -949,5 +950,28 @@ function phoneArt(svg, ox, oy) {
     card.setAttribute("opacity", E.ease((ts - 1.5) / 0.3));
     const b = E.back((ts - 1.9) / 0.5); bag.setAttribute("opacity", E.clamp(b * 2));
     bag.setAttribute("transform", `translate(${ox + 230},${oy + 110}) rotate(${8 * E.clamp(b)}) scale(${0.6 + 0.4 * E.clamp(b)})`);
+  } };
+}
+
+// ---------------------------------------------------------------- added 2026-12-02 (weak-yen): seesaw, heavy $ coin down, ¥ coin up
+function yenArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 170, rx: 330, ry: 46, fill: "#000", opacity: .07 }, g);
+  const base = E.el("g", {}, g);
+  E.el("polygon", { points: `${ox - 70},${oy + 160} ${ox},${oy + 20} ${ox + 70},${oy + 160}`, fill: "#1A365D" }, base);
+  const beam = E.el("g", {}, g);
+  E.el("rect", { x: -300, y: -14, width: 600, height: 28, rx: 14, fill: "#2C4F80" }, beam);
+  const coin = (x, r, col, sym) => { const c = E.el("g", {}, beam);
+    E.el("circle", { cx: x, cy: -14 - r, r, fill: col }, c);
+    E.el("circle", { cx: x, cy: -14 - r, r: r - 14, fill: "none", stroke: "#FFFFFF", "stroke-width": 4, opacity: .6 }, c);
+    const t = E.el("text", { x, y: -14 - r + r * 0.36, "text-anchor": "middle", "font-size": r * 1.05, "font-weight": 900, fill: "#FFFFFF", "font-family": "Inter" }, c); t.textContent = sym; return c; };
+  const usd = coin(-215, 95, "#1A365D", "$");
+  const jpy = coin(225, 70, "#DE4A28", "¥");
+  return { update(ts) {
+    const p = E.back((ts - 0.2) / 0.6); base.setAttribute("opacity", E.clamp(p * 2));
+    beam.setAttribute("opacity", E.clamp(p * 2));
+    usd.setAttribute("opacity", E.ease((ts - 0.5) / 0.3)); jpy.setAttribute("opacity", E.ease((ts - 0.7) / 0.3));
+    const tilt = -16 * E.easeIO((ts - 1.0) / 1.0);
+    beam.setAttribute("transform", `translate(${ox},${oy + 20}) rotate(${tilt})`);
   } };
 }

@@ -1,0 +1,1035 @@
+{
+ "title": "The Weak Yen",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE WEAK YEN",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Yen per U.S. dollar, Nov 2026",
+    "value": 160,
+    "decimals": 0,
+    "prefix": "¥",
+    "tag": "3rd test of 160 this year",
+    "sub": "1ドル=160円。今年3回目",
+    "src": "Source: FXStreet (Nov 13, 2026)",
+    "art": "yen",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "One dollar now buys about 160 yen.",
+     "jp": "今、1ドルで約160円が買えます。",
+     "hl": [
+      "160 yen",
+      "160円"
+     ]
+    },
+    {
+     "en": "In November, the yen hit 160 per dollar for the third time this year.",
+     "jp": "11月、円は今年3回目の1ドル=160円をつけました。",
+     "hl": [
+      "the third time",
+      "3回目"
+     ]
+    },
+    {
+     "en": "In late July, it fell to almost 164, the weakest in about 40 years.",
+     "jp": "7月下旬には164円近くまで下がり、約40年ぶりの円安でした。",
+     "hl": [
+      "the weakest",
+      "約40年ぶり"
+     ]
+    },
+    {
+     "en": "Today: who wins and who loses from a weak yen.",
+     "jp": "今日は、円安で得をする人と損をする人を見ます。",
+     "hl": [
+      "who wins and who loses",
+      "得をする人と損をする人"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "chapter": "WHY IS THE YEN WEAK?",
+   "vis": {
+    "type": "map",
+    "title": "Policy interest rates, Nov 2026",
+    "title_jp": "日米の政策金利(2026年11月)",
+    "markers": [
+     {
+      "label": "Bank of Japan 1.25%",
+      "jp": "日本",
+      "lat": 35.7,
+      "lon": 139.7,
+      "color": "red",
+      "dx": -200,
+      "dy": 90
+     },
+     {
+      "label": "Fed 3.75–4%",
+      "jp": "米国",
+      "lat": 38.9,
+      "lon": -77.0,
+      "color": "navy"
+     }
+    ],
+    "arcs": [
+     [
+      0,
+      1
+     ]
+    ],
+    "at": [
+     1,
+     2
+    ],
+    "arc_at": [
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why is the yen so weak? A big reason is the interest rate gap.",
+     "jp": "なぜ円はこんなに弱いのか。大きな理由は金利差です。",
+     "hl": [
+      "interest rate gap",
+      "金利差"
+     ]
+    },
+    {
+     "en": "In Japan, the policy rate is 1.25 percent.",
+     "jp": "日本の政策金利は1.25%。",
+     "hl": [
+      "1.25 percent",
+      "1.25%"
+     ]
+    },
+    {
+     "en": "In the U.S., it's 3.75 to 4 percent.",
+     "jp": "アメリカは3.75〜4%です。",
+     "hl": [
+      "3.75 to 4 percent",
+      "3.75〜4%"
+     ]
+    },
+    {
+     "en": "Money tends to flow to where it earns more.",
+     "jp": "お金は、より多く稼げる所へ流れやすいのです。",
+     "hl": [
+      "earns more",
+      "より多く稼げる"
+     ]
+    },
+    {
+     "en": "So investors sell yen and buy dollars.",
+     "jp": "だから投資家は、円を売ってドルを買います。",
+     "hl": [
+      "sell yen",
+      "円を売って"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "chapter": "WHY EXPORTERS LIKE IT",
+   "vis": {
+    "type": "versus",
+    "title": "A $10,000 sale, counted in yen",
+    "title_jp": "1万ドルの売上を円にすると(ホンダの4〜9月平均レート:前年146円→今年159円)",
+    "left": {
+     "title": "At ¥146",
+     "jp": "1ドル=146円なら",
+     "value": "¥1.46M",
+     "color": "navy"
+    },
+    "right": {
+     "title": "At ¥159",
+     "jp": "1ドル=159円なら",
+     "value": "¥1.59M",
+     "color": "red"
+    },
+    "at": [
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Now, why do exporters like a weak yen?",
+     "jp": "では、なぜ輸出企業は円安を好むのでしょうか。",
+     "hl": [
+      "exporters",
+      "輸出企業"
+     ]
+    },
+    {
+     "en": "Say a Japanese company sells something in America for 10,000 dollars.",
+     "jp": "日本の会社がアメリカで1万ドルの物を売るとします。",
+     "hl": [
+      "10,000 dollars",
+      "1万ドル"
+     ]
+    },
+    {
+     "en": "At 146 yen per dollar, that's 1.46 million yen.",
+     "jp": "1ドル146円なら、146万円です。",
+     "hl": [
+      "1.46 million yen",
+      "146万円"
+     ]
+    },
+    {
+     "en": "At 159 yen, the same sale brings in 1.59 million yen.",
+     "jp": "159円なら、同じ売上が159万円になります。",
+     "hl": [
+      "1.59 million yen",
+      "159万円"
+     ]
+    },
+    {
+     "en": "Same product, same price, but more yen.",
+     "jp": "同じ商品、同じ値段なのに、円が増えるのです。",
+     "hl": [
+      "more yen",
+      "円が増える"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "winners",
+   "chapter": "THE WINNERS",
+   "vis": {
+    "type": "cards",
+    "title": "Exporters, results season Nov 2026",
+    "title_jp": "輸出企業の決算(2026年11月)",
+    "items": [
+     {
+      "title": "Toyota",
+      "jp": "営業利益の見通し",
+      "value": "¥3.9T",
+      "note": "+15% vs earlier forecast",
+      "color": "red"
+     },
+     {
+      "title": "Honda",
+      "jp": "営業利益の見通し",
+      "value": "¥780B",
+      "note": "was ¥650B",
+      "color": "navy"
+     },
+     {
+      "title": "Nintendo",
+      "jp": "為替による増益(4〜9月)",
+      "value": "+¥22B",
+      "note": "about ¥22.2B",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Many big exporters raised their profit forecasts in November.",
+     "jp": "11月、多くの大手輸出企業が利益の見通しを引き上げました。",
+     "hl": [
+      "raised their profit forecasts",
+      "見通しを引き上げ"
+     ]
+    },
+    {
+     "en": "Toyota now expects 3.9 trillion yen in operating profit, up 15 percent.",
+     "jp": "トヨタは営業利益の見通しを15%上げ、3.9兆円としました。",
+     "hl": [
+      "3.9 trillion yen",
+      "3.9兆円"
+     ]
+    },
+    {
+     "en": "It pointed to a weaker yen and strong demand for hybrids.",
+     "jp": "円安と、ハイブリッド車の好調な需要を理由に挙げています。",
+     "hl": [
+      "a weaker yen",
+      "円安"
+     ]
+    },
+    {
+     "en": "Honda raised its forecast from 650 to 780 billion yen.",
+     "jp": "ホンダは見通しを6500億円から7800億円に上げました。",
+     "hl": [
+      "780 billion yen",
+      "7800億円"
+     ]
+    },
+    {
+     "en": "Nintendo says currency moves added about 22 billion yen in six months.",
+     "jp": "任天堂は、半年で為替が利益を約222億円押し上げたと言います。",
+     "hl": [
+      "currency moves",
+      "為替"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imports",
+   "chapter": "THE LOSERS",
+   "vis": {
+    "type": "bars",
+    "title": "Japan's import prices, Oct 2026 (vs a year ago)",
+    "title_jp": "日本の輸入物価(2026年10月・前年比)",
+    "items": [
+     {
+      "label": "In foreign currency",
+      "value": 19.2,
+      "display": "+19.2%",
+      "color": "navy"
+     },
+     {
+      "label": "In yen",
+      "value": 24.8,
+      "display": "+24.8%",
+      "color": "red"
+     }
+    ],
+    "at": [
+     2,
+     3
+    ],
+    "note": "Source: Bank of Japan, Corporate Goods Price Index (Nov 12, 2026)"
+   },
+   "beats": [
+    {
+     "en": "But a weak yen has a cost.",
+     "jp": "でも、円安にはコストがあります。",
+     "hl": [
+      "a cost",
+      "コスト"
+     ]
+    },
+    {
+     "en": "Japan buys much of its energy, food and materials from abroad.",
+     "jp": "日本はエネルギー、食料、原材料の多くを海外から買っています。",
+     "hl": [
+      "from abroad",
+      "海外から"
+     ]
+    },
+    {
+     "en": "In October, import prices rose 19.2 percent in foreign currencies.",
+     "jp": "10月の輸入物価は、外貨ベースで19.2%上がりました。",
+     "hl": [
+      "19.2 percent",
+      "19.2%"
+     ]
+    },
+    {
+     "en": "Counted in yen, they rose 24.8 percent.",
+     "jp": "円で計算すると、24.8%の上昇です。",
+     "hl": [
+      "24.8 percent",
+      "24.8%"
+     ]
+    },
+    {
+     "en": "The weak yen makes the bill even bigger.",
+     "jp": "円安が、支払いをさらに大きくしているのです。",
+     "hl": [
+      "even bigger",
+      "さらに大きく"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pain",
+   "chapter": "THE LOSERS",
+   "vis": {
+    "type": "flow",
+    "title": "How a weak yen reaches your wallet",
+    "title_jp": "円安が家計に届くまで",
+    "items": [
+     {
+      "title": "Weak yen",
+      "jp": "円安",
+      "color": "navy"
+     },
+     {
+      "title": "Import costs ↑",
+      "jp": "輸入コストが上がる",
+      "color": "navy"
+     },
+     {
+      "title": "Prices ↑",
+      "jp": "店の値段が上がる",
+      "color": "red"
+     }
+    ],
+    "at": [
+     0,
+     1,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "So who feels the pain?",
+     "jp": "では、痛みを感じるのは誰でしょうか。",
+     "hl": [
+      "feels the pain",
+      "痛みを感じる"
+     ]
+    },
+    {
+     "en": "First, firms that import fuel or goods, like airlines and retailers.",
+     "jp": "まず、燃料や商品を輸入する会社。航空会社や小売などです。",
+     "hl": [
+      "import fuel or goods",
+      "燃料や商品を輸入"
+     ]
+    },
+    {
+     "en": "Their costs go up.",
+     "jp": "コストが上がります。",
+     "hl": [
+      "costs go up",
+      "コストが上がり"
+     ]
+    },
+    {
+     "en": "When they pass those costs on, prices rise for households.",
+     "jp": "そのコストを価格に転嫁すると、家計の物価が上がります。",
+     "hl": [
+      "prices rise",
+      "物価が上がり"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "step-in",
+   "chapter": "TOKYO STEPS IN",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Japan's yen-buying in 2026",
+    "value": 27.1,
+    "decimals": 1,
+    "prefix": "¥",
+    "suffix": "T",
+    "tag": "on 6 trading days",
+    "sub": "2026年の円買い介入の合計(報道)",
+    "src": "Source: FXStreet, citing Japan's Ministry of Finance (Nov 2026)",
+    "art": "bank",
+    "num_at": 2,
+    "tag_at": 1
+   },
+   "beats": [
+    {
+     "en": "The government is worried too.",
+     "jp": "政府も心配しています。",
+     "hl": [
+      "worried",
+      "心配"
+     ]
+    },
+    {
+     "en": "This year, Japan sold dollars and bought yen on six trading days.",
+     "jp": "今年、日本は6日間、ドルを売って円を買いました。",
+     "hl": [
+      "bought yen",
+      "円を買い"
+     ]
+    },
+    {
+     "en": "In total, about 27 trillion yen, FXStreet reports.",
+     "jp": "合計で約27兆円と、FXStreetは伝えています。",
+     "hl": [
+      "27 trillion yen",
+      "27兆円"
+     ]
+    },
+    {
+     "en": "But the yen is still near 160.",
+     "jp": "それでも円は、160円近くのままです。",
+     "hl": [
+      "still near 160",
+      "160円近く"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quote",
+   "chapter": "TOKYO STEPS IN",
+   "vis": {
+    "type": "quote",
+    "text": "One-sided and too fast.",
+    "jp": "一方的で、急激すぎる",
+    "by": "Finance Minister Satsuki Katayama, on the yen's moves (via FXStreet)"
+   },
+   "beats": [
+    {
+     "en": "In November, Finance Minister Satsuki Katayama warned about the yen.",
+     "jp": "11月、片山さつき財務大臣は円相場について警告しました。",
+     "hl": [
+      "warned",
+      "警告"
+     ]
+    },
+    {
+     "en": "She called the moves one-sided and too fast.",
+     "jp": "動きは一方的で、急激すぎると述べました。",
+     "hl": [
+      "one-sided and too fast",
+      "一方的で、急激すぎる"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR JAPAN",
+   "vis": {
+    "type": "cards",
+    "title": "Yen per dollar: plans vs reality",
+    "title_jp": "想定レートと実際",
+    "items": [
+     {
+      "title": "Assumed rate",
+      "jp": "大企業製造業の想定",
+      "value": "¥153.7",
+      "note": "BoJ Tankan, Sep 2026",
+      "color": "navy"
+     },
+     {
+      "title": "Actual, Apr–Sep",
+      "jp": "4〜9月の平均",
+      "value": "¥159.3",
+      "note": "via OANDA",
+      "color": "red"
+     },
+     {
+      "title": "The gap",
+      "jp": "差",
+      "value": "≈ ¥5",
+      "note": "weaker than planned",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for Japanese companies?",
+     "jp": "日本の会社にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "Japanese companies",
+      "日本の会社"
+     ]
+    },
+    {
+     "en": "In a Bank of Japan survey, big manufacturers planned on 153.7 yen.",
+     "jp": "日銀の短観で、大企業製造業の想定レートは1ドル153.7円でした。",
+     "hl": [
+      "planned on",
+      "想定"
+     ]
+    },
+    {
+     "en": "But from April to September, the dollar averaged about 159 yen.",
+     "jp": "でも4〜9月の平均は、約159円でした。",
+     "hl": [
+      "averaged",
+      "平均"
+     ]
+    },
+    {
+     "en": "So many plans assume a stronger yen than today's.",
+     "jp": "つまり多くの計画は、今より円高を前提にしています。",
+     "hl": [
+      "a stronger yen",
+      "円高を前提"
+     ]
+    },
+    {
+     "en": "For exporters, that gap can mean extra profit. For importers, extra cost.",
+     "jp": "輸出企業には増益、輸入企業には負担増になりえます。",
+     "hl": [
+      "extra profit",
+      "増益"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "Three checks for your team",
+    "title_jp": "チームで確かめたい3つのこと",
+    "items": [
+     {
+      "title": "Budget rate",
+      "jp": "予算の想定レート",
+      "color": "navy"
+     },
+     {
+      "title": "Hedging",
+      "jp": "為替予約・ヘッジ",
+      "color": "navy"
+     },
+     {
+      "title": "Pricing",
+      "jp": "価格の見直し",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "So what can you do at work?",
+     "jp": "では、仕事で何ができるでしょうか。",
+     "hl": [
+      "at work",
+      "仕事で"
+     ]
+    },
+    {
+     "en": "First, check which exchange rate your budget assumes.",
+     "jp": "まず、予算がどの為替レートを想定しているか確かめる。",
+     "hl": [
+      "exchange rate",
+      "為替レート"
+     ]
+    },
+    {
+     "en": "Second, ask how much of your currency risk is hedged.",
+     "jp": "次に、為替リスクのどれくらいをヘッジしているか聞く。",
+     "hl": [
+      "hedged",
+      "ヘッジ"
+     ]
+    },
+    {
+     "en": "Third, review your prices if import costs keep rising.",
+     "jp": "そして、輸入コストが上がり続けるなら価格を見直す。",
+     "hl": [
+      "review your prices",
+      "価格を見直す"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Gap narrowing",
+      "jp": "日米の金利差は縮小",
+      "value": "≈ 2.5 pts",
+      "note": "from just under 3 pts",
+      "color": "navy"
+     },
+     {
+      "title": "BoJ hike?",
+      "jp": "日銀の利上げ予想",
+      "value": "Dec 18",
+      "note": "economists' view (FXStreet)",
+      "color": "amber"
+     },
+     {
+      "title": "Not all win",
+      "jp": "円安でも減益予想の会社も",
+      "value": "↓",
+      "note": "Canon, Mitsubishi Motors",
+      "color": "muted"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "But the yen may not stay this weak.",
+     "jp": "でも、円がこのまま弱いとは限りません。",
+     "hl": [
+      "may not stay",
+      "とは限りません"
+     ]
+    },
+    {
+     "en": "The rate gap has narrowed, from just under 3 points to just over 2.5.",
+     "jp": "金利差は、3ポイント弱から2.5ポイント強に縮まりました。",
+     "hl": [
+      "narrowed",
+      "縮まり"
+     ]
+    },
+    {
+     "en": "Economists expect a Bank of Japan hike on December 18, FXStreet reports.",
+     "jp": "エコノミストは12月18日の日銀の利上げを予想している、とFXStreetは伝えています。",
+     "hl": [
+      "a Bank of Japan hike",
+      "日銀の利上げ"
+     ]
+    },
+    {
+     "en": "Markets also expect a Fed hike, so the gap may not close quickly.",
+     "jp": "アメリカの利上げも予想されているので、差はすぐには縮まらないかもしれません。",
+     "hl": [
+      "may not close quickly",
+      "すぐには縮まらない"
+     ]
+    },
+    {
+     "en": "And not every exporter wins. Canon and Mitsubishi Motors cut their forecasts.",
+     "jp": "輸出企業がみな得をするわけではありません。キヤノンと三菱自動車は見通しを下げました。",
+     "hl": [
+      "not every exporter wins",
+      "みな得をするわけではありません"
+     ]
+    },
+    {
+     "en": "Many forecast upgrades also came from strong demand, not only the yen.",
+     "jp": "上方修正の多くは、円安だけでなく強い需要によるものでもあります。",
+     "hl": [
+      "not only the yen",
+      "円安だけでなく"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "tailwind",
+      "jp": "追い風",
+      "key": "tailwind",
+      "ex": "The weak yen was a tailwind for our exports this year.",
+      "ex_jp": "今年は円安が、輸出の追い風になりました。"
+     },
+     {
+      "en": "pass on",
+      "jp": "(コストを価格に)転嫁する",
+      "key": "pass on",
+      "ex": "We may have to pass on higher costs to customers.",
+      "ex_jp": "コスト上昇分を、お客様に転嫁せざるを得ないかもしれません。"
+     },
+     {
+      "en": "hedge",
+      "jp": "(リスクを)ヘッジする・備える",
+      "key": "hedge",
+      "ex": "We hedge part of our dollar sales against currency moves.",
+      "ex_jp": "ドル建て売上の一部は、為替の変動に備えてヘッジしています。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1
+    },
+    {
+     "en": "tailwind.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "tailwind",
+      ""
+     ],
+     "step": "say",
+     "ph": 0
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5
+    },
+    {
+     "en": "The weak yen was a tailwind for our exports this year.",
+     "jp": "今年は円安が、輸出の追い風になりました。",
+     "hl": [
+      "tailwind",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0
+    },
+    {
+     "en": "The weak yen was a tailwind for our exports this year.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "tailwind",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0
+    },
+    {
+     "en": "pass on.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "pass on",
+      ""
+     ],
+     "step": "say",
+     "ph": 1
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5
+    },
+    {
+     "en": "We may have to pass on higher costs to customers.",
+     "jp": "コスト上昇分を、お客様に転嫁せざるを得ないかもしれません。",
+     "hl": [
+      "pass on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1
+    },
+    {
+     "en": "We may have to pass on higher costs to customers.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "pass on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0
+    },
+    {
+     "en": "hedge.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "hedge",
+      ""
+     ],
+     "step": "say",
+     "ph": 2
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5
+    },
+    {
+     "en": "We hedge part of our dollar sales against currency moves.",
+     "jp": "ドル建て売上の一部は、為替の変動に備えてヘッジしています。",
+     "hl": [
+      "hedge",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2
+    },
+    {
+     "en": "We hedge part of our dollar sales against currency moves.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "hedge",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "tailwind",
+     "pass on",
+     "hedge"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "title": "The Weak Yen: Who Wins?|1ドル160円。円安で得する会社、損する家計【英語で学ぶ世界経済】",
+  "summary": "2026年11月、円は今年3回目の1ドル=160円をつけました。7月には約40年ぶりの164円近くまで下落(FXStreet)。日米の金利差(日銀1.25%、FRB 3.75〜4%)がなぜ円安を生むのか、1万ドルの売上が円でいくらになるかで輸出企業がもうかるしくみ、トヨタ・ホンダ・任天堂の決算、そして輸入物価が円ベースで24.8%上がった(日銀)という家計側の痛みを、英語のナレーションと英日字幕で解説します。約27兆円の円買い介入、日銀短観の想定レート153.7円と実際の差、仕事で確かめたい3つのこと、金利差の縮小や円安でも減益の会社など反対の見方も紹介します。為替の先行きを予想したり、投資を勧めたりするものではありません。",
+  "phrases": [
+   [
+    "tailwind",
+    "追い風"
+   ],
+   [
+    "pass on",
+    "(コストを価格に)転嫁する"
+   ],
+   [
+    "hedge",
+    "(リスクを)ヘッジする・備える"
+   ]
+  ],
+  "sources": [
+   [
+    "FXStreet (2026-11-13): The Japanese Yen's 160 line just got its third test of the year",
+    "https://www.fxstreet.com/analysis/the-japanese-yens-160-line-just-got-its-third-test-of-the-year-202611131713"
+   ],
+   [
+    "OANDA証券 (2026-11-11): 決算で業績予想の上方修正が続出、円安はどこまで追い風?企業の想定為替レートと足元の約159円との差を図解",
+    "https://www.oanda.jp/lab-education/market_news/20261111_yen_weak_earnings/"
+   ],
+   [
+    "日本銀行 (2026-11-12): 企業物価指数(2026年10月速報)",
+    "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2610.pdf"
+   ],
+   [
+    "Reuters via Star-Advertiser (2026-11-05): Toyota posts profit surge and lifts annual outlook",
+    "https://www.staradvertiser.com/2026/11/04/breaking-news/toyota-posts-profit-surge-and-lifts-annual-outlook/"
+   ],
+   [
+    "Reuters via BusinessDay (2026-11-05): Toyota unveils $89bn plan as profits soar",
+    "https://www.businessday.co.za/world/international-companies/2026-11-05-toyota-unveils-89-billion-plan-as-profits-soar/"
+   ],
+   [
+    "Trading Economics (2026-11-02): Yen Weakens Despite Verbal Warning",
+    "https://tradingeconomics.com/japan/currency/news/597086"
+   ],
+   [
+    "Reuters via NST (2026-11-12): Japan wholesale inflation accelerates, keeps alive BOJ rate-hike view",
+    "https://www.nst.com.my/amp/business/economy/2026/11/1575854/japan-wholesale-inflation-accelerates-keeps-alive-boj-rate-hike"
+   ]
+  ],
+  "tags": [
+   "円安",
+   "為替",
+   "ドル円",
+   "160円",
+   "為替介入",
+   "日銀",
+   "輸入物価",
+   "トヨタ",
+   "ビジネス英語",
+   "英語学習",
+   "世界経済"
+  ],
+  "thumb": "studio/thumb/weak-yen.jpg",
+  "short": {
+   "file": "short.mp4",
+   "title": "1ドル160円で輸出企業に「追い風」。英語で言うと? #ビジネス英語 #shorts",
+   "ig_caption": "「円安が追い風になった」、英語で何と言う?\n\n✅ tailwind\n追い風\n\n例文:The weak yen was a tailwind for our exports this year.\n(今年は円安が、輸出の追い風になりました。)\n\n2026年11月、円は今年3回目の1ドル=160円に。トヨタやホンダは利益の見通しを引き上げましたが、輸入物価は円ベースで24.8%上昇(日銀・10月)しています。\n📌 保存して、次の会議前に見返そう\n▼ くわしい解説はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #円安 #為替 #経済ニュース #英日字幕"
+  },
+  "carousel_caption": "2026年11月、円は今年3回目の1ドル=160円に(FXStreet)。輸出企業には追い風、輸入物価は円ベースで24.8%上昇(日銀・10月)。\n\nこのニュースから、会議で使える英語を3つ。\n\n1️⃣ tailwind\n追い風\n\n2️⃣ pass on\n(コストを価格に)転嫁する\n\n3️⃣ hedge\n(リスクを)ヘッジする・備える\n\n📌 保存して、次の会議の前に見返そう\n▼ 英語ナレーションの解説動画はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #円安 #為替 #経済ニュース #英語フレーズ"
+ },
+ "carousel": {
+  "cover": "円安で<br><span style='color:#DE4A28'>得する人</span><br>損する人",
+  "num": "¥160",
+  "numSub": "1ドル=160円、今年3回目(2026年11月)",
+  "src": "Source: FXStreet (Nov 2026)",
+  "phrases": [
+   {
+    "en": "tailwind",
+    "jp": "追い風",
+    "key": "tailwind",
+    "ex": "The weak yen was a tailwind for our exports this year.",
+    "ex_jp": "今年は円安が、輸出の追い風になりました。"
+   },
+   {
+    "en": "pass on",
+    "jp": "(コストを価格に)転嫁する",
+    "key": "pass on",
+    "ex": "We may have to pass on higher costs to customers.",
+    "ex_jp": "コスト上昇分を、お客様に転嫁せざるを得ないかもしれません。"
+   },
+   {
+    "en": "hedge",
+    "jp": "(リスクを)ヘッジする・備える",
+    "key": "hedge",
+    "ex": "We hedge part of our dollar sales against currency moves.",
+    "ex_jp": "ドル建て売上の一部は、為替の変動に備えてヘッジしています。"
+   }
+  ]
+ }
+}
