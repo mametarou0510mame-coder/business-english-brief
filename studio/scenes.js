@@ -495,6 +495,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "cart") extra = cartArt(svg, 1400, 520);
   if (v.art === "phone") extra = phoneArt(svg, 1400, 500);
   if (v.art === "yen") extra = yenArt(svg, 1400, 560);
+  if (v.art === "magnet") extra = magnetArt(svg, 1400, 540);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -973,5 +974,30 @@ function yenArt(svg, ox, oy) {
     usd.setAttribute("opacity", E.ease((ts - 0.5) / 0.3)); jpy.setAttribute("opacity", E.ease((ts - 0.7) / 0.3));
     const tilt = -16 * E.easeIO((ts - 1.0) / 1.0);
     beam.setAttribute("transform", `translate(${ox},${oy + 20}) rotate(${tilt})`);
+  } };
+}
+
+// ---------------------------------------------------------------- added 2026-12-03 (rare-earths): horseshoe magnet pulling small cubes, "Nd" element tile
+function magnetArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 200, rx: 300, ry: 42, fill: "#000", opacity: .07 }, g);
+  const mag = E.el("g", {}, g);
+  E.el("path", { d: "M-150,-40 L-150,40 A150,150 0 0 0 150,40 L150,-40 L80,-40 L80,40 A80,80 0 0 1 -80,40 L-80,-40 Z", fill: "#DE4A28" }, mag);
+  E.el("rect", { x: -150, y: -110, width: 70, height: 70, fill: "#C9CDD6" }, mag);
+  E.el("rect", { x: 80, y: -110, width: 70, height: 70, fill: "#C9CDD6" }, mag);
+  const tile = E.el("g", {}, g);
+  E.el("rect", { x: -58, y: -58, width: 116, height: 116, rx: 14, fill: "#1A365D" }, tile);
+  const t1 = E.el("text", { x: 0, y: 18, "text-anchor": "middle", "font-size": 58, "font-weight": 900, fill: "#FFFFFF", "font-family": "Inter" }, tile); t1.textContent = "Nd";
+  const t2 = E.el("text", { x: -44, y: -32, "font-size": 20, "font-weight": 700, fill: "#FFFFFF", opacity: .8, "font-family": "Inter" }, tile); t2.textContent = "60";
+  const bits = [[-200, -300], [-60, -330], [90, -310], [220, -290], [-140, -250], [160, -240]].map(([x, y], i) =>
+    ({ x, y, r: E.el("rect", { width: 22, height: 22, rx: 4, fill: i % 2 ? "#606068" : "#8E8E96" }, g) }));
+  return { update(ts) {
+    const p = E.back((ts - 0.2) / 0.6);
+    mag.setAttribute("opacity", E.clamp(p * 2)); mag.setAttribute("transform", `translate(${ox},${oy + 40 + (1 - E.clamp(p)) * 40})`);
+    const q = E.back((ts - 0.6) / 0.5);
+    tile.setAttribute("opacity", E.clamp(q * 2)); tile.setAttribute("transform", `translate(${ox + 260},${oy + 130}) scale(${0.6 + 0.4 * E.clamp(q)}) rotate(6)`);
+    bits.forEach((b, i) => { const k = E.easeIO((ts - 0.9 - i * 0.12) / 0.9);
+      const row = [0, 0, 0, 0, 1, 1][i], tx = ox + E.lerp(b.x, (b.x < 0 ? -115 : 115) + (i % 2 ? 12 : -12) * (1 - row), k) - 11, ty = oy + E.lerp(b.y, -82 - row * 24, k) - 11;
+      b.r.setAttribute("opacity", E.ease((ts - 0.8 - i * 0.12) / 0.3)); b.r.setAttribute("transform", `translate(${tx},${ty}) rotate(${(1 - k) * 45})`); });
   } };
 }

@@ -1,0 +1,1089 @@
+{
+ "title": "Rare Earths: China's Grip",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "RARE EARTHS",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Permanent magnets made in China, 2024",
+    "value": 94,
+    "decimals": 0,
+    "suffix": "%",
+    "tag": "up from about half in 2005",
+    "sub": "世界の永久磁石の94%が中国製(2024年)",
+    "src": "Source: IEA, Rare Earth Elements (2026)",
+    "art": "magnet",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "Inside every electric car motor, there is a small but powerful magnet.",
+     "jp": "電気自動車のモーターの中には、小さくて強力な磁石があります。",
+     "hl": [
+      "powerful magnet",
+      "強力な磁石"
+     ]
+    },
+    {
+     "en": "In 2024, China made about 94% of the world's permanent magnets.",
+     "jp": "2024年、世界の永久磁石の約94%は中国製でした。",
+     "hl": [
+      "94%",
+      "94%"
+     ]
+    },
+    {
+     "en": "Twenty years ago, it made about half.",
+     "jp": "20年前は、約半分でした。",
+     "hl": [
+      "about half",
+      "約半分"
+     ]
+    },
+    {
+     "en": "Today: why rare earths matter, and what Japan is doing about it.",
+     "jp": "今日は、レアアースがなぜ大事か、日本がどう備えているかを見ます。",
+     "hl": [
+      "rare earths",
+      "レアアース"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "what",
+   "chapter": "WHAT ARE RARE EARTHS?",
+   "vis": {
+    "type": "cards",
+    "title": "What are rare earths?",
+    "title_jp": "レアアースとは",
+    "items": [
+     {
+      "title": "17 elements",
+      "jp": "17種類の元素",
+      "value": "17",
+      "note": "7 light, 10 heavy (Nippon.com)",
+      "color": "navy"
+     },
+     {
+      "title": "Mostly magnets",
+      "jp": "価値の大半は磁石用",
+      "value": "≈95%",
+      "note": "share of value (IEA)",
+      "color": "red"
+     },
+     {
+      "title": "Demand",
+      "jp": "磁石用の需要",
+      "value": "×2",
+      "note": "since 2015 (IEA)",
+      "color": "amber"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Rare earths are a group of 17 elements.",
+     "jp": "レアアースは、17種類の元素のグループです。",
+     "hl": [
+      "17 elements",
+      "17種類"
+     ]
+    },
+    {
+     "en": "About 95% of their value comes from magnets, the IEA says.",
+     "jp": "価値の約95%は磁石から来ている、とIEAは言います。",
+     "hl": [
+      "magnets",
+      "磁石"
+     ]
+    },
+    {
+     "en": "Demand for magnet rare earths has doubled since 2015.",
+     "jp": "磁石用レアアースの需要は、2015年から2倍になりました。",
+     "hl": [
+      "doubled",
+      "2倍"
+     ]
+    },
+    {
+     "en": "They go into EVs, wind turbines, factory motors and AI data centers.",
+     "jp": "EV、風力発電、工場のモーター、AIのデータセンターに使われます。",
+     "hl": [
+      "AI data centers",
+      "データセンター"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chain",
+   "chapter": "CHINA'S GRIP",
+   "vis": {
+    "type": "bars",
+    "title": "China's share of magnet rare earths, 2024",
+    "title_jp": "磁石用レアアースの中国シェア(2024年)",
+    "items": [
+     {
+      "label": "Mining 採掘",
+      "value": 60,
+      "display": "60%",
+      "color": "navy"
+     },
+     {
+      "label": "Refining 精製",
+      "value": 91,
+      "display": "91%",
+      "color": "navy"
+     },
+     {
+      "label": "Magnets 磁石",
+      "value": 94,
+      "display": "94%",
+      "color": "red"
+     }
+    ],
+    "note": "Source: IEA, Rare Earth Elements (2026)",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "China is strong at every step of the supply chain.",
+     "jp": "中国は、供給網のすべての段階で強いのです。",
+     "hl": [
+      "every step",
+      "すべての段階"
+     ]
+    },
+    {
+     "en": "It mines about 60% of the magnet rare earths.",
+     "jp": "磁石用レアアースの採掘は約60%。",
+     "hl": [
+      "60%",
+      "60%"
+     ]
+    },
+    {
+     "en": "It refines 91%.",
+     "jp": "精製は91%。",
+     "hl": [
+      "refines",
+      "精製"
+     ]
+    },
+    {
+     "en": "And it makes 94% of the magnets.",
+     "jp": "そして磁石の製造は94%です。",
+     "hl": [
+      "94%",
+      "94%"
+     ]
+    },
+    {
+     "en": "Mining is more spread out. Refining and magnets are not.",
+     "jp": "採掘は分散していますが、精製と磁石は集中しています。",
+     "hl": [
+      "Refining and magnets",
+      "精製と磁石"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "controls",
+   "chapter": "EXPORT CONTROLS",
+   "vis": {
+    "type": "flow",
+    "title": "China's export controls",
+    "title_jp": "中国の輸出規制",
+    "items": [
+     {
+      "title": "Apr 2025<br>Licences",
+      "jp": "重レアアース7種",
+      "color": "navy"
+     },
+     {
+      "title": "Oct 2025<br>5 more",
+      "jp": "5種を追加",
+      "color": "navy"
+     },
+     {
+      "title": "Nov 2025<br>Paused",
+      "jp": "1年間停止",
+      "color": "amber"
+     },
+     {
+      "title": "Nov 2026<br>To Jan 10",
+      "jp": "1月10日まで延長",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "China has started to use this strength through export controls.",
+     "jp": "中国は、この強さを輸出規制という形で使い始めました。",
+     "hl": [
+      "export controls",
+      "輸出規制"
+     ]
+    },
+    {
+     "en": "In April 2025, it required licences for seven heavy rare earths.",
+     "jp": "2025年4月、重レアアース7種の輸出を許可制にしました。",
+     "hl": [
+      "licences",
+      "許可制"
+     ]
+    },
+    {
+     "en": "In October 2025, it added five more and widened the rules.",
+     "jp": "2025年10月、さらに5種を加え、規制を広げました。",
+     "hl": [
+      "five more",
+      "5種"
+     ]
+    },
+    {
+     "en": "About a month later, it paused the new rules for a year.",
+     "jp": "約1か月後、その新しい規制を1年間停止しました。",
+     "hl": [
+      "paused",
+      "停止"
+     ]
+    },
+    {
+     "en": "On November 9, it extended that pause, but only to January 10.",
+     "jp": "11月9日、停止を延長しましたが、1月10日までです。",
+     "hl": [
+      "only to January 10",
+      "1月10日まで"
+     ]
+    },
+    {
+     "en": "And the April 2025 licences still apply.",
+     "jp": "そして2025年4月の許可制は、今も続いています。",
+     "hl": [
+      "still apply",
+      "今も続いて"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "japan-hit",
+   "chapter": "JAPAN FEELS IT",
+   "vis": {
+    "type": "versus",
+    "title": "China's magnet exports to Japan, August",
+    "title_jp": "中国から日本への磁石の輸出(8月)",
+    "left": {
+     "title": "Aug 2025",
+     "jp": "2025年8月",
+     "value": "≈256 t",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Aug 2026",
+     "jp": "2026年8月",
+     "value": "≈212 t",
+     "color": "red"
+    },
+    "at": [
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Japan has felt the squeeze.",
+     "jp": "日本も、この締めつけを感じています。",
+     "hl": [
+      "the squeeze",
+      "締めつけ"
+     ]
+    },
+    {
+     "en": "In January, China tightened exports of dual-use goods to Japan, the IEA notes.",
+     "jp": "1月、中国は日本向けの軍民両用品の輸出規制を強めた、とIEAは記しています。",
+     "hl": [
+      "dual-use goods",
+      "軍民両用品"
+     ]
+    },
+    {
+     "en": "A year ago, China sent Japan about 256 tonnes of magnets in August.",
+     "jp": "1年前の8月、中国は日本に約256トンの磁石を輸出しました。",
+     "hl": [
+      "256 tonnes",
+      "256トン"
+     ]
+    },
+    {
+     "en": "This August, it was about 212 tonnes, down 17%.",
+     "jp": "今年の8月は約212トン。17%減りました。",
+     "hl": [
+      "down 17%",
+      "17%減"
+     ]
+    },
+    {
+     "en": "In July, the drop was more than half, China's customs data show.",
+     "jp": "7月には半分以上も減った、と中国の税関統計は示しています。",
+     "hl": [
+      "more than half",
+      "半分以上"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risk",
+   "chapter": "WHY IT MATTERS",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Output outside China at risk, per year",
+    "value": 6.5,
+    "decimals": 1,
+    "prefix": "$",
+    "suffix": "T",
+    "tag": "if controls were fully applied",
+    "sub": "規制が全面的に実施された場合(IEAの試算)",
+    "src": "Source: IEA, Rare Earth Elements (2026)",
+    "art": "magnet",
+    "num_at": 1,
+    "tag_at": 1
+   },
+   "beats": [
+    {
+     "en": "Why does this matter so much?",
+     "jp": "なぜ、これがそれほど重要なのでしょうか。",
+     "hl": [
+      "matter",
+      "重要"
+     ]
+    },
+    {
+     "en": "The IEA says full controls could put 6.5 trillion dollars of output at risk each year.",
+     "jp": "全面的な規制なら、毎年6.5兆ドルの生産が危うくなるとIEAは試算しています。",
+     "hl": [
+      "6.5 trillion dollars",
+      "6.5兆ドル"
+     ]
+    },
+    {
+     "en": "That is production outside China. Over 3 trillion of it is in the car industry.",
+     "jp": "中国以外での生産です。そのうち3兆ドル超が自動車産業です。",
+     "hl": [
+      "the car industry",
+      "自動車産業"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "answers",
+   "chapter": "JAPAN'S ANSWER",
+   "vis": {
+    "type": "map",
+    "title": "Japan's other routes",
+    "title_jp": "日本が広げる調達ルート",
+    "markers": [
+     {
+      "label": "Tokyo",
+      "jp": "東京",
+      "lat": 35.7,
+      "lon": 139.7,
+      "color": "navy",
+      "dx": -210,
+      "dy": -6
+     },
+     {
+      "label": "Lynas",
+      "jp": "豪ライナス",
+      "lat": -28.9,
+      "lon": 122.5,
+      "color": "navy",
+      "dx": -330,
+      "dy": 30
+     },
+     {
+      "label": "Recycling",
+      "jp": "仏カレマグ",
+      "lat": 43.4,
+      "lon": -0.6,
+      "color": "navy",
+      "dx": -330,
+      "dy": 0
+     },
+     {
+      "label": "Minamitorishima",
+      "jp": "南鳥島",
+      "lat": 24.3,
+      "lon": 153.97,
+      "color": "red",
+      "dx": -300,
+      "dy": 90
+     }
+    ],
+    "arcs": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "at": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "arc_at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "So what is Japan doing? It is building other routes.",
+     "jp": "では日本は? ほかの調達ルートを作っています。",
+     "hl": [
+      "other routes",
+      "ほかの調達ルート"
+     ]
+    },
+    {
+     "en": "It helped finance Lynas, the biggest producer of separated rare earths outside China.",
+     "jp": "中国以外で最大のレアアース生産会社、ライナスに資金を出しました。",
+     "hl": [
+      "helped finance",
+      "資金を出し"
+     ]
+    },
+    {
+     "en": "It helps fund a recycling plant in France, in return for supply.",
+     "jp": "フランスのリサイクル工場にも、供給を条件に出資しています。",
+     "hl": [
+      "recycling",
+      "リサイクル"
+     ]
+    },
+    {
+     "en": "And it is looking at home, in the deep sea near Minamitorishima.",
+     "jp": "そして国内、南鳥島近くの深海にも目を向けています。",
+     "hl": [
+      "the deep sea",
+      "深海"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seabed",
+   "chapter": "JAPAN'S ANSWER",
+   "vis": {
+    "type": "cards",
+    "title": "Rare earth mud from the deep sea",
+    "title_jp": "深海のレアアース泥",
+    "items": [
+     {
+      "title": "Depth",
+      "jp": "水深",
+      "value": "≈6,000 m",
+      "note": "Feb 2026 (AP)",
+      "color": "navy"
+     },
+     {
+      "title": "From Tokyo",
+      "jp": "東京からの距離",
+      "value": "1,950 km",
+      "note": "southeast (AP)",
+      "color": "navy"
+     },
+     {
+      "title": "Next trial",
+      "jp": "2027年2月の試験の目標",
+      "value": "350 t/day",
+      "note": "of mud (Nippon.com)",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "In February, the research ship Chikyu lifted rare earth mud from the seabed.",
+     "jp": "2月、探査船「ちきゅう」が海底からレアアース泥を引き上げました。",
+     "hl": [
+      "Chikyu",
+      "ちきゅう"
+     ]
+    },
+    {
+     "en": "It came from nearly 6,000 meters down.",
+     "jp": "水深は約6,000メートルです。",
+     "hl": [
+      "6,000 meters",
+      "6,000メートル"
+     ]
+    },
+    {
+     "en": "The site is about 1,950 kilometers southeast of Tokyo.",
+     "jp": "場所は、東京から南東に約1,950キロ。",
+     "hl": [
+      "1,950 kilometers",
+      "1,950キロ"
+     ]
+    },
+    {
+     "en": "A bigger trial, aiming for 350 tonnes of mud a day, is planned for February 2027.",
+     "jp": "1日350トンを目指す、より大きな試験が2027年2月に予定されています。",
+     "hl": [
+      "350 tonnes",
+      "350トン"
+     ]
+    },
+    {
+     "en": "But the government says it must still prove the whole process can pay off.",
+     "jp": "ただ政府は、全工程が採算に合うかをまだ確かめる必要があると言います。",
+     "hl": [
+      "pay off",
+      "採算"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quote",
+   "chapter": "THE BIG PICTURE",
+   "vis": {
+    "type": "quote",
+    "text": "Sustained investment, stronger resilience measures and deeper international cooperation.",
+    "jp": "継続的な投資、より強い備え、より深い国際協力",
+    "by": "Fatih Birol, IEA Executive Director, on rare earth risks"
+   },
+   "beats": [
+    {
+     "en": "The IEA says the world needs about 60 billion dollars of investment over ten years.",
+     "jp": "世界には今後10年で約600億ドルの投資が必要だ、とIEAは言います。",
+     "hl": [
+      "60 billion dollars",
+      "600億ドル"
+     ]
+    },
+    {
+     "en": "Its head, Fatih Birol, says this needs sustained investment and deeper international cooperation.",
+     "jp": "ビロル事務局長は、継続的な投資と深い国際協力が必要だと述べています。",
+     "hl": [
+      "deeper international cooperation",
+      "国際協力"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "Three checks for your team",
+    "title_jp": "チームで確かめたい3つのこと",
+    "items": [
+     {
+      "title": "2010 lesson",
+      "jp": "需要を30%削減",
+      "color": "amber"
+     },
+     {
+      "title": "Find the magnets",
+      "jp": "磁石を使う製品は?",
+      "color": "navy"
+     },
+     {
+      "title": "Second source",
+      "jp": "調達先をもう1つ",
+      "color": "navy"
+     },
+     {
+      "title": "Stock & timing",
+      "jp": "在庫と期限を確認",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人には、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ]
+    },
+    {
+     "en": "Japan has done this before. After China's 2010 curbs, it cut rare earth demand by 30%.",
+     "jp": "日本は経験済みです。2010年の規制の後、レアアースの需要を30%減らしました。",
+     "hl": [
+      "cut rare earth demand",
+      "需要を30%減らし"
+     ]
+    },
+    {
+     "en": "First, find which of your products depend on magnets from China.",
+     "jp": "まず、どの製品が中国の磁石に頼っているかを洗い出す。",
+     "hl": [
+      "depend on",
+      "頼っている"
+     ]
+    },
+    {
+     "en": "Second, ask if a part is single-sourced, and find a backup.",
+     "jp": "次に、調達先が1社だけの部品はないか確かめ、代わりを探す。",
+     "hl": [
+      "single-sourced",
+      "1社だけ"
+     ]
+    },
+    {
+     "en": "Third, check your stock. The current pause runs only to January 10.",
+     "jp": "そして在庫を確認する。今の停止は1月10日までです。",
+     "hl": [
+      "check your stock",
+      "在庫を確認"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Exports up",
+      "jp": "中国の磁石輸出(10月)",
+      "value": "+4%",
+      "note": "year on year (SMM)",
+      "color": "navy"
+     },
+     {
+      "title": "Pause extended",
+      "jp": "規制の停止は延長",
+      "value": "Jan 10",
+      "note": "2027",
+      "color": "amber"
+     },
+     {
+      "title": "Recycling",
+      "jp": "リサイクルで新規供給を削減",
+      "value": "−35%",
+      "note": "up to, by 2050 (IEA)",
+      "color": "green"
+     },
+     {
+      "title": "Still slow",
+      "jp": "中国以外の磁石供給(2035年)",
+      "value": "< 1/5",
+      "note": "of demand (IEA)",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "But the picture is not all dark.",
+     "jp": "でも、悪い話ばかりではありません。",
+     "hl": [
+      "not all dark",
+      "悪い話ばかりではありません"
+     ]
+    },
+    {
+     "en": "China's magnet exports to the world rose 4% in October, customs data show.",
+     "jp": "10月、中国の磁石の輸出は世界全体で4%増えました。",
+     "hl": [
+      "rose 4%",
+      "4%増え"
+     ]
+    },
+    {
+     "en": "The pause was extended, not ended.",
+     "jp": "規制の停止は、終わらずに延長されました。",
+     "hl": [
+      "extended, not ended",
+      "延長"
+     ]
+    },
+    {
+     "en": "And recycling could cut the need for new supply by up to 35% by 2050.",
+     "jp": "リサイクルで、2050年までに新たな供給の必要を最大35%減らせる可能性があります。",
+     "hl": [
+      "recycling",
+      "リサイクル"
+     ]
+    },
+    {
+     "en": "Still, by 2035, supply outside China may cover less than a fifth of magnet demand.",
+     "jp": "それでも2035年、中国以外の供給は磁石需要の5分の1にも届かない見通しです。",
+     "hl": [
+      "less than a fifth",
+      "5分の1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "leverage",
+      "jp": "交渉力・影響力",
+      "key": "leverage",
+      "ex": "Being the only supplier gives them leverage in price talks.",
+      "ex_jp": "唯一の供給元なので、価格交渉では先方が優位です。"
+     },
+     {
+      "en": "single-sourced",
+      "jp": "調達先が1社だけの",
+      "key": "single-sourced",
+      "ex": "This motor part is single-sourced, so we need a backup.",
+      "ex_jp": "このモーター部品は調達先が1社だけなので、代わりが必要です。"
+     },
+     {
+      "en": "stockpile",
+      "jp": "備蓄する",
+      "key": "stockpile",
+      "ex": "Should we stockpile key parts for three months?",
+      "ex_jp": "主要部品を3か月分、備蓄しておくべきでしょうか。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1
+    },
+    {
+     "en": "leverage.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "leverage",
+      ""
+     ],
+     "step": "say",
+     "ph": 0
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5
+    },
+    {
+     "en": "Being the only supplier gives them leverage in price talks.",
+     "jp": "唯一の供給元なので、価格交渉では先方が優位です。",
+     "hl": [
+      "leverage",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0
+    },
+    {
+     "en": "Being the only supplier gives them leverage in price talks.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "leverage",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0
+    },
+    {
+     "en": "single-sourced.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "single-sourced",
+      ""
+     ],
+     "step": "say",
+     "ph": 1
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5
+    },
+    {
+     "en": "This motor part is single-sourced, so we need a backup.",
+     "jp": "このモーター部品は調達先が1社だけなので、代わりが必要です。",
+     "hl": [
+      "single-sourced",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1
+    },
+    {
+     "en": "This motor part is single-sourced, so we need a backup.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "single-sourced",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0
+    },
+    {
+     "en": "stockpile.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "stockpile",
+      ""
+     ],
+     "step": "say",
+     "ph": 2
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5
+    },
+    {
+     "en": "Should we stockpile key parts for three months?",
+     "jp": "主要部品を3か月分、備蓄しておくべきでしょうか。",
+     "hl": [
+      "stockpile",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2
+    },
+    {
+     "en": "Should we stockpile key parts for three months?",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "stockpile",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "leverage",
+     "single-sourced",
+     "stockpile"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "title": "Rare Earths: China's Grip|磁石の94%は中国製。レアアースと日本の備え【英語で学ぶ世界経済】",
+  "summary": "EVのモーターやAIデータセンターに欠かせないレアアース磁石。2024年、世界の永久磁石の約94%、磁石用レアアースの精製の91%を中国が担っていました(IEA)。中国は2025年4月に重レアアース7種を許可制にし、10月に規制を拡大、その追加分の停止は2026年11月9日に2027年1月10日まで延長されました。8月の中国から日本への磁石輸出は前年比17%減(中国税関統計、SCMP)。IEAは、規制が全面実施なら中国以外で年6.5兆ドルの生産が危うくなると試算しています。ライナスへの出資、フランスのリサイクル、南鳥島沖の水深約6,000mのレアアース泥など日本の備え、2010年の教訓、仕事で確かめたい3つのこと、そして輸出の回復やリサイクルなど反対の見方も、英語のナレーションと英日字幕で解説します。投資を勧めるものではありません。",
+  "phrases": [
+   [
+    "leverage",
+    "交渉力・影響力"
+   ],
+   [
+    "single-sourced",
+    "調達先が1社だけの"
+   ],
+   [
+    "stockpile",
+    "備蓄する"
+   ]
+  ],
+  "sources": [
+   [
+    "IEA (2026): Rare Earth Elements — Executive summary",
+    "https://www.iea.org/reports/rare-earth-elements/executive-summary"
+   ],
+   [
+    "IEA (2026): New projects, partnerships and policies are needed to address supply chain risks for rare earth elements",
+    "https://www.iea.org/news/new-projects-partnerships-and-policies-are-needed-to-address-supply-chain-risks-for-rare-earth-elements"
+   ],
+   [
+    "Tech Times (2026-11-10): China Extends Export Controls Pause on Batteries, Graphite, Diamond Saws, Rare Earths Into January",
+    "https://www.techtimes.com/articles/330364/20261110/china-extends-export-controls-pause-batteries-graphite-diamond-saws-rare-earths-january.htm"
+   ],
+   [
+    "財経新聞 (2026-11-11): 中国、電池・黒鉛・レアアースなどの追加輸出規制停止を2027年1月10日まで延長",
+    "https://www.zaikei.co.jp/article/20261111/877068.html"
+   ],
+   [
+    "SAKIYOMI (2026-11-18): 中国|商務部等、レアアース等の輸出管理措置の停止を27年1月まで延長",
+    "https://sakiyomi.co.jp/articles/20261118-china-mofcom-and-gac-extend-suspension-of-export-control-measures-including-rare-earths-until-january-2027/"
+   ],
+   [
+    "SCMP (2026-09): China's trade limits continue to bite into Japan's imports of rare earths, other minerals",
+    "https://www.scmp.com/economy/article/3368153/chinas-trade-limits-continue-bite-japans-imports-rare-earths-other-minerals"
+   ],
+   [
+    "SMM (2026-11-20): China's Rare Earth Magnet Exports Rise 4% YoY in Oct 2026",
+    "https://news.metal.com/newscontent/SO3ZG5PR6T2RPLFIKKKWJZ6XZOOX725W2Y3BTTA-chinas-rare-earth-magnet-exports-rise-4-yoy-in-oct-2026-smm-projects-13-annual-growth"
+   ],
+   [
+    "AP via WSLS (2026-02-02): Japan retrieves rare earth-rich mud from seabed to lower reliance on China",
+    "https://www.wsls.com/tech/2026/02/02/japan-retrieves-rare-earth-rich-mud-from-seabed-to-lower-reliance-on-china/"
+   ],
+   [
+    "Nippon.com (2026-05-13): Japan Looks Seaward for Rare-Earth Independence",
+    "https://www.nippon.com/en/articles/-/15202"
+   ]
+  ],
+  "tags": [
+   "レアアース",
+   "中国",
+   "輸出規制",
+   "磁石",
+   "EV",
+   "サプライチェーン",
+   "経済安全保障",
+   "南鳥島",
+   "ビジネス英語",
+   "英語学習",
+   "世界経済"
+  ],
+  "thumb": "studio/thumb/rare-earths.jpg",
+  "short": {
+   "file": "short.mp4",
+   "title": "調達先が「1社だけ」。英語で言うと? #ビジネス英語 #shorts",
+   "ig_caption": "「この部品は調達先が1社だけ」、英語で何と言う?\n\n✅ single-sourced\n調達先が1社だけの\n\n例文:This motor part is single-sourced, so we need a backup.\n(このモーター部品は調達先が1社だけなので、代わりが必要です。)\n\n世界の永久磁石の約94%は中国製(IEA・2024年)。中国はレアアースの輸出規制を続け、追加規制の停止は2027年1月10日までです。\n📌 保存して、次の会議前に見返そう\n▼ くわしい解説はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #レアアース #サプライチェーン #経済ニュース #英日字幕"
+  },
+  "carousel_caption": "世界の永久磁石の約94%は中国製(IEA・2024年)。中国の輸出規制で、8月の日本向け磁石輸出は前年比17%減(中国税関統計)。\n\nこのニュースから、会議で使える英語を3つ。\n\n1️⃣ leverage\n交渉力・影響力\n\n2️⃣ single-sourced\n調達先が1社だけの\n\n3️⃣ stockpile\n備蓄する\n\n📌 保存して、次の会議の前に見返そう\n▼ 英語ナレーションの解説動画はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #レアアース #サプライチェーン #経済ニュース #英語フレーズ"
+ },
+ "carousel": {
+  "cover": "レアアースは<br><span style='color:#DE4A28'>中国頼み</span>",
+  "num": "94%",
+  "numSub": "世界の永久磁石のうち中国製の割合(2024年)",
+  "src": "Source: IEA (2026)",
+  "phrases": [
+   {
+    "en": "leverage",
+    "jp": "交渉力・影響力",
+    "key": "leverage",
+    "ex": "Being the only supplier gives them leverage in price talks.",
+    "ex_jp": "唯一の供給元なので、価格交渉では先方が優位です。"
+   },
+   {
+    "en": "single-sourced",
+    "jp": "調達先が1社だけの",
+    "key": "single-sourced",
+    "ex": "This motor part is single-sourced, so we need a backup.",
+    "ex_jp": "このモーター部品は調達先が1社だけなので、代わりが必要です。"
+   },
+   {
+    "en": "stockpile",
+    "jp": "備蓄する",
+    "key": "stockpile",
+    "ex": "Should we stockpile key parts for three months?",
+    "ex_jp": "主要部品を3か月分、備蓄しておくべきでしょうか。"
+   }
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0} #t{position:relative;width:1280px;height:720px;overflow:hidden;background:#F7F5F0;font-family:Inter,"Noto Sans CJK JP",sans-serif;
+background-image:linear-gradient(#ECE8E0 1px,transparent 1px),linear-gradient(90deg,#ECE8E0 1px,transparent 1px);background-size:48px 48px}
+.a{position:absolute}
+.l1{left:56px;top:70px;font:900 112px "Noto Sans CJK JP";color:#1C1C1E;line-height:1.08;letter-spacing:-.02em}
+.l1 b{color:#DE4A28}
+.num{left:60px;top:345px;font:900 104px Inter;color:#DE4A28;letter-spacing:-.03em}
+.sub{left:64px;top:492px;font:700 34px "Noto Sans CJK JP";color:#606068}
+.pill{left:60px;top:560px;background:#1A365D;color:#fff;font:800 46px Inter;border-radius:44px;padding:10px 34px}
+.logo{left:40px;top:24px;display:flex;gap:10px;align-items:center;font:700 22px Inter;color:#1C1C1E}
+.logo i{width:34px;height:34px;border-radius:8px;background:#DE4A28;color:#fff;display:grid;place-items:center;font:900 22px Inter;font-style:normal}
+.tag{right:36px;top:26px;background:#DE4A28;color:#fff;font:900 30px "Noto Sans CJK JP";border-radius:12px;padding:6px 18px;transform:rotate(3deg)}
+</style></head><body><div id="t">
+<svg class="a" style="left:0;top:0" width="1280" height="720" id="s"></svg>
+<div class="a logo"><i>B</i>Business English Brief</div>
+<div class="a l1">レアアースは<br><b>中国頼み</b></div>
+<div class="a num">磁石の94%</div>
+<div class="a sub">世界の永久磁石の中国製の割合(2024年)</div>
+<div class="a pill">single-sourced</div>
+<div class="a tag">英語で学ぶ世界経済</div>
+</div>
+<script>
+const s=document.getElementById('s'),ns='http://www.w3.org/2000/svg';
+function el(t,a,p){const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);(p||s).appendChild(n);return n}
+const ox=1030,oy=420;
+el('ellipse',{cx:ox,cy:oy+190,rx:230,ry:36,fill:'#000',opacity:.07});
+const m=el('g',{transform:`translate(${ox},${oy+20})`});
+el('path',{d:'M-150,-40 L-150,40 A150,150 0 0 0 150,40 L150,-40 L80,-40 L80,40 A80,80 0 0 1 -80,40 L-80,-40 Z',fill:'#DE4A28'},m);
+el('rect',{x:-150,y:-110,width:70,height:70,fill:'#C9CDD6'},m);el('rect',{x:80,y:-110,width:70,height:70,fill:'#C9CDD6'},m);
+[[-127,-132],[-103,-132],[-115,-156],[103,-132],[127,-132],[115,-156]].forEach(([x,y],i)=>el('rect',{x:x-11,y:y-11,width:22,height:22,rx:4,fill:i%2?'#606068':'#8E8E96'},m));
+const t=el('g',{transform:`translate(${ox+150},${oy+150}) rotate(6)`});
+el('rect',{x:-55,y:-55,width:110,height:110,rx:14,fill:'#1A365D'},t);
+const a=el('text',{x:0,y:18,'text-anchor':'middle','font-size':56,'font-weight':900,fill:'#fff','font-family':'Inter'},t);a.textContent='Nd';
+</script></body></html>

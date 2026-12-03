@@ -1,0 +1,108 @@
+{
+ "title": "Rare Earths (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'>調達先が<b>1社だけ</b>。<br>英語で?</div><div class='e'>single-sourced</div>"
+ },
+ "scenes": [
+  {
+   "id": "chain",
+   "chapter": "",
+   "vis": {
+    "type": "bars",
+    "title": "China's share of magnet rare earths, 2024",
+    "title_jp": "磁石用レアアースの中国シェア(2024年)",
+    "items": [
+     {
+      "label": "Mining 採掘",
+      "value": 60,
+      "display": "60%",
+      "color": "navy"
+     },
+     {
+      "label": "Refining 精製",
+      "value": 91,
+      "display": "91%",
+      "color": "navy"
+     },
+     {
+      "label": "Magnets 磁石",
+      "value": 94,
+      "display": "94%",
+      "color": "red"
+     }
+    ],
+    "note": "Source: IEA, Rare Earth Elements (2026)",
+    "at": [
+     1,
+     2,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Rare earth magnets run EV motors and factory robots.",
+     "jp": "レアアース磁石は、EVのモーターや工場のロボットを動かします。",
+     "hl": [
+      "magnets",
+      "磁石"
+     ]
+    },
+    {
+     "en": "China mines about 60% of magnet rare earths.",
+     "jp": "磁石用レアアースの採掘は、中国が約60%。",
+     "hl": [
+      "60%",
+      "60%"
+     ]
+    },
+    {
+     "en": "It refines 91%, and makes 94% of the magnets.",
+     "jp": "精製は91%、磁石の製造は94%です。",
+     "hl": [
+      "94%",
+      "94%"
+     ]
+    },
+    {
+     "en": "When a part comes from just one supplier, it is single-sourced.",
+     "jp": "部品の調達先が1社だけなら、「single-sourced」です。",
+     "hl": [
+      "single-sourced",
+      "1社だけ"
+     ]
+    },
+    {
+     "en": "At work: This motor part is single-sourced, so we need a backup.",
+     "jp": "仕事なら「このモーター部品は調達先が1社だけなので、代わりが必要です」。",
+     "hl": [
+      "single-sourced",
+      "1社だけ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "This part is single-sourced.",
+    "jp": "調達先が1社だけ",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "So what is Japan doing about it? Watch the full video.",
+     "jp": "では日本はどう備えている? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}
