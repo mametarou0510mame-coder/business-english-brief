@@ -496,6 +496,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "phone") extra = phoneArt(svg, 1400, 500);
   if (v.art === "yen") extra = yenArt(svg, 1400, 560);
   if (v.art === "magnet") extra = magnetArt(svg, 1400, 540);
+  if (v.art === "cocoa") extra = cocoaArt(svg, 1400, 540);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -999,5 +1000,32 @@ function magnetArt(svg, ox, oy) {
     bits.forEach((b, i) => { const k = E.easeIO((ts - 0.9 - i * 0.12) / 0.9);
       const row = [0, 0, 0, 0, 1, 1][i], tx = ox + E.lerp(b.x, (b.x < 0 ? -115 : 115) + (i % 2 ? 12 : -12) * (1 - row), k) - 11, ty = oy + E.lerp(b.y, -82 - row * 24, k) - 11;
       b.r.setAttribute("opacity", E.ease((ts - 0.8 - i * 0.12) / 0.3)); b.r.setAttribute("transform", `translate(${tx},${ty}) rotate(${(1 - k) * 45})`); });
+  } };
+}
+
+// ---------------------------------------------------------------- added 2026-12-04 (cocoa-chocolate): cocoa pod with a falling arrow, chocolate bar with a rising arrow
+function cocoaArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 200, rx: 330, ry: 42, fill: "#000", opacity: .07 }, g);
+  const pod = E.el("g", {}, g);                                                     // cocoa pod (left)
+  E.el("ellipse", { cx: 0, cy: 0, rx: 85, ry: 150, fill: "#C98A2B" }, pod);
+  [-50, -18, 18, 50].forEach(x => E.el("path", { d: `M${x},-135 Q${x * 1.25},0 ${x},135`, fill: "none", stroke: "#9A6418", "stroke-width": 6, opacity: .7 }, pod));
+  E.el("rect", { x: -10, y: -182, width: 20, height: 40, rx: 6, fill: "#5B7A3A" }, pod);
+  const bar = E.el("g", {}, g);                                                     // chocolate bar (right)
+  E.el("rect", { x: -110, y: -150, width: 220, height: 300, rx: 16, fill: "#5A3520" }, bar);
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 2; c++)
+    E.el("rect", { x: -92 + c * 96, y: -132 + r * 70, width: 88, height: 60, rx: 8, fill: "#6E4329", stroke: "#4A2A18", "stroke-width": 3 }, bar);
+  E.el("path", { d: "M-110,70 L110,70 L110,150 L-110,150 Z", fill: "#1A365D" }, bar);   // wrapper
+  const arrow = (col, up) => { const a = E.el("g", {}, g);
+    E.el("rect", { x: -13, y: -70, width: 26, height: 110, rx: 6, fill: col }, a);
+    E.el("polygon", { points: up ? "-42,-62 42,-62 0,-118" : "-42,32 42,32 0,88", fill: col }, a); return a; };
+  const dn = arrow("#DE4A28", false), upA = arrow("#1A365D", true);
+  return { update(ts) {
+    const p = E.back((ts - 0.2) / 0.6), q = E.back((ts - 0.5) / 0.6);
+    pod.setAttribute("opacity", E.clamp(p * 2)); pod.setAttribute("transform", `translate(${ox - 170},${oy + 30}) rotate(-12) scale(${0.7 + 0.3 * E.clamp(p)})`);
+    bar.setAttribute("opacity", E.clamp(q * 2)); bar.setAttribute("transform", `translate(${ox + 170},${oy + 40}) rotate(6) scale(${0.7 + 0.3 * E.clamp(q)})`);
+    const a = E.easeIO((ts - 1.0) / 0.8), b = E.easeIO((ts - 1.4) / 0.8);
+    dn.setAttribute("opacity", E.ease((ts - 1.0) / 0.3)); dn.setAttribute("transform", `translate(${ox - 330},${oy - 190 + 60 * a})`);
+    upA.setAttribute("opacity", E.ease((ts - 1.4) / 0.3)); upA.setAttribute("transform", `translate(${ox + 340},${oy - 80 - 60 * b})`);
   } };
 }

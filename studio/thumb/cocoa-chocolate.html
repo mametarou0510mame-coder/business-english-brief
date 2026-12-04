@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0} #t{position:relative;width:1280px;height:720px;overflow:hidden;background:#F7F5F0;font-family:Inter,"Noto Sans CJK JP",sans-serif;
+background-image:linear-gradient(#ECE8E0 1px,transparent 1px),linear-gradient(90deg,#ECE8E0 1px,transparent 1px);background-size:48px 48px}
+.a{position:absolute}
+.l1{left:56px;top:70px;font:900 112px "Noto Sans CJK JP";color:#1C1C1E;line-height:1.08;letter-spacing:-.02em}
+.l1 b{color:#DE4A28}
+.num{left:60px;top:345px;font:900 104px Inter;color:#DE4A28;letter-spacing:-.03em}
+.sub{left:64px;top:492px;font:700 34px "Noto Sans CJK JP";color:#606068}
+.pill{left:60px;top:560px;background:#1A365D;color:#fff;font:800 46px Inter;border-radius:44px;padding:10px 34px}
+.logo{left:40px;top:24px;display:flex;gap:10px;align-items:center;font:700 22px Inter;color:#1C1C1E}
+.logo i{width:34px;height:34px;border-radius:8px;background:#DE4A28;color:#fff;display:grid;place-items:center;font:900 22px Inter;font-style:normal}
+.tag{right:36px;top:26px;background:#DE4A28;color:#fff;font:900 30px "Noto Sans CJK JP";border-radius:12px;padding:6px 18px;transform:rotate(3deg)}
+</style></head><body><div id="t">
+<svg class="a" style="left:0;top:0" width="1280" height="720" id="s"></svg>
+<div class="a logo"><i>B</i>Business English Brief</div>
+<div class="a l1">カカオ安なのに<br><b>チョコは高い</b></div>
+<div class="a num">カカオ−78%</div>
+<div class="a sub">カカオ先物、最高値から2026年3月まで</div>
+<div class="a pill">pass on</div>
+<div class="a tag">英語で学ぶ世界経済</div>
+</div>
+<script>
+const s=document.getElementById('s'),ns='http://www.w3.org/2000/svg';
+function el(t,a,p){const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);(p||s).appendChild(n);return n}
+const ox=1028,oy=420;const W=el('g',{transform:'translate(290,120) scale(.72)'});
+el('ellipse',{cx:ox,cy:oy+200,rx:250,ry:36,fill:'#000',opacity:.07},W);
+const p=el('g',{transform:`translate(${ox-120},${oy+40}) rotate(-12)`},W);
+el('ellipse',{cx:0,cy:0,rx:80,ry:140,fill:'#C98A2B'},p);
+[-46,-16,16,46].forEach(x=>el('path',{d:`M${x},-126 Q${x*1.25},0 ${x},126`,fill:'none',stroke:'#9A6418','stroke-width':6,opacity:.7},p));
+el('rect',{x:-10,y:-172,width:20,height:38,rx:6,fill:'#5B7A3A'},p);
+const b=el('g',{transform:`translate(${ox+120},${oy+50}) rotate(6)`},W);
+el('rect',{x:-100,y:-140,width:200,height:280,rx:16,fill:'#5A3520'},b);
+for(let r=0;r<4;r++)for(let c=0;c<2;c++)el('rect',{x:-84+c*88,y:-124+r*64,width:80,height:54,rx:8,fill:'#6E4329',stroke:'#4A2A18','stroke-width':3},b);
+el('rect',{x:-100,y:64,width:200,height:76,fill:'#1A365D'},b);
+const ar=(x,y,col,up)=>{const g=el('g',{transform:`translate(${x},${y})`},W);el('rect',{x:-13,y:-60,width:26,height:100,rx:6,fill:col},g);el('polygon',{points:up?'-40,-54 40,-54 0,-108':'-40,32 40,32 0,86',fill:col},g)};
+ar(ox-130,oy-300,'#DE4A28',false);ar(ox+130,oy-200,'#1A365D',true);
+</script></body></html>
+
