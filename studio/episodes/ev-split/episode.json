@@ -1,0 +1,1113 @@
+{
+ "title": "The Great EV Split",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE EV SPLIT",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "BYD sales outside China, Jan–Nov 2026",
+    "value": 85,
+    "decimals": 0,
+    "prefix": "+",
+    "suffix": "%",
+    "tag": "1.69 million cars, year on year",
+    "sub": "BYDの中国国外での販売は前年比85%増",
+    "src": "Source: BYD data via CnEVPost (Dec 1, 2026)",
+    "art": "ev",
+    "num_at": 0,
+    "tag_at": 0
+   },
+   "beats": [
+    {
+     "en": "China's BYD sold 85% more cars outside China this year.",
+     "jp": "中国のBYDは今年、中国の外で85%も多く車を売りました。",
+     "hl": [
+      "85% more",
+      "85%も多く"
+     ]
+    },
+    {
+     "en": "Yet Honda said its EV plans would cost it 2.5 trillion yen.",
+     "jp": "一方ホンダは、EV戦略の見直しで2.5兆円の影響が出ると発表しました。",
+     "hl": [
+      "2.5 trillion yen",
+      "2.5兆円"
+     ]
+    },
+    {
+     "en": "So, have electric cars hit a wall?",
+     "jp": "では、電気自動車は壁にぶつかったのでしょうか。",
+     "hl": [
+      "hit a wall",
+      "壁にぶつかった"
+     ]
+    },
+    {
+     "en": "Today: EVs are not dying. The market is splitting in two.",
+     "jp": "今日のテーマ。EVは終わっていません。市場が2つに割れているのです。",
+     "hl": [
+      "splitting",
+      "割れている"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "regions",
+   "chapter": "WHERE EVS SELL",
+   "vis": {
+    "type": "bars",
+    "title": "EV sales, Jan–Oct 2026 (million)",
+    "title_jp": "EVの販売台数(2026年1〜10月・百万台)",
+    "items": [
+     {
+      "label": "China",
+      "value": 9.1,
+      "display": "9.1M",
+      "color": "navy"
+     },
+     {
+      "label": "Europe",
+      "value": 4.5,
+      "display": "4.5M",
+      "color": "red"
+     },
+     {
+      "label": "Rest of world",
+      "value": 2.6,
+      "display": "2.6M",
+      "color": "red"
+     },
+     {
+      "label": "N. America",
+      "value": 1.3,
+      "display": "1.3M",
+      "color": "muted"
+     }
+    ],
+    "note": "Source: Benchmark Mineral Intelligence (EVs = battery EVs + plug-in hybrids)",
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "First, the big picture. About 17.5 million EVs were sold worldwide by October.",
+     "jp": "まず全体像。10月までに世界で約1,750万台のEVが売れました。",
+     "hl": [
+      "17.5 million",
+      "1,750万台"
+     ]
+    },
+    {
+     "en": "China is still the biggest market, with about 9.1 million.",
+     "jp": "最大の市場は今も中国で、約910万台です。",
+     "hl": [
+      "biggest market",
+      "最大の市場"
+     ]
+    },
+    {
+     "en": "Europe comes next, with about 4.5 million.",
+     "jp": "次がヨーロッパで、約450万台。",
+     "hl": [
+      "Europe",
+      "ヨーロッパ"
+     ]
+    },
+    {
+     "en": "The rest of the world, places like Brazil and Australia, bought 2.6 million.",
+     "jp": "ブラジルやオーストラリアなど、その他の地域は260万台。",
+     "hl": [
+      "rest of the world",
+      "その他の地域"
+     ]
+    },
+    {
+     "en": "North America is far behind, at about 1.3 million.",
+     "jp": "北米は大きく遅れて、約130万台です。",
+     "hl": [
+      "far behind",
+      "大きく遅れて"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "growth",
+   "chapter": "WHERE EVS SELL",
+   "vis": {
+    "type": "cards",
+    "title": "Change from a year ago (Jan–Oct)",
+    "title_jp": "前年からの増減(1〜10月)",
+    "items": [
+     {
+      "title": "Rest of world",
+      "jp": "その他の地域",
+      "value": "+93%",
+      "note": "(BMI)",
+      "color": "red"
+     },
+     {
+      "title": "Europe",
+      "jp": "ヨーロッパ",
+      "value": "+31%",
+      "note": "(BMI)",
+      "color": "red"
+     },
+     {
+      "title": "China",
+      "jp": "中国",
+      "value": "−11%",
+      "note": "(BMI)",
+      "color": "navy"
+     },
+     {
+      "title": "N. America",
+      "jp": "北米",
+      "value": "−21%",
+      "note": "(BMI)",
+      "color": "muted"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Now look at growth. This is where the split appears.",
+     "jp": "次に伸び率を見ます。ここで「分かれ目」が見えます。",
+     "hl": [
+      "the split",
+      "分かれ目"
+     ]
+    },
+    {
+     "en": "In the rest of the world, EV sales almost doubled.",
+     "jp": "その他の地域では、EVの販売がほぼ2倍になりました。",
+     "hl": [
+      "almost doubled",
+      "ほぼ2倍"
+     ]
+    },
+    {
+     "en": "Europe grew by 31%.",
+     "jp": "ヨーロッパは31%増。",
+     "hl": [
+      "31%",
+      "31%"
+     ]
+    },
+    {
+     "en": "But sales inside China fell 11%, after years of fast growth.",
+     "jp": "でも中国国内は、長く急成長したあとで11%減りました。",
+     "hl": [
+      "fell 11%",
+      "11%減り"
+     ]
+    },
+    {
+     "en": "And North America fell 21%.",
+     "jp": "そして北米は21%減です。",
+     "hl": [
+      "21%",
+      "21%"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "chapter": "WHY AMERICA SLOWED",
+   "vis": {
+    "type": "flow",
+    "title": "Why US EV sales slowed",
+    "title_jp": "米国でEVが減速した流れ",
+    "items": [
+     {
+      "title": "Tax credit ended",
+      "jp": "7,500ドルの購入支援が終了",
+      "color": "navy"
+     },
+     {
+      "title": "Looser rules",
+      "jp": "燃費規制の緩和",
+      "color": "navy"
+     },
+     {
+      "title": "Sales fell",
+      "jp": "新車に占める割合 8.3%→5.1%",
+      "color": "amber"
+     },
+     {
+      "title": "Write-downs",
+      "jp": "巨額の評価損",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why did America slow down? Policy changed.",
+     "jp": "なぜ米国は減速したのか。政策が変わったからです。",
+     "hl": [
+      "Policy changed",
+      "政策が変わった"
+     ]
+    },
+    {
+     "en": "The US government ended its 7,500-dollar tax credit for EV buyers.",
+     "jp": "米政府は、EV購入者への7,500ドルの税額控除を打ち切りました。",
+     "hl": [
+      "tax credit",
+      "税額控除"
+     ]
+    },
+    {
+     "en": "It also relaxed fuel economy rules, so carmakers felt less pressure.",
+     "jp": "燃費規制も緩め、メーカーへの圧力が弱まりました。",
+     "hl": [
+      "less pressure",
+      "圧力が弱まり"
+     ]
+    },
+    {
+     "en": "In January, EVs were about 5% of new US cars, down from 8%.",
+     "jp": "1月、米国の新車に占めるEVは約5%。前年の8%から下がりました。",
+     "hl": [
+      "about 5%",
+      "約5%"
+     ]
+    },
+    {
+     "en": "So carmakers wrote down the value of their EV investments.",
+     "jp": "そこでメーカーは、EVへの投資の価値を減らす「評価損」を計上しました。",
+     "hl": [
+      "wrote down",
+      "評価損"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writedowns",
+   "chapter": "WHY AMERICA SLOWED",
+   "vis": {
+    "type": "bars",
+    "title": "EV write-downs and charges, US$ billion",
+    "title_jp": "EV関連の評価損・損失(10億ドル)",
+    "items": [
+     {
+      "label": "Stellantis",
+      "value": 26.5,
+      "display": "$26.5B",
+      "color": "navy"
+     },
+     {
+      "label": "Ford",
+      "value": 19.5,
+      "display": "$19.5B",
+      "color": "navy"
+     },
+     {
+      "label": "Honda",
+      "value": 15.7,
+      "display": "$15.7B",
+      "color": "red"
+     },
+     {
+      "label": "GM",
+      "value": 6,
+      "display": "$6B",
+      "color": "navy"
+     },
+     {
+      "label": "Porsche",
+      "value": 4.5,
+      "display": "$4.5B",
+      "color": "navy"
+     }
+    ],
+    "note": "Source: Autocar Professional / Reuters (as of March 2026)",
+    "at": [
+     1,
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "By March, five big carmakers had written down about 72 billion dollars.",
+     "jp": "3月までに、大手5社の評価損は約720億ドルに達しました。",
+     "hl": [
+      "72 billion dollars",
+      "720億ドル"
+     ]
+    },
+    {
+     "en": "Stellantis and Ford took the biggest hits.",
+     "jp": "最も大きかったのは、ステランティスとフォードです。",
+     "hl": [
+      "biggest hits",
+      "最も大きかった"
+     ]
+    },
+    {
+     "en": "Honda's charge was up to 15.7 billion dollars.",
+     "jp": "ホンダの損失は、最大157億ドルでした。",
+     "hl": [
+      "15.7 billion",
+      "157億ドル"
+     ]
+    },
+    {
+     "en": "GM and Porsche also cut the value of their EV plans.",
+     "jp": "GMとポルシェも、EV計画の価値を引き下げました。",
+     "hl": [
+      "cut the value",
+      "引き下げ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "chapter": "CHINA GOES ABROAD",
+   "vis": {
+    "type": "map",
+    "title": "China's carmakers look abroad",
+    "title_jp": "海外に向かう中国のEV",
+    "markers": [
+     {
+      "label": "China",
+      "jp": "中国",
+      "lat": 32,
+      "lon": 110,
+      "color": "red"
+     },
+     {
+      "label": "Brazil",
+      "jp": "ブラジル",
+      "lat": -12,
+      "lon": -50,
+      "color": "navy"
+     },
+     {
+      "label": "Australia",
+      "jp": "オーストラリア",
+      "lat": -25,
+      "lon": 134,
+      "color": "navy",
+      "dx": -360,
+      "dy": 70
+     }
+    ],
+    "arcs": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "at": [
+     0,
+     2,
+     2
+    ],
+    "arc_at": [
+     2,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Meanwhile, Chinese carmakers have a problem at home.",
+     "jp": "一方、中国のメーカーは国内に悩みを抱えています。",
+     "hl": [
+      "at home",
+      "国内"
+     ]
+    },
+    {
+     "en": "BYD's sales in China have fallen for 19 months in a row.",
+     "jp": "BYDの中国国内の販売は、19か月連続で前年を下回っています。",
+     "hl": [
+      "19 months in a row",
+      "19か月連続"
+     ]
+    },
+    {
+     "en": "So they are leaning on exports. Markets like Brazil and Australia are growing fast.",
+     "jp": "そこで輸出に頼っています。ブラジルやオーストラリアなどの市場が急成長中です。",
+     "hl": [
+      "exports",
+      "輸出"
+     ]
+    },
+    {
+     "en": "In October, China exported almost 600,000 new-energy cars, a monthly record.",
+     "jp": "10月、中国の新エネルギー車の輸出は約60万台で、月間の過去最高でした。",
+     "hl": [
+      "a monthly record",
+      "月間の過去最高"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "byd",
+   "chapter": "CHINA GOES ABROAD",
+   "vis": {
+    "type": "versus",
+    "title": "BYD, Jan–Nov 2026 (vs. a year ago)",
+    "title_jp": "BYDの販売(2026年1〜11月・前年比)",
+    "left": {
+     "title": "Abroad",
+     "jp": "中国の外 約169万台",
+     "value": "+85%",
+     "color": "red"
+    },
+    "right": {
+     "title": "In China",
+     "jp": "中国国内 約244万台",
+     "value": "−25%",
+     "color": "navy"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "BYD, China's biggest EV maker, shows this clearly.",
+     "jp": "中国最大のEVメーカー、BYDを見るとよくわかります。",
+     "hl": [
+      "BYD",
+      "BYD"
+     ]
+    },
+    {
+     "en": "Outside China, it sold about 1.69 million cars this year, up 85%.",
+     "jp": "中国の外では、今年約169万台を販売。85%増です。",
+     "hl": [
+      "up 85%",
+      "85%増"
+     ]
+    },
+    {
+     "en": "Inside China, its sales fell about 25%.",
+     "jp": "中国国内の販売は、約25%減りました。",
+     "hl": [
+      "fell about 25%",
+      "約25%減り"
+     ]
+    },
+    {
+     "en": "Abroad is now about 41% of its sales. In 2022, it was tiny.",
+     "jp": "今や販売の約41%が海外。2022年には、ごくわずかでした。",
+     "hl": [
+      "about 41%",
+      "約41%"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quote",
+   "chapter": "CHINA GOES ABROAD",
+   "vis": {
+    "type": "quote",
+    "text": "The US market has stabilised at a lower level rather than recovered.",
+    "jp": "米国市場は回復したのではなく、低い水準で落ち着いた",
+    "by": "Charles Lester, Benchmark Mineral Intelligence (Nov 2026)"
+   },
+   "beats": [
+    {
+     "en": "In October, North American EV sales rose for the first time this year.",
+     "jp": "10月、北米のEV販売は今年初めて前年を上回りました。",
+     "hl": [
+      "for the first time",
+      "初めて"
+     ]
+    },
+    {
+     "en": "But one analyst says that is not a real comeback.",
+     "jp": "でも、ある専門家は、本当の回復ではないと言います。",
+     "hl": [
+      "not a real comeback",
+      "本当の回復ではない"
+     ]
+    },
+    {
+     "en": "Last October was already weak, after the tax credit ended.",
+     "jp": "前年の10月は、税額控除が終わった後で、もともと弱かったのです。",
+     "hl": [
+      "already weak",
+      "もともと弱かった"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "japan",
+   "chapter": "IN JAPAN",
+   "vis": {
+    "type": "cards",
+    "title": "Honda's EV reset",
+    "title_jp": "ホンダのEV戦略見直し",
+    "items": [
+     {
+      "title": "Net loss",
+      "jp": "2026年3月期の純損益",
+      "value": "−¥690B",
+      "note": "first in almost 70 years (Reuters)",
+      "color": "red"
+     },
+     {
+      "title": "Total impact",
+      "jp": "2年間でのEV関連の影響",
+      "value": "¥2.5T",
+      "note": "(nippon.com)",
+      "color": "navy"
+     },
+     {
+      "title": "New focus",
+      "jp": "ハイブリッドとインドへ",
+      "value": "Hybrids",
+      "note": "(nippon.com)",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "For Japan, Honda is the clearest example.",
+     "jp": "日本では、ホンダが最もわかりやすい例です。",
+     "hl": [
+      "clearest example",
+      "わかりやすい例"
+     ]
+    },
+    {
+     "en": "It expects a net loss of 690 billion yen, its first in almost 70 years.",
+     "jp": "6,900億円の純損失を見込み、約70年ぶりの赤字です。",
+     "hl": [
+      "net loss",
+      "純損失"
+     ]
+    },
+    {
+     "en": "It stopped some 0 Series models planned for its plant in Ohio.",
+     "jp": "オハイオ工場で作る予定だった0シリーズの一部を止めました。",
+     "hl": [
+      "stopped",
+      "止めました"
+     ]
+    },
+    {
+     "en": "Now it is pivoting from EVs to hybrids, and putting more effort into India.",
+     "jp": "今はEVからハイブリッドへ方針を転換し、インドにも力を入れています。",
+     "hl": [
+      "pivoting",
+      "方針を転換"
+     ]
+    },
+    {
+     "en": "Honda's CEO said he regretted not having more options.",
+     "jp": "ホンダの社長は、選択肢を複数持っていなかったことを悔やんでいると述べました。",
+     "hl": [
+      "more options",
+      "選択肢を複数"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Market by market",
+      "jp": "国ごとに見る",
+      "color": "navy"
+     },
+     {
+      "title": "Keep options",
+      "jp": "選択肢を残す",
+      "color": "navy"
+     },
+     {
+      "title": "Watch policy",
+      "jp": "政策の変化を追う",
+      "color": "amber"
+     },
+     {
+      "title": "New rivals",
+      "jp": "新しい競争相手",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ]
+    },
+    {
+     "en": "First, don't trust one global number. Look at each market.",
+     "jp": "まず、世界全体の数字だけを信じない。市場ごとに見ましょう。",
+     "hl": [
+      "each market",
+      "市場ごと"
+     ]
+    },
+    {
+     "en": "Second, keep more than one option, as Honda learned the hard way.",
+     "jp": "次に、選択肢を1つに絞らない。ホンダが痛い思いをして学んだことです。",
+     "hl": [
+      "more than one option",
+      "選択肢を1つに絞らない"
+     ]
+    },
+    {
+     "en": "Third, watch policy. One law can change demand in a year.",
+     "jp": "3つ目、政策を見る。法律ひとつで、1年で需要が変わります。",
+     "hl": [
+      "watch policy",
+      "政策を見る"
+     ]
+    },
+    {
+     "en": "And watch Chinese makers. They are pushing hard into new markets.",
+     "jp": "そして中国メーカーに注目。新しい市場に強く攻め込んでいます。",
+     "hl": [
+      "new markets",
+      "新しい市場"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "BYD slowing",
+      "jp": "BYDの11月の伸び",
+      "value": "+4%",
+      "note": "slowest since June (CnEVPost)",
+      "color": "navy"
+     },
+     {
+      "title": "Plug-in hybrids",
+      "jp": "BYDのPHV販売(11月)",
+      "value": "−28%",
+      "note": "y/y (CnEVPost)",
+      "color": "red"
+     },
+     {
+      "title": "Tailwinds fade",
+      "jp": "ブラジルの追い風は弱まる見通し",
+      "value": "Brazil",
+      "note": "(BMI)",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "But there is another side to this story.",
+     "jp": "でも、別の見方もあります。",
+     "hl": [
+      "another side",
+      "別の見方"
+     ]
+    },
+    {
+     "en": "BYD's total growth is slowing. In November, it was just 4%.",
+     "jp": "BYDの全体の伸びは鈍っています。11月はわずか4%でした。",
+     "hl": [
+      "slowing",
+      "鈍って"
+     ]
+    },
+    {
+     "en": "Its plug-in hybrid sales fell 28% from a year earlier.",
+     "jp": "プラグインハイブリッドの販売は、前年より28%減りました。",
+     "hl": [
+      "fell 28%",
+      "28%減り"
+     ]
+    },
+    {
+     "en": "And BMI expects some drivers of Brazil's EV boom to ease.",
+     "jp": "BMIは、ブラジルのEVブームを支える要因の一部が弱まる見通しを示しています。",
+     "hl": [
+      "ease",
+      "弱まる"
+     ]
+    },
+    {
+     "en": "So the split is real, but no side is a sure winner yet.",
+     "jp": "分かれ目は本物です。でも、まだ確実な勝者はいません。",
+     "hl": [
+      "sure winner",
+      "確実な勝者"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "write down",
+      "jp": "評価損を計上する",
+      "key": "write down",
+      "ex": "We had to write down the value of the old equipment.",
+      "ex_jp": "古い設備の評価損を計上しなければなりませんでした。"
+     },
+     {
+      "en": "pivot to",
+      "jp": "〜へ方針を転換する",
+      "key": "pivot to",
+      "ex": "Our team decided to pivot to online sales.",
+      "ex_jp": "私たちのチームは、オンライン販売へ方針転換することにしました。"
+     },
+     {
+      "en": "hedge our bets",
+      "jp": "(一つに賭けず)リスクを分散する",
+      "key": "hedge our bets",
+      "ex": "Let's hedge our bets and keep both suppliers for now.",
+      "ex_jp": "リスクを分散して、当面は両方の仕入れ先を残しましょう。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1
+    },
+    {
+     "en": "write down.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "write down",
+      ""
+     ],
+     "step": "say",
+     "ph": 0
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5
+    },
+    {
+     "en": "We had to write down the value of the old equipment.",
+     "jp": "古い設備の評価損を計上しなければなりませんでした。",
+     "hl": [
+      "write down",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0
+    },
+    {
+     "en": "We had to write down the value of the old equipment.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "write down",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0
+    },
+    {
+     "en": "pivot to.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "pivot to",
+      ""
+     ],
+     "step": "say",
+     "ph": 1
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5
+    },
+    {
+     "en": "Our team decided to pivot to online sales.",
+     "jp": "私たちのチームは、オンライン販売へ方針転換することにしました。",
+     "hl": [
+      "pivot to",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1
+    },
+    {
+     "en": "Our team decided to pivot to online sales.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "pivot to",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0
+    },
+    {
+     "en": "hedge our bets.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "hedge our bets",
+      ""
+     ],
+     "step": "say",
+     "ph": 2
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5
+    },
+    {
+     "en": "Let's hedge our bets and keep both suppliers for now.",
+     "jp": "リスクを分散して、当面は両方の仕入れ先を残しましょう。",
+     "hl": [
+      "hedge our bets",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2
+    },
+    {
+     "en": "Let's hedge our bets and keep both suppliers for now.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "hedge our bets",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "write down",
+     "pivot to",
+     "hedge our bets"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "title": "The Great EV Split|EVは失速?それとも拡大?世界で割れる電気自動車【英語で学ぶ世界経済】",
+  "summary": "ホンダはEV戦略の見直しで2年間に2.5兆円の影響が出るとし、約70年ぶりの赤字を見込みました(ロイター、nippon.com)。米国では7,500ドルの税額控除の終了などでEV販売が落ち、大手5社の評価損は約720億ドルに(Autocar Professional)。一方、2026年1〜10月の世界のEV販売は約1,750万台で、ヨーロッパは31%増、ブラジルやオーストラリアなどその他の地域は93%増(Benchmark Mineral Intelligence)。中国のBYDは国内販売が約25%減る中、中国の外で約169万台(85%増)を売りました(CnEVPost)。EVが「終わった」のではなく、市場が2つに割れている理由と、日本で働く人が考えたいこと、そしてBYDの伸びの鈍化といった反対の見方も、英語のナレーションと英日字幕で解説します。投資を勧めるものではありません。",
+  "phrases": [
+   [
+    "write down",
+    "評価損を計上する"
+   ],
+   [
+    "pivot to",
+    "〜へ方針を転換する"
+   ],
+   [
+    "hedge our bets",
+    "(一つに賭けず)リスクを分散する"
+   ]
+  ],
+  "sources": [
+   [
+    "CnEVPost (2026-12-01): BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
+    "https://cnevpost.com/2026/12/01/byd-nev-sales-nov-2026/"
+   ],
+   [
+    "Yicai Global (2026-11-10): BYD Raises Annual Overseas Sales Forecast 38% to 1.8 Mln Vehicles",
+    "https://www.yicaiglobal.com/news/chinese-nev-giant-byd-raises-annual-overseas-sales-forecast-by-38"
+   ],
+   [
+    "EV Infrastructure News (2026-11-12): Global EV sales up 8% YoY to 2.09 million in October 2026 (Benchmark Mineral Intelligence)",
+    "https://www.evinfrastructurenews.com/emobility/global-ev-sales-up-to-2-million-october-2026"
+   ],
+   [
+    "Autocar Professional (2026-03-16): The $72 Billion EV Retreat: How Global Automakers Are Cutting Their Losses",
+    "https://www.autocarpro.in/news/the-$72-billion-ev-retreat-how-global-automakers-are-cutting-their-losses-131645"
+   ],
+   [
+    "Reuters via CTV News (2026-03-12): Honda flags first annual loss, hit by US$15.7 billion EV charge",
+    "https://www.ctvnews.ca/business/article/honda-flags-first-annual-loss-hit-by-us157-billion-ev-charge/"
+   ],
+   [
+    "nippon.com (2026-05-14): Honda, Hit by Massive Losses, Moves to Rethink EV Strategy",
+    "https://www.nippon.com/en/in-depth/d01225/"
+   ],
+   [
+    "City AM (2026-02-15): Carmakers swallow $65bn EV hit as UK bucks slowdown",
+    "https://www.cityam.com/carmakers-swallow-65bn-ev-hit-as-uk-bucks-slowdown/"
+   ]
+  ],
+  "tags": [
+   "EV",
+   "電気自動車",
+   "BYD",
+   "ホンダ",
+   "中国",
+   "自動車業界",
+   "ハイブリッド",
+   "ビジネス英語",
+   "英語学習",
+   "世界経済"
+  ],
+  "thumb": "studio/thumb/ev-split.jpg",
+  "short": {
+   "file": "short.mp4",
+   "title": "「評価損を計上する」。英語で言うと? #ビジネス英語 #shorts",
+   "ig_caption": "「評価損を計上する」、英語で何と言う?\n\n✅ write down\n評価損を計上する\n\n例文:We had to write down the value of the old equipment.\n(古い設備の評価損を計上しなければなりませんでした。)\n\n米国でEVが減速し、大手5社のEV関連の評価損は約720億ドルに(Autocar Professional)。一方、BYDは中国の外で85%増。\n📌 保存して、次の会議前に見返そう\n▼ くわしい解説はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #電気自動車 #EV #経済ニュース #英日字幕"
+  },
+  "carousel_caption": "ホンダはEV戦略の見直しで2.5兆円の影響。でも中国のBYDは、中国の外での販売を85%伸ばしました(2026年1〜11月、CnEVPost)。EVは終わったのではなく、市場が割れています。\n\nこのニュースから、会議で使える英語を3つ。\n\n1️⃣ write down\n評価損を計上する\n\n2️⃣ pivot to\n〜へ方針を転換する\n\n3️⃣ hedge our bets\nリスクを分散する\n\n📌 保存して、次の会議の前に見返そう\n▼ 英語ナレーションの解説動画はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #電気自動車 #EV #経済ニュース #英語フレーズ"
+ },
+ "carousel": {
+  "cover": "EVは終わった?<br><span style='color:#DE4A28'>いいえ、割れている</span>",
+  "num": "+85%",
+  "numSub": "BYDの中国国外での販売(2026年1〜11月・前年比)",
+  "src": "Source: BYD data via CnEVPost",
+  "phrases": [
+   {
+    "en": "write down",
+    "jp": "評価損を計上する",
+    "key": "write down",
+    "ex": "We had to write down the value of the old equipment.",
+    "ex_jp": "古い設備の評価損を計上しなければなりませんでした。"
+   },
+   {
+    "en": "pivot to",
+    "jp": "〜へ方針を転換する",
+    "key": "pivot to",
+    "ex": "Our team decided to pivot to online sales.",
+    "ex_jp": "私たちのチームは、オンライン販売へ方針転換することにしました。"
+   },
+   {
+    "en": "hedge our bets",
+    "jp": "(一つに賭けず)リスクを分散する",
+    "key": "hedge our bets",
+    "ex": "Let's hedge our bets and keep both suppliers for now.",
+    "ex_jp": "リスクを分散して、当面は両方の仕入れ先を残しましょう。"
+   }
+  ]
+ }
+}

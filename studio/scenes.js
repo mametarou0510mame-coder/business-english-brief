@@ -497,6 +497,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "yen") extra = yenArt(svg, 1400, 560);
   if (v.art === "magnet") extra = magnetArt(svg, 1400, 540);
   if (v.art === "cocoa") extra = cocoaArt(svg, 1400, 540);
+  if (v.art === "ev") extra = evArt(svg, 1400, 560);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1027,5 +1028,35 @@ function cocoaArt(svg, ox, oy) {
     const a = E.easeIO((ts - 1.0) / 0.8), b = E.easeIO((ts - 1.4) / 0.8);
     dn.setAttribute("opacity", E.ease((ts - 1.0) / 0.3)); dn.setAttribute("transform", `translate(${ox - 330},${oy - 190 + 60 * a})`);
     upA.setAttribute("opacity", E.ease((ts - 1.4) / 0.3)); upA.setAttribute("transform", `translate(${ox + 340},${oy - 80 - 60 * b})`);
+  } };
+}
+
+// ---------------------------------------------------------------- added 2026-12-05 (ev-split): electric car plugged into a charger, battery gauge, split arrows
+function evArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 150, rx: 340, ry: 40, fill: "#000", opacity: .07 }, g);
+  const car = E.el("g", {}, g);                                                     // car body
+  E.el("path", { d: "M-230,40 L-230,-10 Q-225,-40 -190,-48 L-120,-60 L-60,-120 Q-40,-135 0,-135 L90,-135 Q125,-135 145,-110 L190,-60 L215,-50 Q235,-42 235,-10 L235,40 Z", fill: "#1A365D" }, car);
+  E.el("path", { d: "M-95,-62 L-45,-112 L20,-112 L20,-62 Z", fill: "#DCE6F2" }, car);
+  E.el("path", { d: "M40,-62 L40,-112 L95,-112 Q115,-112 128,-96 L156,-62 Z", fill: "#DCE6F2" }, car);
+  [-130, 140].forEach(x => { E.el("circle", { cx: x, cy: 45, r: 50, fill: "#202024" }, car); E.el("circle", { cx: x, cy: 45, r: 20, fill: "#C9CDD6" }, car); });
+  const bolt = E.el("polygon", { points: "-12,-40 14,-40 2,-14 20,-14 -14,30 -4,0 -20,0", fill: "#FFD27A" }, car);
+  const chg = E.el("g", {}, g);                                                     // charger + cable
+  E.el("rect", { x: -40, y: -170, width: 80, height: 230, rx: 14, fill: "#FFFFFF", stroke: "#1A1A1E", "stroke-width": 5 }, chg);
+  E.el("rect", { x: -24, y: -146, width: 48, height: 60, rx: 6, fill: "#DE4A28" }, chg);
+  const cable = E.el("path", { d: "", fill: "none", stroke: "#1A1A1E", "stroke-width": 9, "stroke-linecap": "round" }, g);
+  const bat = E.el("g", {}, g);                                                     // battery gauge
+  E.el("rect", { x: -70, y: -34, width: 140, height: 68, rx: 12, fill: "#FFFFFF", stroke: "#1A1A1E", "stroke-width": 5 }, bat);
+  E.el("rect", { x: 70, y: -14, width: 12, height: 28, rx: 3, fill: "#1A1A1E" }, bat);
+  const fill = E.el("rect", { x: -60, y: -24, width: 0, height: 48, rx: 6, fill: "#3E8E5E" }, bat);
+  return { update(ts) {
+    const p = E.back((ts - 0.2) / 0.6), q = E.back((ts - 0.5) / 0.5);
+    car.setAttribute("opacity", E.clamp(p * 2)); car.setAttribute("transform", `translate(${ox - 60 - (1 - E.clamp(p)) * 120},${oy + 50})`);
+    chg.setAttribute("opacity", E.clamp(q * 2)); chg.setAttribute("transform", `translate(${ox + 300},${oy + 140 - 60}) scale(${0.7 + 0.3 * E.clamp(q)})`);
+    const c = E.ease((ts - 0.9) / 0.5);
+    cable.setAttribute("opacity", c); cable.setAttribute("d", `M${ox + 300},${oy + 110} Q${ox + 260},${oy + 190} ${ox + 175},${oy + 60}`);
+    bolt.setAttribute("opacity", 0.5 + 0.5 * Math.abs(Math.sin(ts * 3)));
+    const b = E.ease((ts - 0.7) / 0.4); bat.setAttribute("opacity", b); bat.setAttribute("transform", `translate(${ox - 40},${oy - 190})`);
+    fill.setAttribute("width", 120 * E.easeIO((ts - 1.0) / 1.6));
   } };
 }

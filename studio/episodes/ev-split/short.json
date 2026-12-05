@@ -1,0 +1,114 @@
+{
+ "title": "The EV Split (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'><b>評価損を計上</b>する。<br>英語で?</div><div class='e'>write down</div>"
+ },
+ "scenes": [
+  {
+   "id": "writedowns",
+   "chapter": "",
+   "vis": {
+    "type": "bars",
+    "title": "EV write-downs and charges, US$ billion",
+    "title_jp": "EV関連の評価損・損失(10億ドル)",
+    "items": [
+     {
+      "label": "Stellantis",
+      "value": 26.5,
+      "display": "$26.5B",
+      "color": "navy"
+     },
+     {
+      "label": "Ford",
+      "value": 19.5,
+      "display": "$19.5B",
+      "color": "navy"
+     },
+     {
+      "label": "Honda",
+      "value": 15.7,
+      "display": "$15.7B",
+      "color": "red"
+     },
+     {
+      "label": "GM",
+      "value": 6,
+      "display": "$6B",
+      "color": "navy"
+     },
+     {
+      "label": "Porsche",
+      "value": 4.5,
+      "display": "$4.5B",
+      "color": "navy"
+     }
+    ],
+    "note": "Source: Autocar Professional / Reuters (as of March 2026)",
+    "at": [
+     0,
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "In the US, EV sales slowed after a tax credit ended.",
+     "jp": "米国では、税額控除が終わってEVの販売が落ちました。",
+     "hl": [
+      "slowed",
+      "落ちました"
+     ]
+    },
+    {
+     "en": "So five big carmakers wrote down about 72 billion dollars.",
+     "jp": "そこで大手5社は、約720億ドルの評価損を計上しました。",
+     "hl": [
+      "wrote down",
+      "評価損"
+     ]
+    },
+    {
+     "en": "Honda's charge was up to 15.7 billion dollars.",
+     "jp": "ホンダの損失は、最大157億ドルでした。",
+     "hl": [
+      "15.7 billion",
+      "157億ドル"
+     ]
+    },
+    {
+     "en": "At work: We had to write down the value of the old equipment.",
+     "jp": "仕事なら「古い設備の評価損を計上しなければなりませんでした」。",
+     "hl": [
+      "write down",
+      "評価損"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "We had to write it down.",
+    "jp": "評価損を計上した",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "But BYD sold 85% more cars abroad. Why? Watch the full video.",
+     "jp": "でもBYDは海外で85%増。なぜ? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}
