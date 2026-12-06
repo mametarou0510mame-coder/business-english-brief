@@ -1,0 +1,984 @@
+{
+ "title": "Chips on the Move",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "CHIPS ON THE MOVE",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "TSMC's planned investment in the US",
+    "value": 365,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "B",
+    "tag": "+$100B announced Dec 4, 2026",
+    "sub": "TSMCの米国への投資計画(累計3,650億ドル)",
+    "src": "Source: Reuters via BNN Bloomberg (Dec 4, 2026)",
+    "art": "fab",
+    "num_at": 2,
+    "tag_at": 1
+   },
+   "beats": [
+    {
+     "en": "TSMC, the world's biggest contract chipmaker, just made another huge promise.",
+     "jp": "世界最大の半導体受託製造会社TSMCが、また大きな約束をしました。",
+     "hl": [
+      "huge promise",
+      "大きな約束"
+     ]
+    },
+    {
+     "en": "On December 4, it broke ground on a new factory in Arizona.",
+     "jp": "12月4日、米アリゾナ州で新しい工場の建設を始めたのです。",
+     "hl": [
+      "broke ground",
+      "建設を始めた"
+     ]
+    },
+    {
+     "en": "It also pledged 100 billion dollars more. Its US plans now total 365 billion dollars.",
+     "jp": "さらに1,000億ドルの追加投資を表明。米国での計画は合計3,650億ドルです。",
+     "hl": [
+      "365 billion dollars",
+      "3,650億ドル"
+     ]
+    },
+    {
+     "en": "Today: why chip factories are on the move, and what it means for Japan.",
+     "jp": "今日のテーマ。半導体工場はなぜ動くのか。そして日本にとっての意味です。",
+     "hl": [
+      "on the move",
+      "動く"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "invest",
+   "chapter": "HOW IT GREW",
+   "vis": {
+    "type": "bars",
+    "title": "TSMC's planned US investment (US$ billion, total)",
+    "title_jp": "TSMCの米国投資計画の累計(10億ドル)",
+    "items": [
+     {
+      "label": "2020",
+      "value": 12,
+      "display": "$12B",
+      "color": "muted"
+     },
+     {
+      "label": "Early 2025",
+      "value": 65,
+      "display": "$65B",
+      "color": "navy"
+     },
+     {
+      "label": "Mar 2025",
+      "value": 165,
+      "display": "$165B",
+      "color": "navy"
+     },
+     {
+      "label": "Jul 2026",
+      "value": 265,
+      "display": "$265B",
+      "color": "navy"
+     },
+     {
+      "label": "Dec 2026",
+      "value": 365,
+      "display": "$365B",
+      "color": "red"
+     }
+    ],
+    "note": "Source: TSMC (SEC filing, Mar 2025); Reuters via BNN Bloomberg (Dec 2026)",
+    "at": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "It started in 2020, with a 12-billion-dollar plan in Arizona.",
+     "jp": "始まりは2020年。アリゾナでの120億ドルの計画でした。",
+     "hl": [
+      "12-billion-dollar",
+      "120億ドル"
+     ]
+    },
+    {
+     "en": "By early 2025, the plan had grown to 65 billion dollars.",
+     "jp": "2025年の初めには、650億ドルにふくらみました。",
+     "hl": [
+      "65 billion",
+      "650億ドル"
+     ]
+    },
+    {
+     "en": "In March 2025, TSMC added 100 billion dollars.",
+     "jp": "2025年3月、TSMCは1,000億ドルを追加。",
+     "hl": [
+      "added",
+      "追加"
+     ]
+    },
+    {
+     "en": "In July this year, it added another 100 billion.",
+     "jp": "今年7月にも、さらに1,000億ドル。",
+     "hl": [
+      "another 100 billion",
+      "さらに1,000億ドル"
+     ]
+    },
+    {
+     "en": "And now, in December, a third 100 billion.",
+     "jp": "そして12月、3回目の1,000億ドルです。",
+     "hl": [
+      "a third",
+      "3回目"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arizona",
+   "chapter": "WHAT IS BEING BUILT",
+   "vis": {
+    "type": "cards",
+    "title": "TSMC in Arizona: the plan",
+    "title_jp": "アリゾナでのTSMCの計画",
+    "items": [
+     {
+      "title": "Fabs & packaging",
+      "jp": "半導体工場と先端パッケージング施設",
+      "value": "12",
+      "note": "+ an R&D center (TSMC)",
+      "color": "navy"
+     },
+     {
+      "title": "TSMC jobs",
+      "jp": "TSMCの雇用(技術者など)",
+      "value": "18,000",
+      "note": "(TSMC, via Reuters)",
+      "color": "red"
+     },
+     {
+      "title": "Construction jobs",
+      "jp": "建設の雇用",
+      "value": "40,000",
+      "note": "(TSMC, via Reuters)",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     0,
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Twelve chip factories and packaging plants, plus a research center.",
+     "jp": "半導体工場とパッケージング施設が合わせて12。それに研究開発センターです。",
+     "hl": [
+      "Twelve",
+      "12"
+     ]
+    },
+    {
+     "en": "TSMC says it will hire about 18,000 people, mostly technicians and engineers.",
+     "jp": "TSMCは、技術者を中心に約1万8,000人を雇うとしています。",
+     "hl": [
+      "18,000 people",
+      "1万8,000人"
+     ]
+    },
+    {
+     "en": "Building it all needs about 40,000 construction workers.",
+     "jp": "建設には、約4万人の働き手が必要です。",
+     "hl": [
+      "40,000",
+      "4万人"
+     ]
+    },
+    {
+     "en": "The first factory is already in mass production. The second should start in 2027.",
+     "jp": "1つ目の工場はすでに量産中。2つ目は2027年に量産を始める予定です。",
+     "hl": [
+      "mass production",
+      "量産"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "map",
+   "chapter": "THE NEW CHIP MAP",
+   "vis": {
+    "type": "map",
+    "title": "Where advanced chips are made",
+    "title_jp": "先端半導体はどこで作られる?",
+    "markers": [
+     {
+      "label": "Taiwan",
+      "jp": "台湾",
+      "lat": 24,
+      "lon": 121,
+      "color": "navy",
+      "dx": -250,
+      "dy": 60
+     },
+     {
+      "label": "Arizona",
+      "jp": "アリゾナ",
+      "lat": 33.4,
+      "lon": -112,
+      "color": "red"
+     },
+     {
+      "label": "Kumamoto",
+      "jp": "熊本",
+      "lat": 32.8,
+      "lon": 130.7,
+      "color": "red",
+      "dx": 10,
+      "dy": 40
+     },
+     {
+      "label": "Hokkaido",
+      "jp": "北海道",
+      "lat": 42.8,
+      "lon": 141.6,
+      "color": "amber"
+     }
+    ],
+    "arcs": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "at": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "arc_at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why does this matter? Today, most advanced chipmaking capacity is in one place: Taiwan.",
+     "jp": "なぜ大事なのか。今、先端半導体の生産能力の多くは、台湾の1か所にあります。",
+     "hl": [
+      "one place",
+      "1か所"
+     ]
+    },
+    {
+     "en": "TSMC is now building more of it in America...",
+     "jp": "TSMCはその一部を、米国でも作り始めています。",
+     "hl": [
+      "America",
+      "米国"
+     ]
+    },
+    {
+     "en": "...and in Japan, in Kumamoto.",
+     "jp": "そして日本、熊本でも。",
+     "hl": [
+      "Kumamoto",
+      "熊本"
+     ]
+    },
+    {
+     "en": "Japan is also backing its own new chipmaker, Rapidus, in Hokkaido.",
+     "jp": "日本は北海道で、国産の新しい半導体メーカー、ラピダスも支えています。",
+     "hl": [
+      "Rapidus",
+      "ラピダス"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "chapter": "WHY NOW",
+   "vis": {
+    "type": "flow",
+    "title": "Why chip factories are moving",
+    "title_jp": "半導体工場が動く理由",
+    "items": [
+     {
+      "title": "Risk",
+      "jp": "生産が1か所に集中",
+      "color": "navy"
+     },
+     {
+      "title": "Tariffs",
+      "jp": "米国で作れば関税ゼロ",
+      "color": "amber"
+     },
+     {
+      "title": "Subsidies",
+      "jp": "最大66億ドルの補助金",
+      "color": "amber"
+     },
+     {
+      "title": "New factories",
+      "jp": "生産地が広がる",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why are chipmakers spreading out? There are three big reasons.",
+     "jp": "なぜ半導体メーカーは生産地を広げるのか。大きな理由は3つです。",
+     "hl": [
+      "three big reasons",
+      "理由は3つ"
+     ]
+    },
+    {
+     "en": "First, risk. When so much is made in one place, that place becomes a weak point.",
+     "jp": "1つ目はリスク。1か所に集中すると、そこが弱点になります。",
+     "hl": [
+      "weak point",
+      "弱点"
+     ]
+    },
+    {
+     "en": "Second, tariffs. President Trump said the tariff is zero if you make it in America.",
+     "jp": "2つ目は関税。トランプ大統領は、米国で作れば関税はゼロだと述べました。",
+     "hl": [
+      "tariffs",
+      "関税"
+     ]
+    },
+    {
+     "en": "Third, subsidies. TSMC secured up to 6.6 billion dollars in US grants.",
+     "jp": "3つ目は補助金。TSMCは米国から最大66億ドルの補助金を確保しました。",
+     "hl": [
+      "subsidies",
+      "補助金"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "share",
+   "chapter": "HOW MUCH WILL CHANGE",
+   "vis": {
+    "type": "bars",
+    "title": "Share of advanced chip capacity (16nm and below)",
+    "title_jp": "先端半導体(16nm以下)の生産能力シェア",
+    "items": [
+     {
+      "label": "Taiwan 2021",
+      "value": 68,
+      "display": "68%",
+      "color": "navy"
+     },
+     {
+      "label": "Taiwan 2030*",
+      "value": 56,
+      "display": "56%",
+      "color": "navy"
+     },
+     {
+      "label": "US 2021",
+      "value": 18,
+      "display": "18%",
+      "color": "red"
+     },
+     {
+      "label": "US 2030*",
+      "value": 24,
+      "display": "24%",
+      "color": "red"
+     }
+    ],
+    "note": "*forecast. Source: TrendForce (Jan 2026), cited in \"Taiwan at the Core\" (Aug 2026). Approximate.",
+    "at": [
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "In 2021, Taiwan had about 68% of advanced chip capacity.",
+     "jp": "2021年、台湾は先端半導体の生産能力の約68%を持っていました。",
+     "hl": [
+      "about 68%",
+      "約68%"
+     ]
+    },
+    {
+     "en": "TrendForce expects that to fall to about 56% by 2030.",
+     "jp": "調査会社トレンドフォースは、2030年に約56%へ下がる見通しを示しています。",
+     "hl": [
+      "about 56%",
+      "約56%"
+     ]
+    },
+    {
+     "en": "The US share is expected to rise from 18% to 24% as new factories ramp up.",
+     "jp": "新しい工場が生産を増やすにつれ、米国は18%から24%に上がる見通しです。",
+     "hl": [
+      "ramp up",
+      "生産を増やす"
+     ]
+    },
+    {
+     "en": "Taiwan stays in the lead. But it is less alone.",
+     "jp": "台湾の首位は変わりません。でも「一強」ではなくなります。",
+     "hl": [
+      "less alone",
+      "一強ではなくなる"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "japan",
+   "chapter": "JAPAN'S BETS",
+   "vis": {
+    "type": "versus",
+    "title": "Japan's two big chip bets",
+    "title_jp": "日本の2つの大きな賭け",
+    "left": {
+     "title": "TSMC Kumamoto 2",
+     "jp": "3nm・2028年末までに生産開始",
+     "value": "¥645B",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Rapidus",
+     "jp": "2nm・2027年度に量産をめざす",
+     "value": "¥2.45T",
+     "color": "red"
+    },
+    "at": [
+     0,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "TSMC's second Kumamoto plant will now make 3-nanometer chips, starting by the end of 2028.",
+     "jp": "TSMC熊本第2工場は3ナノの半導体を作る計画になり、2028年末までに生産を始めます。",
+     "hl": [
+      "3-nanometer",
+      "3ナノ"
+     ]
+    },
+    {
+     "en": "The government can support it with up to 645 billion yen.",
+     "jp": "国は最大6,451億円を補助できます。",
+     "hl": [
+      "645 billion yen",
+      "6,451億円"
+     ]
+    },
+    {
+     "en": "Rapidus aims to mass-produce 2-nanometer chips in fiscal 2027.",
+     "jp": "ラピダスは、2027年度に2ナノの半導体の量産をめざしています。",
+     "hl": [
+      "2-nanometer",
+      "2ナノ"
+     ]
+    },
+    {
+     "en": "Its CEO says it is on track for its quality and yield targets.",
+     "jp": "社長は、品質と歩留まりの目標に向けて順調だと話しています。",
+     "hl": [
+      "on track",
+      "順調"
+     ]
+    },
+    {
+     "en": "State support for Rapidus will total up to about 2.45 trillion yen.",
+     "jp": "ラピダスへの国の支援は、累計で最大約2兆4,500億円になります。",
+     "hl": [
+      "2.45 trillion yen",
+      "2兆4,500億円"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Follow customers",
+      "jp": "顧客のいる国が増える",
+      "color": "navy"
+     },
+     {
+      "title": "Second source",
+      "jp": "調達先を複数に",
+      "color": "navy"
+     },
+     {
+      "title": "People",
+      "jp": "技術者の取り合い",
+      "color": "amber"
+     },
+     {
+      "title": "Costs",
+      "jp": "コストを見る",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ]
+    },
+    {
+     "en": "If you sell to chipmakers, your customers are now in more countries.",
+     "jp": "半導体メーカーに売る会社なら、顧客のいる国が増えています。",
+     "hl": [
+      "more countries",
+      "国が増えて"
+     ]
+    },
+    {
+     "en": "If you buy chips, ask where they are made, and keep a second source.",
+     "jp": "半導体を買う側なら、どこで作られているかを確かめ、別の調達先も持ちましょう。",
+     "hl": [
+      "second source",
+      "別の調達先"
+     ]
+    },
+    {
+     "en": "New factories need many engineers, so skilled people are in high demand.",
+     "jp": "新しい工場には多くの技術者が必要。人材の取り合いになります。",
+     "hl": [
+      "in high demand",
+      "取り合い"
+     ]
+    },
+    {
+     "en": "And watch costs. It is not yet clear if new factories can match Taiwan.",
+     "jp": "そしてコストに注目。新しい工場が台湾並みにできるかは、まだわかりません。",
+     "hl": [
+      "match Taiwan",
+      "台湾並み"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Taiwan still leads",
+      "jp": "2030年も台湾が過半(見通し)",
+      "value": "56%",
+      "note": "(TrendForce)",
+      "color": "navy"
+     },
+     {
+      "title": "Smaller plan",
+      "jp": "熊本第2工場の月産能力(枚)",
+      "value": "48k→6k",
+      "note": "(EE Times Japan)",
+      "color": "red"
+     },
+     {
+      "title": "Texas fab",
+      "jp": "税の優遇しだい",
+      "value": "$22.6B",
+      "note": "(Reuters)",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     0,
+     1,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "But even in 2030, Taiwan is expected to hold more than half of advanced capacity.",
+     "jp": "でも、2030年でも台湾は先端の生産能力の半分以上を持つ見通しです。",
+     "hl": [
+      "more than half",
+      "半分以上"
+     ]
+    },
+    {
+     "en": "Plans also change. Kumamoto's second plant moved to 3nm, but its planned output fell sharply.",
+     "jp": "計画も変わります。熊本第2工場は3ナノに切り替えましたが、予定の生産量は大きく減りました。",
+     "hl": [
+      "fell sharply",
+      "大きく減り"
+     ]
+    },
+    {
+     "en": "It is now 6,000 wafers a month, down from 48,000.",
+     "jp": "月4万8,000枚から、6,000枚になりました。",
+     "hl": [
+      "6,000 wafers",
+      "6,000枚"
+     ]
+    },
+    {
+     "en": "And TSMC says a tax break will decide its planned 22.6-billion-dollar Texas factory.",
+     "jp": "さらにTSMCは、テキサスの226億ドルの工場計画は、税の優遇が決め手になるとしています。",
+     "hl": [
+      "tax break",
+      "税の優遇"
+     ]
+    },
+    {
+     "en": "So the shift is real, but it is slow and expensive.",
+     "jp": "変化は本物です。でも、ゆっくりで、お金がかかります。",
+     "hl": [
+      "slow and expensive",
+      "ゆっくりで、お金がかかり"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "break ground",
+      "jp": "着工する(建設を始める)",
+      "key": "break ground",
+      "ex": "We plan to break ground on the new warehouse in April.",
+      "ex_jp": "新しい倉庫は4月に着工する予定です。"
+     },
+     {
+      "en": "ramp up",
+      "jp": "(生産・体制を)段階的に増やす",
+      "key": "ramp up",
+      "ex": "We need to ramp up production before the busy season.",
+      "ex_jp": "繁忙期の前に生産を増やす必要があります。"
+     },
+     {
+      "en": "on track",
+      "jp": "予定どおり進んでいる",
+      "key": "on track",
+      "ex": "The project is on track for a March launch.",
+      "ex_jp": "プロジェクトは3月の開始に向けて予定どおり進んでいます。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1
+    },
+    {
+     "en": "break ground.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "break ground",
+      ""
+     ],
+     "step": "say",
+     "ph": 0
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5
+    },
+    {
+     "en": "We plan to break ground on the new warehouse in April.",
+     "jp": "新しい倉庫は4月に着工する予定です。",
+     "hl": [
+      "break ground",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0
+    },
+    {
+     "en": "We plan to break ground on the new warehouse in April.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "break ground",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0
+    },
+    {
+     "en": "ramp up.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "ramp up",
+      ""
+     ],
+     "step": "say",
+     "ph": 1
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5
+    },
+    {
+     "en": "We need to ramp up production before the busy season.",
+     "jp": "繁忙期の前に生産を増やす必要があります。",
+     "hl": [
+      "ramp up",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1
+    },
+    {
+     "en": "We need to ramp up production before the busy season.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "ramp up",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0
+    },
+    {
+     "en": "on track.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "on track",
+      ""
+     ],
+     "step": "say",
+     "ph": 2
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5
+    },
+    {
+     "en": "The project is on track for a March launch.",
+     "jp": "プロジェクトは3月の開始に向けて予定どおり進んでいます。",
+     "hl": [
+      "on track",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2
+    },
+    {
+     "en": "The project is on track for a March launch.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "on track",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "break ground",
+     "ramp up",
+     "on track"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "title": "Chips on the Move|半導体工場が動く。TSMCが米国に3,650億ドル【英語で学ぶ世界経済】",
+  "summary": "世界最大の半導体受託製造会社TSMCは2026年12月4日、米アリゾナ州で新工場を着工し、米国への投資を1,000億ドル積み増して計画の累計を3,650億ドルとしました(ロイター)。アリゾナでは工場とパッケージング施設が合わせて12、TSMCの雇用は約1万8,000人の計画です。先端半導体の生産能力は今も台湾に集中していますが、トレンドフォースは台湾のシェアが2021年の約68%から2030年に約56%へ、米国は18%から24%へ動く見通しを示しています。日本ではTSMC熊本第2工場が3ナノで2028年末までに生産開始(EE Times Japan)、ラピダスは2027年度の2ナノ量産をめざします(時事通信)。工場が動く理由、日本で働く人が考えたいこと、そして「地図はそれほど変わらない」という反対の見方も、英語のナレーションと英日字幕で解説します。投資を勧めるものではありません。",
+  "phrases": [
+   [
+    "break ground",
+    "着工する(建設を始める)"
+   ],
+   [
+    "ramp up",
+    "(生産・体制を)段階的に増やす"
+   ],
+   [
+    "on track",
+    "予定どおり進んでいる"
+   ]
+  ],
+  "sources": [
+   [
+    "Reuters via BNN Bloomberg (2026-12-04): TSMC says it will boost U.S. investment by US$100 billion as Trump breaks ground on Arizona expansion",
+    "https://www.bnnbloomberg.ca/business/company-news/2026/12/04/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push/"
+   ],
+   [
+    "TSMC Form 6-K (2025-03-04): TSMC Intends to Expand Its Investment in the United States to US$165 Billion",
+    "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000024/tsmcexpandinvestmentintheu.htm"
+   ],
+   [
+    "EE Times Japan (2026-10-19): TSMC熊本第2工場の3nm生産計画、経産省が認定:28年末生産開始",
+    "https://eetimes.itmedia.co.jp/ee/spv/2610/19/news041.html"
+   ],
+   [
+    "Jiji Press via Adnkronos (2026-04-11): Japan to Provide Rapidus 631.5 B. Yen in Additional Aid",
+    "https://english.adnkronos.com/2026/04/11/japan-to-provide-rapidus-631-5-b-yen-in-additional-aid/"
+   ],
+   [
+    "Taiwan at the Core (Aug 2026, Taipei Representative Office in Singapore; TrendForce data)",
+    "https://roc-taiwan.org/uploads/sites/86/2026/08/Taiwan-at-the-Core_August-2026.pdf"
+   ]
+  ],
+  "tags": [
+   "半導体",
+   "TSMC",
+   "ラピダス",
+   "熊本",
+   "アリゾナ",
+   "サプライチェーン",
+   "関税",
+   "ビジネス英語",
+   "英語学習",
+   "世界経済"
+  ],
+  "thumb": "studio/thumb/chip-shift.jpg",
+  "short": {
+   "file": "short.mp4",
+   "title": "「着工する」。英語で言うと? #ビジネス英語 #shorts",
+   "ig_caption": "「着工する」、英語で何と言う?\n\n✅ break ground\n着工する(建設を始める)\n\n例文:We plan to break ground on the new warehouse in April.\n(新しい倉庫は4月に着工する予定です。)\n\nTSMCは米アリゾナ州で新工場を着工し、米国への投資計画は累計3,650億ドルに(ロイター)。\n📌 保存して、次の会議前に見返そう\n▼ くわしい解説はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #半導体 #TSMC #経済ニュース #英日字幕"
+  },
+  "carousel_caption": "TSMCが米国への投資計画を累計3,650億ドルに(2026年12月、ロイター)。先端半導体の工場が、台湾から米国や日本へ広がっています。\n\nこのニュースから、会議で使える英語を3つ。\n\n1️⃣ break ground\n着工する\n\n2️⃣ ramp up\n(生産・体制を)段階的に増やす\n\n3️⃣ on track\n予定どおり進んでいる\n\n📌 保存して、次の会議の前に見返そう\n▼ 英語ナレーションの解説動画はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #半導体 #TSMC #経済ニュース #英語フレーズ"
+ },
+ "carousel": {
+  "cover": "半導体工場が<br><span style='color:#DE4A28'>動きだした</span>",
+  "num": "$365B",
+  "numSub": "TSMCの米国への投資計画(累計・2026年12月)",
+  "src": "Source: Reuters via BNN Bloomberg",
+  "phrases": [
+   {
+    "en": "break ground",
+    "jp": "着工する(建設を始める)",
+    "key": "break ground",
+    "ex": "We plan to break ground on the new warehouse in April.",
+    "ex_jp": "新しい倉庫は4月に着工する予定です。"
+   },
+   {
+    "en": "ramp up",
+    "jp": "(生産・体制を)段階的に増やす",
+    "key": "ramp up",
+    "ex": "We need to ramp up production before the busy season.",
+    "ex_jp": "繁忙期の前に生産を増やす必要があります。"
+   },
+   {
+    "en": "on track",
+    "jp": "予定どおり進んでいる",
+    "key": "on track",
+    "ex": "The project is on track for a March launch.",
+    "ex_jp": "プロジェクトは3月の開始に向けて予定どおり進んでいます。"
+   }
+  ]
+ }
+}

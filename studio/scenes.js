@@ -498,6 +498,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "magnet") extra = magnetArt(svg, 1400, 540);
   if (v.art === "cocoa") extra = cocoaArt(svg, 1400, 540);
   if (v.art === "ev") extra = evArt(svg, 1400, 560);
+  if (v.art === "fab") extra = fabArt(svg, 1400, 560);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1058,5 +1059,42 @@ function evArt(svg, ox, oy) {
     bolt.setAttribute("opacity", 0.5 + 0.5 * Math.abs(Math.sin(ts * 3)));
     const b = E.ease((ts - 0.7) / 0.4); bat.setAttribute("opacity", b); bat.setAttribute("transform", `translate(${ox - 40},${oy - 190})`);
     fill.setAttribute("width", 120 * E.easeIO((ts - 1.0) / 1.6));
+  } };
+}
+
+// fabArt: chip factory (fab) going up — building rises, crane swings in a wafer, flag pops
+function fabArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 170, rx: 360, ry: 44, fill: "#000", opacity: .07 }, g);
+  const bld = E.el("g", {}, g);                         // fab building
+  E.el("rect", { x: ox - 320, y: oy - 60, width: 500, height: 220, rx: 8, fill: "#1A365D" }, bld);
+  E.el("rect", { x: ox - 320, y: oy - 60, width: 500, height: 26, fill: "#24467A" }, bld);
+  for (let r = 0; r < 2; r++) for (let k = 0; k < 6; k++)
+    E.el("rect", { x: ox - 296 + k * 80, y: oy - 10 + r * 70, width: 56, height: 40, rx: 4, fill: "#DCE6F2" }, bld);
+  E.el("rect", { x: ox - 280, y: oy - 130, width: 40, height: 80, fill: "#606068" }, bld);   // stacks
+  E.el("rect", { x: ox - 220, y: oy - 110, width: 40, height: 60, fill: "#606068" }, bld);
+  const crane = E.el("g", {}, g);                                                   // crane
+  E.el("rect", { x: 0, y: -330, width: 18, height: 490, fill: "#E0A526" }, crane);
+  E.el("rect", { x: -150, y: -340, width: 260, height: 16, fill: "#E0A526" }, crane);
+  E.el("rect", { x: 80, y: -330, width: 28, height: 40, fill: "#606068" }, crane);
+  const hook = E.el("g", {}, crane);
+  const rope = E.el("line", { x1: -130, y1: -324, x2: -130, y2: -200, stroke: "#1C1C1E", "stroke-width": 4 }, hook);
+  const wafer = E.el("g", {}, hook);                                                // silicon wafer
+  E.el("circle", { cx: 0, cy: 0, r: 62, fill: "#C9CDD6", stroke: "#1C1C1E", "stroke-width": 5 }, wafer);
+  for (let a = -2; a <= 2; a++) for (let b = -2; b <= 2; b++) if (a * a + b * b <= 5)
+    E.el("rect", { x: a * 20 - 8, y: b * 20 - 8, width: 16, height: 16, fill: (a + b) % 2 ? "#8E8E96" : "#1A365D" }, wafer);
+  const flag = E.el("g", {}, g);                                                    // red flag on the roof
+  E.el("rect", { x: 0, y: -90, width: 8, height: 90, fill: "#1C1C1E" }, flag);
+  E.el("polygon", { points: "8,-90 90,-70 8,-50", fill: "#DE4A28" }, flag);
+  return { update(ts) {
+    const p = E.easeIO((ts - 0.2) / 1.0);
+    bld.setAttribute("opacity", E.clamp(p * 4));
+    bld.setAttribute("transform", `translate(0,${oy + 160}) scale(1,${Math.max(0.001, p)}) translate(0,${-(oy + 160)})`);
+    const c = E.back((ts - 0.4) / 0.6); crane.setAttribute("opacity", E.clamp(c * 2));
+    crane.setAttribute("transform", `translate(${ox + 260},${oy}) scale(${0.85 + 0.15 * E.clamp(c)})`);
+    const d = E.easeIO((ts - 1.0) / 1.0), y = -200 + 60 * d + 8 * Math.sin(ts * 2);
+    rope.setAttribute("y2", y - 62); wafer.setAttribute("transform", `translate(-130,${y})`);
+    const f = E.back((ts - 1.4) / 0.5); flag.setAttribute("opacity", E.clamp(f * 2));
+    flag.setAttribute("transform", `translate(${ox - 60},${oy - 60}) scale(${E.clamp(f)})`);
   } };
 }
