@@ -499,6 +499,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "cocoa") extra = cocoaArt(svg, 1400, 540);
   if (v.art === "ev") extra = evArt(svg, 1400, 560);
   if (v.art === "fab") extra = fabArt(svg, 1400, 560);
+  if (v.art === "ship") extra = shipArt(svg, 1400, 540);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1098,3 +1099,74 @@ function fabArt(svg, ox, oy) {
     flag.setAttribute("transform", `translate(${ox - 60},${oy - 60}) scale(${E.clamp(f)})`);
   } };
 }
+
+// ---------------------------------------------------------------- added 2026-12-07 (suez-return): shipArt + route
+// shipArt: container ship (side view) sails in, containers stack up
+function shipArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  const sea = E.el("g", {}, g);
+  for (let i = 0; i < 4; i++) E.el("path", { d: `M${ox - 380},${oy + 100 + i * 34} q 45,-16 90,0 t 90,0 t 90,0 t 90,0 t 90,0 t 90,0 t 90,0 t 90,0 t 90,0`, fill: "none", stroke: "#1A365D", "stroke-width": 4, opacity: .18 + i * .06 }, sea);
+  const ship = E.el("g", {}, g);
+  E.el("polygon", { points: "-330,0 280,0 330,-50 -340,-50", fill: "#1A365D" }, ship);            // hull
+  E.el("polygon", { points: "-330,0 280,0 268,24 -312,24", fill: "#DE4A28" }, ship);             // red waterline
+  E.el("rect", { x: 200, y: -170, width: 80, height: 120, rx: 6, fill: "#F2F0EA", stroke: "#1A365D", "stroke-width": 4 }, ship); // bridge
+  for (let k = 0; k < 3; k++) E.el("rect", { x: 212 + k * 22, y: -154, width: 14, height: 16, fill: "#1A365D" }, ship);
+  E.el("rect", { x: 222, y: -206, width: 24, height: 36, fill: "#DE4A28" }, ship);
+  const cols = ["#DE4A28", "#FFAA3C", "#2E9E6B", "#96A0B2", "#1C1C1E"];
+  const boxes = [];
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 7; c++) {
+    const b = E.el("rect", { x: -310 + c * 70, y: -50 - (r + 1) * 40, width: 64, height: 36, rx: 3, fill: cols[(r * 3 + c * 2) % cols.length] }, ship);
+    boxes.push({ b, k: r * 7 + c });
+  }
+  return { update(ts) {
+    sea.setAttribute("opacity", E.ease(ts / 0.5));
+    const p = E.easeIO((ts - 0.2) / 1.6), bob = Math.sin(ts * 2.2) * 4;
+    ship.setAttribute("transform", `translate(${ox + (1 - p) * 320},${oy + 90 + bob})`); ship.setAttribute("opacity", E.ease(ts / 0.4));
+    boxes.forEach(({ b, k }) => { const q = E.ease((ts - 1.2 - k * 0.05) / 0.3); b.setAttribute("opacity", q);
+      b.setAttribute("transform", `translate(0,${-(1 - q) * 40})`); });
+  } };
+}
+
+// route: regional dotted map with sea routes drawn as polylines + a legend on the left.
+// view: {lat:[top,bottom], lon:[left,right]}; routes: [{label, jp, value, color, pts:[[lat,lon],...], dash}]; markers like map;
+// at[i]: beat for route i; m_at[i]: beat for marker i
+SCENES.route = (root, v) => {
+  const svg = stageSvg(root);
+  const head = header(root, v);
+  const vw = v.view || { lat: [62, -42], lon: [-30, 150] };
+  const H = 600, Y0 = 245, s = H / (vw.lat[0] - vw.lat[1]), W = (vw.lon[1] - vw.lon[0]) * s, X0 = 1800 - W;
+  const proj = (lat, lon) => [X0 + (lon - vw.lon[0]) * s, Y0 + (vw.lat[0] - lat) * s];
+  const dots = E.el("g", {}, svg);
+  if (window.LAND_PTS) for (const [la, lo] of window.LAND_PTS) {
+    if (la > vw.lat[0] || la < vw.lat[1] || lo < vw.lon[0] || lo > vw.lon[1]) continue;
+    const [x, y] = proj(la, lo); E.el("circle", { cx: x, cy: y, r: 4.4, fill: "#BCC2CC" }, dots);
+  }
+  const rs = (v.routes || []).map((r, i) => {
+    const col = C[r.color] || r.color || C.red, pts = r.pts.map(([la, lo]) => proj(la, lo));
+    const path = E.el("polyline", { points: P(pts), fill: "none", stroke: col, "stroke-width": 7, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
+    const ship = E.el("g", {}, svg);
+    E.el("rect", { x: -16, y: -9, width: 32, height: 18, rx: 4, fill: col, stroke: "#fff", "stroke-width": 3 }, ship);
+    const leg = div(root, `left:110px;top:${300 + i * 215}px;width:${X0 - 170}px;box-sizing:border-box;background:#fff;border:3px solid ${col};border-radius:22px;padding:18px 24px;transform-origin:0 50%`,
+      `<div style="font:800 34px Inter;color:${col}">${r.label}</div><div class="jpS" style="font-size:26px;margin-top:4px">${r.jp || ""}</div>${r.value ? `<div style="font:900 44px Inter;margin-top:8px">${r.value}</div>` : ""}`);
+    return { path, ship, leg, dash: r.dash };
+  });
+  const ms = (v.markers || []).map(m => {
+    const [x, y] = proj(m.lat, m.lon), col = C[m.color] || m.color || C.ink;
+    const dot = E.el("circle", { cx: x, cy: y, r: 10, fill: col, stroke: "#fff", "stroke-width": 3 }, svg);
+    const lab = div(root, `left:${x + 16 + (m.dx || 0)}px;top:${y - 22 + (m.dy || 0)}px;background:#fff;border:2px solid ${col};border-radius:10px;padding:2px 10px;font:800 24px Inter;white-space:nowrap`, `${m.label}${m.jp ? ` <span class="jpS" style="font-size:20px">${m.jp}</span>` : ""}`);
+    return { dot, lab };
+  });
+  return { update(ts, { cues }) {
+    if (head) head.style.opacity = E.ease(ts / 0.4);
+    dots.setAttribute("opacity", E.ease(ts / 0.6));
+    rs.forEach((r, i) => {
+      const t = showAt(v, i, cues, Math.min(i, cues.length - 1)), p = E.easeIO((ts - t - 0.1) / 1.6), L = r.path.getTotalLength();
+      r.path.setAttribute("stroke-dasharray", r.dash && p > .999 ? "18 14" : `${L * p} ${L}`);
+      pop(r.leg, (ts - t - 0.1) / 0.45);
+      const q = p < 1 ? p : ((ts - t - 1.7) / 6) % 1, pt = r.path.getPointAtLength(L * Math.max(0, Math.min(1, q)));
+      r.ship.setAttribute("transform", `translate(${pt.x},${pt.y})`); r.ship.setAttribute("opacity", p > .02 ? 1 : 0);
+    });
+    ms.forEach((m, i) => { const t = showAt({ at: v.m_at }, i, cues, 0), p = E.ease((ts - t) / 0.4);
+      m.dot.setAttribute("opacity", p); m.lab.style.opacity = p; });
+  } };
+};
