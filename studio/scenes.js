@@ -500,6 +500,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "ev") extra = evArt(svg, 1400, 560);
   if (v.art === "fab") extra = fabArt(svg, 1400, 560);
   if (v.art === "ship") extra = shipArt(svg, 1400, 540);
+  if (v.art === "scale") extra = scaleArt(svg, 1470, 560);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1170,3 +1171,36 @@ SCENES.route = (root, v) => {
       m.dot.setAttribute("opacity", p); m.lab.style.opacity = p; });
   } };
 };
+
+// ---------------------------------------------------------------- added 2026-12-09 (china-surplus): scaleArt
+// scaleArt: a trade balance scale. Left pan (EXPORTS, red crates) sinks, right pan (IMPORTS, navy) rises.
+function scaleArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 250, rx: 300, ry: 46, fill: "#000", opacity: .07 }, g);
+  E.el("polygon", { points: `${ox - 110},${oy + 250} ${ox + 110},${oy + 250} ${ox + 60},${oy + 220} ${ox - 60},${oy + 220}`, fill: "#1A365D" }, g);
+  E.el("rect", { x: ox - 14, y: oy - 150, width: 28, height: 375, rx: 8, fill: "#1A365D" }, g);
+  E.el("circle", { cx: ox, cy: oy - 160, r: 24, fill: "#DE4A28", stroke: "#fff", "stroke-width": 5 }, g);
+  const beam = E.el("g", {}, g);
+  E.el("rect", { x: -260, y: -10, width: 520, height: 20, rx: 10, fill: "#1C1C1E" }, beam);
+  const pan = (side, col, label, n) => {
+    const pg = E.el("g", {}, g), L = 150;
+    E.el("line", { x1: 0, y1: 0, x2: -95, y2: L, stroke: "#606068", "stroke-width": 4 }, pg);
+    E.el("line", { x1: 0, y1: 0, x2: 95, y2: L, stroke: "#606068", "stroke-width": 4 }, pg);
+    E.el("path", { d: `M-120,${L} L120,${L} Q100,${L + 40} 0,${L + 40} Q-100,${L + 40} -120,${L} Z`, fill: col }, pg);
+    const boxes = [];
+    const spots = [[-95, 0], [-30, 0], [35, 0], [-62, 1], [3, 1], [-30, 2]].slice(0, n);
+    spots.forEach(([x, r], k) => boxes.push(E.el("rect", { x, y: L - 52 - r * 52, width: 60, height: 48, rx: 4, fill: col === "#DE4A28" ? ["#DE4A28", "#FFAA3C", "#E8774F"][k % 3] : ["#1A365D", "#96A0B2"][k % 2], stroke: "#fff", "stroke-width": 3 }, pg)));
+    const t = E.el("text", { x: 0, y: L + 92, "text-anchor": "middle", "font-size": 34, "font-weight": 900, fill: col, "font-family": "Inter" }, pg);
+    t.textContent = label;
+    return { pg, boxes, side };
+  };
+  const A = pan(-1, "#DE4A28", "EXPORTS", 6), B = pan(1, "#1A365D", "IMPORTS", 2);
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    const tilt = 13 * E.easeIO((ts - 1.4) / 1.4) + Math.sin(ts * 1.6) * 0.6, r = tilt * Math.PI / 180;
+    beam.setAttribute("transform", `translate(${ox},${oy - 160}) rotate(${-tilt})`);
+    [A, B].forEach(P_ => { const x = ox + P_.side * 240 * Math.cos(r), y = oy - 160 - P_.side * 240 * Math.sin(r) * -1 * -1;
+      P_.pg.setAttribute("transform", `translate(${x},${oy - 160 + (P_.side < 0 ? 1 : -1) * 240 * Math.sin(r)})`);
+      P_.boxes.forEach((b, k) => { const q = E.ease((ts - 0.3 - k * 0.15) / 0.3); b.setAttribute("opacity", q); b.setAttribute("transform", `translate(0,${-(1 - q) * 50})`); }); });
+  } };
+}

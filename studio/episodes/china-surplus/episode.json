@@ -1,0 +1,1045 @@
+{
+ "title": "China's Export Wave",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "CHINA'S EXPORT WAVE",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "China's trade surplus, Jan–Nov 2026",
+    "value": 1.16,
+    "decimals": 2,
+    "prefix": "$",
+    "suffix": "T",
+    "tag": "Already close to 2025's record",
+    "sub": "中国の貿易黒字(2026年1〜11月)",
+    "src": "Source: China customs, via Reuters / AP (Dec 8, 2026)",
+    "art": "scale",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "China sells far more to the world than it buys.",
+     "jp": "中国は、世界から買うよりずっと多くを、世界に売っています。",
+     "hl": [
+      "sells far more",
+      "ずっと多く"
+     ]
+    },
+    {
+     "en": "From January to November, its trade surplus reached 1.16 trillion dollars.",
+     "jp": "1〜11月の貿易黒字は、1兆1,600億ドルに達しました。",
+     "hl": [
+      "1.16 trillion dollars",
+      "1兆1,600億ドル"
+     ]
+    },
+    {
+     "en": "That is already close to last year's record, with one month still to go.",
+     "jp": "まだ1か月残して、すでに去年の過去最高に迫っています。",
+     "hl": [
+      "one month still to go",
+      "1か月残して"
+     ]
+    },
+    {
+     "en": "Chinese goods are flowing everywhere, and other countries are pushing back.",
+     "jp": "中国製品は世界中に流れ込み、各国が反発しています。",
+     "hl": [
+      "pushing back",
+      "反発"
+     ]
+    },
+    {
+     "en": "Today: China's export wave, and what it means for Japan.",
+     "jp": "今日のテーマは、中国の輸出の波と、日本にとっての意味です。",
+     "hl": [
+      "export wave",
+      "輸出の波"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "record",
+   "chapter": "A RECORD SURPLUS",
+   "vis": {
+    "type": "bars",
+    "title": "China's trade surplus",
+    "title_jp": "中国の貿易黒字(米ドル)",
+    "items": [
+     {
+      "label": "2025",
+      "value": 1.189,
+      "display": "$1.19T",
+      "color": "navy"
+     },
+     {
+      "label": "2026 Jan–Nov",
+      "value": 1.16,
+      "display": "$1.16T",
+      "color": "red"
+     },
+     {
+      "label": "2026 forecast",
+      "value": 1.25,
+      "display": "$1.25T",
+      "color": "amber"
+     }
+    ],
+    "note": "Forecast: Barclays, via AP. Sources: China customs, via Reuters / AP / Trading Economics",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "A trade surplus means a country exports more than it imports.",
+     "jp": "貿易黒字とは、輸出が輸入より多いことです。",
+     "hl": [
+      "trade surplus",
+      "貿易黒字"
+     ]
+    },
+    {
+     "en": "In 2025, China's surplus hit a record of about 1.19 trillion dollars.",
+     "jp": "2025年、中国の黒字は約1兆1,900億ドルで、過去最高でした。",
+     "hl": [
+      "a record",
+      "過去最高"
+     ]
+    },
+    {
+     "en": "This year, it reached 1.16 trillion in just eleven months.",
+     "jp": "今年は、わずか11か月で1兆1,600億ドルに届きました。",
+     "hl": [
+      "eleven months",
+      "11か月"
+     ]
+    },
+    {
+     "en": "Barclays expects about 1.25 trillion for the full year, a new record.",
+     "jp": "バークレイズは、通年で約1兆2,500億ドルと、過去最高を見込んでいます。",
+     "hl": [
+      "new record",
+      "過去最高"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "november",
+   "chapter": "NOVEMBER",
+   "vis": {
+    "type": "versus",
+    "title": "November, year on year",
+    "title_jp": "11月の伸び(前年同月比)",
+    "left": {
+     "title": "Exports",
+     "jp": "輸出",
+     "value": "+30.2%",
+     "color": "red"
+    },
+    "right": {
+     "title": "Imports",
+     "jp": "輸入",
+     "value": "+41.8%",
+     "color": "navy"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "In November alone, exports jumped 30.2% from a year earlier.",
+     "jp": "11月だけで、輸出は前の年より30.2%増えました。",
+     "hl": [
+      "jumped 30.2%",
+      "30.2%増え"
+     ]
+    },
+    {
+     "en": "Imports grew even faster, up 41.8%. That's the fastest in over five years.",
+     "jp": "輸入はさらに速く、41.8%増。5年あまりで最も速い伸びです。",
+     "hl": [
+      "even faster",
+      "さらに速く"
+     ]
+    },
+    {
+     "en": "Capital Economics says it is mostly higher import prices, not stronger demand.",
+     "jp": "キャピタル・エコノミクスは、主に輸入価格の上昇のためで、需要が強いわけではないと見ています。",
+     "hl": [
+      "higher import prices",
+      "輸入価格の上昇"
+     ]
+    },
+    {
+     "en": "The surplus for November still grew, to 117.5 billion dollars.",
+     "jp": "それでも11月の黒字は、1,175億ドルに増えました。",
+     "hl": [
+      "117.5 billion dollars",
+      "1,175億ドル"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drivers",
+   "chapter": "WHAT CHINA SELLS",
+   "vis": {
+    "type": "cards",
+    "title": "What China is selling more of",
+    "title_jp": "よく売れているもの",
+    "items": [
+     {
+      "title": "Chips",
+      "jp": "半導体の輸出額(1〜11月)",
+      "value": "+112%",
+      "note": "in volume: only +3.1% (Reuters)",
+      "color": "red"
+     },
+     {
+      "title": "Computers & parts",
+      "jp": "PC・部品の輸出額(1〜11月)",
+      "value": "+62.6%",
+      "note": "export value (Reuters)",
+      "color": "navy"
+     },
+     {
+      "title": "Cars",
+      "jp": "自動車の輸出(11月)",
+      "value": "+46.7%",
+      "note": "year on year (Reuters)",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "So what is China selling? More and more high-tech goods.",
+     "jp": "では、何を売っているのか。ハイテク製品が増えています。",
+     "hl": [
+      "high-tech goods",
+      "ハイテク製品"
+     ]
+    },
+    {
+     "en": "Chip exports rose 112% in value from January to November.",
+     "jp": "半導体の輸出額は、1〜11月で112%増えました。",
+     "hl": [
+      "112% in value",
+      "112%増"
+     ]
+    },
+    {
+     "en": "But in volume, chips were up only 3.1%. Higher prices did much of the work.",
+     "jp": "でも数量ではわずか3.1%増。値上がりの効果が大きいのです。",
+     "hl": [
+      "in volume",
+      "数量"
+     ]
+    },
+    {
+     "en": "Computers and parts rose 62.6% in value.",
+     "jp": "コンピューターと部品は、輸出額が62.6%増えました。",
+     "hl": [
+      "62.6%",
+      "62.6%"
+     ]
+    },
+    {
+     "en": "And car exports jumped 46.7% in November.",
+     "jp": "そして11月の自動車の輸出は、46.7%も増えました。",
+     "hl": [
+      "car exports",
+      "自動車の輸出"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "chapter": "WHY IT KEEPS GROWING",
+   "vis": {
+    "type": "flow",
+    "title": "Why exports keep growing",
+    "title_jp": "輸出が伸び続けるしくみ",
+    "items": [
+     {
+      "title": "Weak demand at home",
+      "jp": "国内の需要が弱い",
+      "color": "navy"
+     },
+     {
+      "title": "Price war",
+      "jp": "値下げ競争",
+      "color": "navy"
+     },
+     {
+      "title": "Sell abroad",
+      "jp": "海外で売る",
+      "color": "amber"
+     },
+     {
+      "title": "Bigger surplus",
+      "jp": "黒字がふくらむ",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why does the surplus keep growing? Look inside China.",
+     "jp": "なぜ黒字はふくらみ続けるのか。中国の国内を見てみましょう。",
+     "hl": [
+      "inside China",
+      "中国の国内"
+     ]
+    },
+    {
+     "en": "At home, demand is weak. Car sales in China fell 23.1% in November.",
+     "jp": "国内の需要は弱く、11月の中国の新車販売は23.1%減りました。",
+     "hl": [
+      "demand is weak",
+      "需要は弱く"
+     ]
+    },
+    {
+     "en": "One factory owner told Reuters firms are in a race to the bottom on price.",
+     "jp": "ある工場の経営者はロイターに、底なしの値下げ競争だと話しました。",
+     "hl": [
+      "race to the bottom",
+      "底なしの値下げ競争"
+     ]
+    },
+    {
+     "en": "So companies look for buyers overseas instead.",
+     "jp": "だから会社は、代わりに海外で買い手を探します。",
+     "hl": [
+      "overseas",
+      "海外"
+     ]
+    },
+    {
+     "en": "The result: more exports, and a bigger surplus.",
+     "jp": "その結果、輸出が増え、黒字がふくらみます。",
+     "hl": [
+      "bigger surplus",
+      "黒字がふくらみ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "where",
+   "chapter": "WHERE THE GOODS GO",
+   "vis": {
+    "type": "map",
+    "title": "Exports by destination, November (year on year)",
+    "title_jp": "行き先別の輸出(11月・前年同月比)",
+    "markers": [
+     {
+      "label": "China",
+      "jp": "中国",
+      "lat": 35,
+      "lon": 104,
+      "color": "red"
+     },
+     {
+      "label": "US +40.2%",
+      "jp": "米国",
+      "lat": 39,
+      "lon": -98,
+      "color": "navy"
+     },
+     {
+      "label": "EU +24.6%",
+      "jp": "EU",
+      "lat": 50,
+      "lon": 10,
+      "color": "navy"
+     }
+    ],
+    "arcs": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "at": [
+     0,
+     1,
+     3
+    ],
+    "arc_at": [
+     1,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Chinese goods travel to every corner of the world.",
+     "jp": "中国製品は、世界のすみずみへ運ばれます。",
+     "hl": [
+      "every corner",
+      "すみずみ"
+     ]
+    },
+    {
+     "en": "In November, exports to the United States rose 40.2%.",
+     "jp": "11月の米国向けの輸出は、40.2%増えました。",
+     "hl": [
+      "40.2%",
+      "40.2%"
+     ]
+    },
+    {
+     "en": "But that's partly because tariffs had cut that trade a year earlier.",
+     "jp": "ただ、これは1年前に関税で貿易が大きく減った反動でもあります。",
+     "hl": [
+      "a year earlier",
+      "1年前"
+     ]
+    },
+    {
+     "en": "Exports to the European Union rose 24.6%.",
+     "jp": "EU向けの輸出は、24.6%増えました。",
+     "hl": [
+      "European Union",
+      "EU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pushback",
+   "chapter": "THE PUSHBACK",
+   "vis": {
+    "type": "cards",
+    "title": "Pushback is growing",
+    "title_jp": "広がる反発",
+    "items": [
+     {
+      "title": "US–China truce",
+      "jp": "米中の貿易休戦の期限",
+      "value": "Jan 10",
+      "note": "(Reuters)",
+      "color": "red"
+     },
+     {
+      "title": "New US tariffs?",
+      "jp": "米国が追加関税を提案",
+      "value": "Proposed",
+      "note": "late Nov (Reuters, AP)",
+      "color": "amber"
+     },
+     {
+      "title": "EU hybrid cap",
+      "jp": "EUの中国製HV輸入上限",
+      "value": "350,000",
+      "note": "cars per year (AP)",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "As the surplus grows, other countries are pushing back.",
+     "jp": "黒字がふくらむほど、各国の反発も強まります。",
+     "hl": [
+      "pushing back",
+      "反発"
+     ]
+    },
+    {
+     "en": "The US-China trade truce expires on January 10.",
+     "jp": "米中の貿易休戦は、1月10日に期限を迎えます。",
+     "hl": [
+      "expires",
+      "期限"
+     ]
+    },
+    {
+     "en": "In late November, Washington proposed extra tariffs on Chinese goods.",
+     "jp": "11月下旬、米国は中国製品への追加関税を提案しました。",
+     "hl": [
+      "extra tariffs",
+      "追加関税"
+     ]
+    },
+    {
+     "en": "And the EU has agreed to cap Chinese hybrid car imports at 350,000 a year.",
+     "jp": "EUは、中国製ハイブリッド車の輸入を年35万台までとしました。",
+     "hl": [
+      "350,000 a year",
+      "年35万台"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "japan",
+   "chapter": "JAPAN'S STEEL",
+   "vis": {
+    "type": "cards",
+    "title": "Japan: anti-dumping cases on steel",
+    "title_jp": "日本でも:鉄鋼の反ダンピング調査",
+    "items": [
+     {
+      "title": "Stainless steel",
+      "jp": "ステンレス鋼(中国・台湾)",
+      "value": "Jun 19",
+      "note": "preliminary finding (METI)",
+      "color": "red"
+     },
+     {
+      "title": "Galvanized steel",
+      "jp": "亜鉛めっき鋼板(中国・韓国)",
+      "value": "Jul 24",
+      "note": "preliminary finding (MOF)",
+      "color": "red"
+     },
+     {
+      "title": "Cold-rolled steel",
+      "jp": "冷延鋼板(中国・韓国・台湾)",
+      "value": "Jun 1",
+      "note": "new probe started (METI)",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Japan is not just watching. Its steel makers are pushing back too.",
+     "jp": "日本も見ているだけではありません。鉄鋼メーカーも動いています。",
+     "hl": [
+      "steel makers",
+      "鉄鋼メーカー"
+     ]
+    },
+    {
+     "en": "Nippon Steel and others asked the government for anti-dumping duties.",
+     "jp": "日本製鉄などは、政府に反ダンピング関税を求めました。",
+     "hl": [
+      "anti-dumping duties",
+      "反ダンピング関税"
+     ]
+    },
+    {
+     "en": "In June, Japan found likely dumping of stainless steel from China and Taiwan.",
+     "jp": "6月、日本は中国・台湾のステンレス鋼にダンピングがあると仮に認めました。",
+     "hl": [
+      "likely dumping",
+      "ダンピング"
+     ]
+    },
+    {
+     "en": "In July, it did the same for galvanized steel from China and South Korea.",
+     "jp": "7月には、中国・韓国の亜鉛めっき鋼板でも同じ判断をしました。",
+     "hl": [
+      "did the same",
+      "同じ判断"
+     ]
+    },
+    {
+     "en": "And in June, a new probe into cold-rolled steel began.",
+     "jp": "さらに6月、冷延鋼板の新しい調査も始まりました。",
+     "hl": [
+      "new probe",
+      "新しい調査"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Cheaper inputs",
+      "jp": "部品・素材が安くなる",
+      "color": "navy"
+     },
+     {
+      "title": "Price pressure",
+      "jp": "アジアでの価格競争",
+      "color": "amber"
+     },
+     {
+      "title": "Changing rules",
+      "jp": "関税・規制の変化",
+      "color": "navy"
+     },
+     {
+      "title": "Front-loading",
+      "jp": "注文の前倒し",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ]
+    },
+    {
+     "en": "If you buy parts or materials, cheaper Chinese supply can lower your costs.",
+     "jp": "部品や素材を買う側なら、安い中国製でコストを下げられるかもしれません。",
+     "hl": [
+      "lower your costs",
+      "コストを下げ"
+     ]
+    },
+    {
+     "en": "If you sell in Asia, expect tougher price competition from Chinese rivals.",
+     "jp": "アジアで売る側なら、中国勢との価格競争は厳しくなりそうです。",
+     "hl": [
+      "tougher price competition",
+      "価格競争"
+     ]
+    },
+    {
+     "en": "Trade rules can change fast. Check where your goods and parts come from.",
+     "jp": "貿易のルールはすぐ変わります。製品や部品の産地を確認しておきましょう。",
+     "hl": [
+      "change fast",
+      "すぐ変わり"
+     ]
+    },
+    {
+     "en": "Analysts expect buyers to front-load orders before possible new tariffs.",
+     "jp": "専門家は、追加関税を前に、注文の前倒しが進むと見ています。",
+     "hl": [
+      "front-load",
+      "前倒し"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Imports surged",
+      "jp": "中国の輸入も急増(11月)",
+      "value": "+41.8%",
+      "note": "mostly higher prices",
+      "color": "navy"
+     },
+     {
+      "title": "Stronger yuan",
+      "jp": "人民元高はリスクに",
+      "value": "2027",
+      "note": "(Capital Economics)",
+      "color": "amber"
+     },
+     {
+      "title": "Slower, not reversed",
+      "jp": "伸びは鈍化、逆転はせず",
+      "value": "Slower",
+      "note": "(Goldman Sachs, via AP)",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "But there is another side to this story.",
+     "jp": "でも、別の見方もあります。",
+     "hl": [
+      "another side",
+      "別の見方"
+     ]
+    },
+    {
+     "en": "Imports also rose 41.8% in November, though mostly on higher prices.",
+     "jp": "中国の輸入も11月に41.8%増えました。多くは値上がりのためですが。",
+     "hl": [
+      "also rose",
+      "増えました"
+     ]
+    },
+    {
+     "en": "Capital Economics sees a stronger yuan as a risk for exports in 2027.",
+     "jp": "キャピタル・エコノミクスは、2027年は人民元高が輸出のリスクになると見ています。",
+     "hl": [
+      "stronger yuan",
+      "人民元高"
+     ]
+    },
+    {
+     "en": "And Goldman Sachs expects trade measures to slow export growth, not reverse it.",
+     "jp": "ゴールドマン・サックスは、各国の措置で輸出の伸びは鈍っても、逆転はしないと見ています。",
+     "hl": [
+      "not reverse it",
+      "逆転はしない"
+     ]
+    },
+    {
+     "en": "So the wave may slow down, but it may not go away.",
+     "jp": "つまり波は弱まっても、消えはしないかもしれません。",
+     "hl": [
+      "slow down",
+      "弱まって"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "race to the bottom",
+      "jp": "底なしの値下げ競争",
+      "key": "race to the bottom",
+      "ex": "If we cut prices again, it's a race to the bottom.",
+      "ex_jp": "また値下げしたら、底なしの値下げ競争になります。"
+     },
+     {
+      "en": "front-load",
+      "jp": "前倒しする",
+      "key": "front-load",
+      "ex": "Let's front-load the orders before prices go up in April.",
+      "ex_jp": "4月の値上げの前に、発注を前倒ししましょう。"
+     },
+     {
+      "en": "push back",
+      "jp": "反発する・難色を示す",
+      "key": "pushed back",
+      "ex": "The client pushed back on our new delivery date.",
+      "ex_jp": "お客様は、こちらの新しい納期に難色を示しました。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1
+    },
+    {
+     "en": "race to the bottom.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "race to the bottom",
+      ""
+     ],
+     "step": "say",
+     "ph": 0
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5
+    },
+    {
+     "en": "If we cut prices again, it's a race to the bottom.",
+     "jp": "また値下げしたら、底なしの値下げ競争になります。",
+     "hl": [
+      "race to the bottom",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0
+    },
+    {
+     "en": "If we cut prices again, it's a race to the bottom.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "race to the bottom",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0
+    },
+    {
+     "en": "front-load.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "front-load",
+      ""
+     ],
+     "step": "say",
+     "ph": 1
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5
+    },
+    {
+     "en": "Let's front-load the orders before prices go up in April.",
+     "jp": "4月の値上げの前に、発注を前倒ししましょう。",
+     "hl": [
+      "front-load",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1
+    },
+    {
+     "en": "Let's front-load the orders before prices go up in April.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "front-load",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0
+    },
+    {
+     "en": "push back.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "push back",
+      ""
+     ],
+     "step": "say",
+     "ph": 2
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5
+    },
+    {
+     "en": "The client pushed back on our new delivery date.",
+     "jp": "お客様は、こちらの新しい納期に難色を示しました。",
+     "hl": [
+      "pushed back",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2
+    },
+    {
+     "en": "The client pushed back on our new delivery date.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "pushed back",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "race to the bottom",
+     "front-load",
+     "push back"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "title": "China's Export Wave|中国の貿易黒字が1兆ドル超。止まらない輸出と各国の反発【英語で学ぶ世界経済】",
+  "summary": "中国の貿易黒字が2026年1〜11月で1兆1,600億ドルに達し、過去最高だった2025年(約1兆1,900億ドル)に迫っています(中国税関、ロイター・AP)。11月の輸出は前年比30.2%増、半導体の輸出額は1〜11月で112%増(数量は3.1%増)、自動車の輸出は11月に46.7%増。一方で中国国内の新車販売は23.1%減で、「底なしの値下げ競争」から海外に売り先を求める動きが続きます。米中の貿易休戦は1月10日に期限、EUは中国製ハイブリッド車に年35万台の上限、日本も鉄鋼の反ダンピング調査を進めています(経済産業省・財務省)。日本で働く人が考えたいこと、そして「輸入も急増、人民元高のリスク、伸びは鈍っても逆転しない」という別の見方も、英語ナレーションと英日字幕で解説します。投資を勧めるものではありません。",
+  "phrases": [
+   [
+    "race to the bottom",
+    "底なしの値下げ競争"
+   ],
+   [
+    "front-load",
+    "前倒しする"
+   ],
+   [
+    "push back",
+    "反発する・難色を示す"
+   ]
+  ],
+  "sources": [
+   [
+    "Reuters via Investing.com (2026-12-08): China's November exports grow 30.2% y/y, trade surplus hits $1.16 trillion",
+    "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368"
+   ],
+   [
+    "AP via ABC News (2026-12-07): China's trade surplus edges closer to last year's record",
+    "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743615"
+   ],
+   [
+    "Trading Economics (2026-01-14): China's 2025 Trade Surplus Hits $1.2 Trillion",
+    "https://tradingeconomics.com/china/balance-of-trade/news/516803"
+   ],
+   [
+    "METI (2026-06-19): Preliminary determination, anti-dumping investigation on nickel-added cold-rolled stainless steel from China and Taiwan",
+    "https://www.meti.go.jp/english/press/2026/0619_001.html"
+   ],
+   [
+    "Ministry of Finance (2026-07-24): Preliminary determination, anti-dumping investigation on hot-dipped galvanized steel from Korea and China",
+    "https://www.mof.go.jp/english/policy/customs_tariff/traderemedy/ka20260724-1_e.html"
+   ],
+   [
+    "METI (2026-06-01): Initiation of anti-dumping investigation on cold-rolled steel from Korea, China and Taiwan",
+    "https://www.meti.go.jp/english/press/2026/0601_002.html"
+   ]
+  ],
+  "tags": [
+   "中国経済",
+   "貿易黒字",
+   "輸出",
+   "関税",
+   "米中",
+   "反ダンピング",
+   "鉄鋼",
+   "半導体",
+   "ビジネス英語",
+   "英語学習",
+   "世界経済"
+  ],
+  "thumb": "studio/thumb/china-surplus.jpg",
+  "short": {
+   "file": "short.mp4",
+   "title": "「底なしの値下げ競争」。英語で言うと? #ビジネス英語 #shorts",
+   "ig_caption": "「底なしの値下げ競争」、英語で何と言う?\n\n✅ race to the bottom\n底なしの値下げ競争\n\n例文:If we cut prices again, it's a race to the bottom.\n(また値下げしたら、底なしの値下げ競争になります。)\n\n中国の貿易黒字は1〜11月で1兆1,600億ドル。国内の値下げ競争から、海外へ売る動きが続きます(ロイター、AP)。\n📌 保存して、次の会議前に見返そう\n▼ くわしい解説はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #中国経済 #貿易 #経済ニュース #英日字幕"
+  },
+  "carousel_caption": "中国の貿易黒字が1〜11月で1兆1,600億ドルに(中国税関、ロイター/AP)。半導体や車の輸出が伸び、各国の反発も広がります。\n\nこのニュースから、会議で使える英語を3つ。\n\n1️⃣ race to the bottom\n底なしの値下げ競争\n\n2️⃣ front-load\n前倒しする\n\n3️⃣ push back\n反発する・難色を示す\n\n📌 保存して、次の会議の前に見返そう\n▼ 英語ナレーションの解説動画はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #中国経済 #貿易 #経済ニュース #英語フレーズ"
+ },
+ "carousel": {
+  "cover": "中国の輸出が<br><span style='color:#DE4A28'>止まらない</span>",
+  "num": "1.16兆ドル",
+  "numSub": "中国の貿易黒字(2026年1〜11月)",
+  "src": "Source: China customs, via Reuters / AP",
+  "phrases": [
+   {
+    "en": "race to the bottom",
+    "jp": "底なしの値下げ競争",
+    "key": "race to the bottom",
+    "ex": "If we cut prices again, it's a race to the bottom.",
+    "ex_jp": "また値下げしたら、底なしの値下げ競争になります。"
+   },
+   {
+    "en": "front-load",
+    "jp": "前倒しする",
+    "key": "front-load",
+    "ex": "Let's front-load the orders before prices go up in April.",
+    "ex_jp": "4月の値上げの前に、発注を前倒ししましょう。"
+   },
+   {
+    "en": "push back",
+    "jp": "反発する・難色を示す",
+    "key": "pushed back",
+    "ex": "The client pushed back on our new delivery date.",
+    "ex_jp": "お客様は、こちらの新しい納期に難色を示しました。"
+   }
+  ]
+ }
+}

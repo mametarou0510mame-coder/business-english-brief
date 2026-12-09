@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0} #t{position:relative;width:1280px;height:720px;overflow:hidden;background:#F7F5F0;font-family:Inter,"Noto Sans CJK JP",sans-serif;
+background-image:linear-gradient(#ECE8E0 1px,transparent 1px),linear-gradient(90deg,#ECE8E0 1px,transparent 1px);background-size:48px 48px}
+.a{position:absolute}
+.l1{left:56px;top:70px;font:900 112px "Noto Sans CJK JP";color:#1C1C1E;line-height:1.08;letter-spacing:-.02em}
+.l1 b{color:#DE4A28}
+.num{left:60px;top:345px;font:900 104px Inter;color:#DE4A28;letter-spacing:-.03em}
+.sub{left:64px;top:492px;font:700 34px "Noto Sans CJK JP";color:#606068}
+.pill{left:60px;top:560px;background:#1A365D;color:#fff;font:800 46px Inter;border-radius:44px;padding:10px 34px}
+.logo{left:40px;top:24px;display:flex;gap:10px;align-items:center;font:700 22px Inter;color:#1C1C1E}
+.logo i{width:34px;height:34px;border-radius:8px;background:#DE4A28;color:#fff;display:grid;place-items:center;font:900 22px Inter;font-style:normal}
+.tag{right:36px;top:26px;background:#DE4A28;color:#fff;font:900 30px "Noto Sans CJK JP";border-radius:12px;padding:6px 18px;transform:rotate(3deg)}
+</style></head><body><div id="t">
+<svg class="a" style="left:0;top:0" width="1280" height="720" id="s"></svg>
+<div class="a logo"><i>B</i>Business English Brief</div>
+<div class="a l1">中国の輸出が<br><b>止まらない</b></div>
+<div class="a num">1.16兆ドル</div>
+<div class="a sub">中国の貿易黒字(2026年1〜11月)</div>
+<div class="a pill">race to the bottom</div>
+<div class="a tag">英語で学ぶ世界経済</div>
+</div>
+<script>
+const s=document.getElementById('s'),ns='http://www.w3.org/2000/svg';
+function el(t,a,p){const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);(p||s).appendChild(n);return n}
+const W=el('g',{transform:'translate(1000,370) scale(.7)'});
+el('ellipse',{cx:0,cy:250,rx:300,ry:46,fill:'#000',opacity:.07},W);
+el('polygon',{points:'-110,250 110,250 60,220 -60,220',fill:'#1A365D'},W);
+el('rect',{x:-14,y:-150,width:28,height:375,rx:8,fill:'#1A365D'},W);
+const t=13,r=t*Math.PI/180;
+el('rect',{x:-260,y:-10,width:520,height:20,rx:10,fill:'#1C1C1E',transform:`translate(0,-160) rotate(${-t})`},W);
+el('circle',{cx:0,cy:-160,r:24,fill:'#DE4A28',stroke:'#fff','stroke-width':5},W);
+function pan(side,col,label,n){const g=el('g',{transform:`translate(${side*240*Math.cos(r)},${-160+(side<0?1:-1)*240*Math.sin(r)})`},W),L=150;
+ el('line',{x1:0,y1:0,x2:-95,y2:L,stroke:'#606068','stroke-width':4},g);el('line',{x1:0,y1:0,x2:95,y2:L,stroke:'#606068','stroke-width':4},g);
+ el('path',{d:`M-120,${L} L120,${L} Q100,${L+40} 0,${L+40} Q-100,${L+40} -120,${L} Z`,fill:col},g);
+ [[-95,0],[-30,0],[35,0],[-62,1],[3,1],[-30,2]].slice(0,n).forEach(([x,q],k)=>el('rect',{x,y:L-52-q*52,width:60,height:48,rx:4,fill:col=='#DE4A28'?['#DE4A28','#FFAA3C','#E8774F'][k%3]:['#1A365D','#96A0B2'][k%2],stroke:'#fff','stroke-width':3},g));
+ const tx=el('text',{x:0,y:L+92,'text-anchor':'middle','font-size':34,'font-weight':900,fill:col,'font-family':'Inter'},g);tx.textContent=label;}
+pan(-1,'#DE4A28','EXPORTS',6);pan(1,'#1A365D','IMPORTS',2);
+</script></body></html>

@@ -1,0 +1,130 @@
+{
+ "title": "China's Export Wave (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'><b>底なしの値下げ競争</b>。<br>英語で?</div><div class='e'>race to the bottom</div>"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "China's trade surplus, Jan–Nov 2026",
+    "value": 1.16,
+    "decimals": 2,
+    "prefix": "$",
+    "suffix": "T",
+    "tag": "Already close to 2025's record",
+    "sub": "中国の貿易黒字(2026年1〜11月)",
+    "src": "Source: China customs, via Reuters / AP (Dec 8, 2026)",
+    "art": "scale",
+    "num_at": 0,
+    "tag_at": 0
+   },
+   "beats": [
+    {
+     "en": "China's trade surplus reached 1.16 trillion dollars in eleven months.",
+     "jp": "中国の貿易黒字は、11か月で1兆1,600億ドル。",
+     "hl": [
+      "1.16 trillion dollars",
+      "1兆1,600億ドル"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "chapter": "",
+   "vis": {
+    "type": "flow",
+    "title": "Why exports keep growing",
+    "title_jp": "輸出が伸び続けるしくみ",
+    "items": [
+     {
+      "title": "Weak demand at home",
+      "jp": "国内の需要が弱い",
+      "color": "navy"
+     },
+     {
+      "title": "Price war",
+      "jp": "値下げ競争",
+      "color": "navy"
+     },
+     {
+      "title": "Sell abroad",
+      "jp": "海外で売る",
+      "color": "amber"
+     },
+     {
+      "title": "Bigger surplus",
+      "jp": "黒字がふくらむ",
+      "color": "red"
+     }
+    ],
+    "at": [
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "At home, demand is weak.",
+     "jp": "国内の需要は弱い。",
+     "hl": [
+      "demand is weak",
+      "需要は弱い"
+     ]
+    },
+    {
+     "en": "A factory owner calls it a race to the bottom on price.",
+     "jp": "工場の経営者いわく「底なしの値下げ競争」。",
+     "hl": [
+      "race to the bottom",
+      "底なしの値下げ競争"
+     ]
+    },
+    {
+     "en": "So firms sell abroad instead.",
+     "jp": "だから海外で売る。",
+     "hl": [
+      "sell abroad",
+      "海外で売る"
+     ]
+    },
+    {
+     "en": "At work: If we cut prices again, it's a race to the bottom.",
+     "jp": "仕事なら「また値下げしたら、底なしの値下げ競争に」。",
+     "hl": [
+      "race to the bottom",
+      "底なしの値下げ競争"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "It's a race to the bottom.",
+    "jp": "底なしの値下げ競争です",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Who wins, and who loses? Watch the full video.",
+     "jp": "得をするのは誰? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}
