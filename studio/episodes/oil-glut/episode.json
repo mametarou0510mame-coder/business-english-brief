@@ -1,0 +1,1027 @@
+{
+ "title": "Oil Flips to a Surplus",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "OIL'S U-TURN",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Brent crude, Oct 8 peak → mid-Nov 2026",
+    "value": 32,
+    "prefix": "−",
+    "suffix": "%",
+    "tag": "From $136 to about $93",
+    "sub": "ブレント原油の下落率(10月8日→11月中旬)",
+    "src": "Source: IEA Oil Market Report (Nov 13, 2026)",
+    "art": "barrels",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "In early October, oil hit 136 dollars a barrel.",
+     "jp": "10月はじめ、原油は1バレル136ドルまで上がりました。",
+     "hl": [
+      "136 dollars",
+      "136ドル"
+     ]
+    },
+    {
+     "en": "Then it fell. By mid-November, it was down about 32 percent.",
+     "jp": "そこから下がり、11月中旬には約32%安くなりました。",
+     "hl": [
+      "32 percent",
+      "約32%"
+     ]
+    },
+    {
+     "en": "That's about 93 dollars a barrel, says the IEA.",
+     "jp": "IEAによると、1バレル約93ドルです。",
+     "hl": [
+      "93 dollars",
+      "約93ドル"
+     ]
+    },
+    {
+     "en": "The world is now pumping more oil than it uses.",
+     "jp": "世界は今、使う量より多くの石油を生産しています。",
+     "hl": [
+      "more oil than it uses",
+      "使う量より多く"
+     ]
+    },
+    {
+     "en": "Yet in Japan, gasoline prices are set to rise.",
+     "jp": "なのに日本では、ガソリンが値上がりする見通しです。",
+     "hl": [
+      "set to rise",
+      "値上がり"
+     ]
+    },
+    {
+     "en": "Today: oil's U-turn, from shortage to surplus.",
+     "jp": "今日のテーマは、石油の「不足から余り」への大転換です。",
+     "hl": [
+      "from shortage to surplus",
+      "不足から余り"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "chapter": "SHORTAGE TO SURPLUS",
+   "vis": {
+    "type": "versus",
+    "title": "IEA forecast for 2027 (million barrels a day)",
+    "title_jp": "IEAの2027年の見通し(日量・百万バレル)",
+    "left": {
+     "title": "Supply",
+     "jp": "供給",
+     "value": "108.1",
+     "color": "red"
+    },
+    "right": {
+     "title": "Demand",
+     "jp": "需要",
+     "value": "104.3",
+     "color": "navy"
+    },
+    "at": [
+     0,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "On November 13, the IEA said the oil market is flipping.",
+     "jp": "11月13日、IEAは石油市場が反転していると発表しました。",
+     "hl": [
+      "flipping",
+      "反転"
+     ]
+    },
+    {
+     "en": "Supply is passing demand for the first time since the war began.",
+     "jp": "戦争が始まってから初めて、供給が需要を上回ります。",
+     "hl": [
+      "for the first time",
+      "初めて"
+     ]
+    },
+    {
+     "en": "For 2027, it sees supply at 108.1 million barrels a day.",
+     "jp": "2027年の供給は、日量1億810万バレルと見ています。",
+     "hl": [
+      "108.1 million",
+      "1億810万"
+     ]
+    },
+    {
+     "en": "Demand is seen at only 104.3 million.",
+     "jp": "需要は1億430万バレルにとどまる見通しです。",
+     "hl": [
+      "104.3 million",
+      "1億430万"
+     ]
+    },
+    {
+     "en": "That leaves almost 4 million barrels a day with nowhere to go.",
+     "jp": "毎日400万バレル近くが、行き場を失う計算です。",
+     "hl": [
+      "nowhere to go",
+      "行き場を失う"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "chapter": "HOW A GLUT FORMS",
+   "vis": {
+    "type": "flow",
+    "title": "How a surplus forms",
+    "title_jp": "石油が余るしくみ",
+    "items": [
+     {
+      "title": "Gulf oil returns",
+      "jp": "中東の輸出が戻る",
+      "color": "navy"
+     },
+     {
+      "title": "Americas pump more",
+      "jp": "米州が増産",
+      "color": "navy"
+     },
+     {
+      "title": "Demand is weak",
+      "jp": "需要は弱い",
+      "color": "amber"
+     },
+     {
+      "title": "Stocks build up",
+      "jp": "在庫が積み上がる",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     3,
+     4,
+     5
+    ]
+   },
+   "beats": [
+    {
+     "en": "How does a shortage turn into a surplus so fast?",
+     "jp": "不足は、なぜこんなに早く余りに変わるのでしょうか。",
+     "hl": [
+      "so fast",
+      "こんなに早く"
+     ]
+    },
+    {
+     "en": "First, Gulf oil is flowing again.",
+     "jp": "まず、中東の石油が再び流れ始めました。",
+     "hl": [
+      "flowing again",
+      "再び流れ"
+     ]
+    },
+    {
+     "en": "Shut-in supply fell from 10.9 million barrels a day in May to 3.2 million in November.",
+     "jp": "止まっていた供給は、5月の日量1,090万バレルから11月は320万バレルに減りました。",
+     "hl": [
+      "3.2 million",
+      "320万バレル"
+     ]
+    },
+    {
+     "en": "Second, countries in the Americas are pumping more.",
+     "jp": "次に、南北アメリカの国々が増産しています。",
+     "hl": [
+      "pumping more",
+      "増産"
+     ]
+    },
+    {
+     "en": "Third, high prices cut demand. The IEA sees use falling 2.7 million barrels this year.",
+     "jp": "さらに高値で需要が減り、IEAは今年、日量270万バレル減ると見ています。",
+     "hl": [
+      "cut demand",
+      "需要が減り"
+     ]
+    },
+    {
+     "en": "So oil is building up in tanks and on ships.",
+     "jp": "その結果、石油がタンクや船の上に積み上がっています。",
+     "hl": [
+      "building up",
+      "積み上がって"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "where",
+   "chapter": "NEW BARRELS",
+   "vis": {
+    "type": "map",
+    "title": "Where the new oil comes from",
+    "title_jp": "増える石油はどこから",
+    "markers": [
+     {
+      "label": "US 14.09M b/d",
+      "jp": "米国",
+      "lat": 39,
+      "lon": -98,
+      "color": "red"
+     },
+     {
+      "label": "Canada",
+      "jp": "カナダ",
+      "lat": 58,
+      "lon": -110,
+      "color": "navy"
+     },
+     {
+      "label": "Guyana",
+      "jp": "ガイアナ",
+      "lat": 6,
+      "lon": -59,
+      "color": "navy"
+     },
+     {
+      "label": "Brazil",
+      "jp": "ブラジル",
+      "lat": -12,
+      "lon": -50,
+      "color": "navy"
+     },
+     {
+      "label": "Gulf",
+      "jp": "中東",
+      "lat": 26,
+      "lon": 51,
+      "color": "amber"
+     },
+     {
+      "label": "Japan",
+      "jp": "日本",
+      "lat": 36,
+      "lon": 138,
+      "color": "red",
+      "dx": -10
+     }
+    ],
+    "arcs": [
+     [
+      4,
+      5
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "at": [
+     1,
+     2,
+     2,
+     2,
+     3,
+     4
+    ],
+    "arc_at": [
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's look at where the extra oil is coming from.",
+     "jp": "増えた石油が、どこから来ているのか見てみましょう。",
+     "hl": [
+      "extra oil",
+      "増えた石油"
+     ]
+    },
+    {
+     "en": "US crude output hit a record 14.09 million barrels a day in late November.",
+     "jp": "米国の原油生産は11月下旬、日量1,409万バレルと過去最高になりました。",
+     "hl": [
+      "a record",
+      "過去最高"
+     ]
+    },
+    {
+     "en": "The IEA says the US, Canada, Brazil, Guyana and Argentina add 1.6 million this year.",
+     "jp": "IEAによると、米国・カナダ・ブラジル・ガイアナ・アルゼンチンで今年160万バレル増えます。",
+     "hl": [
+      "1.6 million",
+      "160万バレル"
+     ]
+    },
+    {
+     "en": "In October, Gulf crude exports were back to 82% of pre-war levels.",
+     "jp": "10月、中東の原油輸出は戦争前の82%まで戻りました。",
+     "hl": [
+      "82%",
+      "82%"
+     ]
+    },
+    {
+     "en": "Japan buys most of its crude from the Gulf, so this matters here.",
+     "jp": "日本は原油の多くを中東から買うので、私たちにも関係があります。",
+     "hl": [
+      "matters here",
+      "関係があります"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "chapter": "THE PRICE",
+   "vis": {
+    "type": "bars",
+    "title": "Brent crude, average price",
+    "title_jp": "原油価格(ブレント、平均・1バレルあたり)",
+    "items": [
+     {
+      "label": "Oct 2026",
+      "value": 124,
+      "display": "$124",
+      "color": "navy"
+     },
+     {
+      "label": "Nov 2026",
+      "value": 96,
+      "display": "$96",
+      "color": "navy"
+     },
+     {
+      "label": "2027 (forecast)",
+      "value": 85,
+      "display": "$85",
+      "color": "amber"
+     },
+     {
+      "label": "Q4 2027 (forecast)",
+      "value": 77,
+      "display": "$77",
+      "color": "red"
+     }
+    ],
+    "note": "Forecasts: US EIA Short-Term Energy Outlook (Dec 8, 2026)",
+    "at": [
+     0,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "You can see the turn in the price.",
+     "jp": "この転換は、価格にはっきり表れています。",
+     "hl": [
+      "the turn",
+      "転換"
+     ]
+    },
+    {
+     "en": "Brent crude averaged 124 dollars in October.",
+     "jp": "ブレント原油は、10月の平均が124ドルでした。",
+     "hl": [
+      "124 dollars",
+      "124ドル"
+     ]
+    },
+    {
+     "en": "In November, it averaged 96 dollars. That's 28 dollars lower.",
+     "jp": "11月の平均は96ドル。28ドル下がりました。",
+     "hl": [
+      "28 dollars lower",
+      "28ドル下がり"
+     ]
+    },
+    {
+     "en": "The US EIA expects an average of 85 dollars in 2027.",
+     "jp": "米エネルギー情報局は、2027年の平均を85ドルと見ています。",
+     "hl": [
+      "85 dollars",
+      "85ドル"
+     ]
+    },
+    {
+     "en": "And about 77 dollars by the end of 2027.",
+     "jp": "2027年の終わりには、約77ドルの見通しです。",
+     "hl": [
+      "77 dollars",
+      "77ドル"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pump",
+   "chapter": "JAPAN'S TWIST",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Gasoline in Japan without subsidy, Nov 2",
+    "value": 222,
+    "prefix": "¥",
+    "suffix": "",
+    "tag": "Subsidized price: ¥170",
+    "sub": "補助金なしのガソリン価格(1L・11月2日)",
+    "src": "Source: nippon.com (Nov 17, 2026)",
+    "art": "pump",
+    "num_at": 2,
+    "tag_at": 1,
+    "art_from": 222,
+    "art_to": 222
+   },
+   "beats": [
+    {
+     "en": "Now here's the twist for Japan.",
+     "jp": "ここで、日本ならではのひねりがあります。",
+     "hl": [
+      "the twist",
+      "ひねり"
+     ]
+    },
+    {
+     "en": "Since March, subsidies have kept gasoline around 170 yen a liter.",
+     "jp": "3月から補助金で、ガソリンは1リットル170円前後に抑えられてきました。",
+     "hl": [
+      "170 yen",
+      "170円"
+     ]
+    },
+    {
+     "en": "Without them, the price on November 2 would have been about 222 yen.",
+     "jp": "補助金がなければ、11月2日の価格は約222円でした。",
+     "hl": [
+      "222 yen",
+      "222円"
+     ]
+    },
+    {
+     "en": "The subsidies have cost about 1.4 trillion yen so far.",
+     "jp": "補助金には、これまで約1.4兆円かかっています。",
+     "hl": [
+      "1.4 trillion yen",
+      "1.4兆円"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phaseout",
+   "chapter": "PHASING OUT",
+   "vis": {
+    "type": "cards",
+    "title": "The subsidy is being phased out",
+    "title_jp": "ガソリン補助金の段階的な縮小",
+    "items": [
+     {
+      "title": "Until Dec 2",
+      "jp": "これまでの目安",
+      "value": "¥170",
+      "note": "per liter",
+      "color": "navy"
+     },
+     {
+      "title": "Dec 17",
+      "jp": "12月の目安",
+      "value": "¥175",
+      "note": "in three steps (Kyodo)",
+      "color": "amber"
+     },
+     {
+      "title": "Toward spring",
+      "jp": "春に向けて",
+      "value": "+¥5/mo",
+      "note": "depending on crude (Kyodo)",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "So the government is now phasing out the subsidy.",
+     "jp": "そこで政府は、補助金を段階的に減らし始めました。",
+     "hl": [
+      "phasing out",
+      "段階的に減らし"
+     ]
+    },
+    {
+     "en": "The target price was 170 yen a liter.",
+     "jp": "目安の価格は、1リットル170円でした。",
+     "hl": [
+      "target price",
+      "目安の価格"
+     ]
+    },
+    {
+     "en": "In December, it rises in three steps to 175 yen.",
+     "jp": "12月は3段階で、175円まで上がります。",
+     "hl": [
+      "three steps",
+      "3段階"
+     ]
+    },
+    {
+     "en": "After that, it may rise 5 yen a month toward spring, depending on crude.",
+     "jp": "その後は原油しだいで、春に向けて毎月5円ずつ上がる見通しです。",
+     "hl": [
+      "5 yen a month",
+      "毎月5円"
+     ]
+    },
+    {
+     "en": "Cheaper crude helps, but it may not reach the pump right away.",
+     "jp": "原油安は助けになりますが、すぐにはガソリン代に表れないかもしれません。",
+     "hl": [
+      "right away",
+      "すぐには"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Fuel surcharges",
+      "jp": "燃油サーチャージ",
+      "color": "navy"
+     },
+     {
+      "title": "Delivery costs",
+      "jp": "配送・物流コスト",
+      "color": "amber"
+     },
+     {
+      "title": "Budgets for 2027",
+      "jp": "来年度の予算",
+      "color": "navy"
+     },
+     {
+      "title": "Lock in or wait?",
+      "jp": "価格を固めるか待つか",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ]
+    },
+    {
+     "en": "Fuel surcharges on flights and shipping often follow oil prices with a delay.",
+     "jp": "航空や輸送の燃油サーチャージは、原油価格に遅れて動くことが多いです。",
+     "hl": [
+      "with a delay",
+      "遅れて"
+     ]
+    },
+    {
+     "en": "But at the pump, prices are going up as the subsidy shrinks.",
+     "jp": "でもガソリンスタンドでは、補助金の縮小で値上がりします。",
+     "hl": [
+      "going up",
+      "値上がり"
+     ]
+    },
+    {
+     "en": "If you plan budgets for 2027, check what oil price you assume.",
+     "jp": "来年度の予算を組むなら、原油価格をいくらと見るか確認しましょう。",
+     "hl": [
+      "check",
+      "確認"
+     ]
+    },
+    {
+     "en": "Some buyers lock in fuel prices now. Others wait for lower prices.",
+     "jp": "今のうちに燃料価格を確定させる会社もあれば、値下がりを待つ会社もあります。",
+     "hl": [
+      "lock in",
+      "確定させる"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Still shut in",
+      "jp": "中東で止まったままの供給(11月)",
+      "value": "3.2M",
+      "note": "barrels a day (US EIA)",
+      "color": "red"
+     },
+     {
+      "title": "Low stocks on land",
+      "jp": "陸上の在庫は2016年以来の低さ",
+      "value": "2016",
+      "note": "(IEA)",
+      "color": "amber"
+     },
+     {
+      "title": "Diesel still tight",
+      "jp": "軽油の利ざやはガソリンの4倍近く(10月)",
+      "value": "$80",
+      "note": "vs $22 for gasoline (IEA)",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "But some experts warn the surplus could be fragile.",
+     "jp": "ただ、この余りはもろいかもしれない、という見方もあります。",
+     "hl": [
+      "fragile",
+      "もろい"
+     ]
+    },
+    {
+     "en": "In November, 3.2 million barrels a day in the Middle East were still shut in.",
+     "jp": "11月、中東では日量320万バレルがまだ止まったままでした。",
+     "hl": [
+      "still shut in",
+      "止まったまま"
+     ]
+    },
+    {
+     "en": "Stocks on land are the lowest since at least 2016, says the IEA.",
+     "jp": "IEAによると、陸上の在庫は少なくとも2016年以来の低さです。",
+     "hl": [
+      "lowest",
+      "低さ"
+     ]
+    },
+    {
+     "en": "And diesel is still tight. Its margin was nearly four times gasoline's in October.",
+     "jp": "軽油はまだ足りず、10月の利ざやはガソリンの4倍近くでした。",
+     "hl": [
+      "still tight",
+      "まだ足りず"
+     ]
+    },
+    {
+     "en": "So prices could jump again if supply is disrupted.",
+     "jp": "供給が乱れれば、価格がまた跳ね上がる可能性もあります。",
+     "hl": [
+      "jump again",
+      "また跳ね上がる"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "phase out",
+      "jp": "段階的に廃止する",
+      "key": "phase out",
+      "ex": "We'll phase out the old system by March.",
+      "ex_jp": "3月までに、古いシステムを段階的に廃止します。"
+     },
+     {
+      "en": "build up",
+      "jp": "積み上がる・たまる",
+      "key": "building up",
+      "ex": "Unsold stock is building up in the warehouse.",
+      "ex_jp": "売れ残りの在庫が、倉庫に積み上がっています。"
+     },
+     {
+      "en": "lock in",
+      "jp": "(価格などを)確定させる",
+      "key": "lock in",
+      "ex": "Let's lock in the price before it goes up.",
+      "ex_jp": "値上がりする前に、価格を確定させましょう。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1
+    },
+    {
+     "en": "phase out.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "phase out",
+      ""
+     ],
+     "step": "say",
+     "ph": 0
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5
+    },
+    {
+     "en": "We'll phase out the old system by March.",
+     "jp": "3月までに、古いシステムを段階的に廃止します。",
+     "hl": [
+      "phase out",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0
+    },
+    {
+     "en": "We'll phase out the old system by March.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "phase out",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0
+    },
+    {
+     "en": "build up.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "build up",
+      ""
+     ],
+     "step": "say",
+     "ph": 1
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5
+    },
+    {
+     "en": "Unsold stock is building up in the warehouse.",
+     "jp": "売れ残りの在庫が、倉庫に積み上がっています。",
+     "hl": [
+      "building up",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1
+    },
+    {
+     "en": "Unsold stock is building up in the warehouse.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "building up",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0
+    },
+    {
+     "en": "lock in.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "lock in",
+      ""
+     ],
+     "step": "say",
+     "ph": 2
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5
+    },
+    {
+     "en": "Let's lock in the price before it goes up.",
+     "jp": "値上がりする前に、価格を確定させましょう。",
+     "hl": [
+      "lock in",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2
+    },
+    {
+     "en": "Let's lock in the price before it goes up.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "lock in",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "phase out",
+     "build up",
+     "lock in"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "title": "Oil Flips to a Surplus|原油は余り始めた。なのにガソリンは値上げへ【英語で学ぶ世界経済】",
+  "summary": "原油(ブレント)は10月8日の1バレル136ドルから11月中旬には約93ドルへ、約32%下落しました(IEA)。IEAは石油市場が供給過剰に転じたとし、2027年は供給が日量1億810万バレル、需要が1億430万バレルの見通しです。中東の輸出の回復、米国の過去最高の生産(日量1,409万バレル)、需要の減少がその理由です。米エネルギー情報局(EIA)は2027年のブレント平均を85ドルと予測しています。一方、日本ではガソリン補助金が段階的に縮小され、目安価格は170円から12月に175円へ。補助金がなければ11月2日時点で約222円でした。日本で働く人が考えたいこと、そして「在庫は低く、供給はまだもろい」という別の見方も、英語ナレーションと英日字幕で解説します。投資を勧めるものではありません。",
+  "phrases": [
+   [
+    "phase out",
+    "段階的に廃止する"
+   ],
+   [
+    "build up",
+    "積み上がる・たまる"
+   ],
+   [
+    "lock in",
+    "(価格などを)確定させる"
+   ]
+  ],
+  "sources": [
+   [
+    "IEA (2026-11-13): Oil Market Report - November 2026",
+    "https://www.iea.org/reports/oil-market-report-november-2026"
+   ],
+   [
+    "Oil & Gas Journal (2026-11-13): IEA sees oil market surplus returning as Gulf exports recover",
+    "https://www.ogj.com/general-interest/economics-markets/news/55418773/iea-sees-oil-market-surplus-returning-as-gulf-exports-recover"
+   ],
+   [
+    "S&P Global (2026-11-13): World oil market set for Q4 surplus as Gulf supply rebounds: IEA",
+    "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/111326-world-oil-market-set-for-q4-surplus-as-gulf-supply-rebounds-iea"
+   ],
+   [
+    "US EIA (2026-12-08): Short-Term Energy Outlook, Global oil markets",
+    "https://www.eia.gov/outlooks/steo/report/global_oil.php"
+   ],
+   [
+    "Oil & Gas Journal (2026-11-11): EIA sees Brent near $100/bbl through yearend 2026",
+    "https://www.ogj.com/general-interest/economics-markets/news/55418180/eia-sees-brent-near-100-bbl-through-yearend-2026-as-middle-east-supply-constraints-persist"
+   ],
+   [
+    "The Nation (2026-12-04): Brent falls 2.5% on Dec 3 as US oil output hits a record",
+    "https://www.nationthailand.com/news/40074244"
+   ],
+   [
+    "共同通信/熊本日日新聞 (2026-12-03): 政府、ガソリン補助金の縮小開始 月内に1リットル175円",
+    "https://kumanichi.com/articles/2064606"
+   ],
+   [
+    "nippon.com (2026-11-17): ガソリン値上げへ:リットル170円が来春185円?かさむ財政負担で補助金削減",
+    "https://www.nippon.com/ja/articles/-/57298"
+   ]
+  ],
+  "tags": [
+   "原油",
+   "石油",
+   "原油価格",
+   "ガソリン価格",
+   "ガソリン補助金",
+   "IEA",
+   "エネルギー",
+   "供給過剰",
+   "ビジネス英語",
+   "英語学習",
+   "世界経済"
+  ],
+  "thumb": "studio/thumb/oil-glut.jpg",
+  "short": {
+   "file": "short.mp4",
+   "title": "「段階的に廃止する」。英語で言うと? #ビジネス英語 #shorts",
+   "ig_caption": "「段階的に廃止する」、英語で何と言う?\n\n✅ phase out\n段階的に廃止する\n\n例文:We'll phase out the old system by March.\n(3月までに、古いシステムを段階的に廃止します。)\n\n原油は10月の高値から約32%下落(IEA)。それでも日本ではガソリン補助金が段階的に縮小され、値上がりへ。\n📌 保存して、次の会議前に見返そう\n▼ くわしい解説はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #原油 #ガソリン #経済ニュース #英日字幕"
+  },
+  "carousel_caption": "原油は10月の高値から約32%下落し、市場は供給過剰へ(IEA)。でも日本ではガソリン補助金の縮小で値上がりへ。\n\nこのニュースから、会議で使える英語を3つ。\n\n1️⃣ phase out\n段階的に廃止する\n\n2️⃣ build up\n積み上がる・たまる\n\n3️⃣ lock in\n(価格などを)確定させる\n\n📌 保存して、次の会議の前に見返そう\n▼ 英語ナレーションの解説動画はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #原油 #ガソリン #経済ニュース #英語フレーズ"
+ },
+ "carousel": {
+  "cover": "原油は<span style='color:#DE4A28'>余り始めた</span><br>なのにガソリン高",
+  "num": "−32%",
+  "numSub": "原油価格(ブレント)10月8日の高値から11月中旬",
+  "src": "Source: IEA Oil Market Report (Nov 2026)",
+  "phrases": [
+   {
+    "en": "phase out",
+    "jp": "段階的に廃止する",
+    "key": "phase out",
+    "ex": "We'll phase out the old system by March.",
+    "ex_jp": "3月までに、古いシステムを段階的に廃止します。"
+   },
+   {
+    "en": "build up",
+    "jp": "積み上がる・たまる",
+    "key": "building up",
+    "ex": "Unsold stock is building up in the warehouse.",
+    "ex_jp": "売れ残りの在庫が、倉庫に積み上がっています。"
+   },
+   {
+    "en": "lock in",
+    "jp": "(価格などを)確定させる",
+    "key": "lock in",
+    "ex": "Let's lock in the price before it goes up.",
+    "ex_jp": "値上がりする前に、価格を確定させましょう。"
+   }
+  ]
+ }
+}

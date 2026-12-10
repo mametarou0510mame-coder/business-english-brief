@@ -501,6 +501,8 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "fab") extra = fabArt(svg, 1400, 560);
   if (v.art === "ship") extra = shipArt(svg, 1400, 540);
   if (v.art === "scale") extra = scaleArt(svg, 1470, 560);
+  if (v.art === "pump") extra = pumpArt(svg, 1420, 560, v.art_from, v.art_to);
+  if (v.art === "barrels") extra = barrelsArt(svg, 1420, 600);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1202,5 +1204,51 @@ function scaleArt(svg, ox, oy) {
     [A, B].forEach(P_ => { const x = ox + P_.side * 240 * Math.cos(r), y = oy - 160 - P_.side * 240 * Math.sin(r) * -1 * -1;
       P_.pg.setAttribute("transform", `translate(${x},${oy - 160 + (P_.side < 0 ? 1 : -1) * 240 * Math.sin(r)})`);
       P_.boxes.forEach((b, k) => { const q = E.ease((ts - 0.3 - k * 0.15) / 0.3); b.setAttribute("opacity", q); b.setAttribute("transform", `translate(0,${-(1 - q) * 50})`); }); });
+  } };
+}
+
+// ---------------------------------------------------------------- added 2026-12-10 (oil-glut): pumpArt / barrelsArt
+// pumpArt: a gasoline pump; its price display counts up, a red arrow rises next to it.
+function pumpArt(svg, ox, oy, from = 170, to = 175) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 250, rx: 300, ry: 44, fill: "#000", opacity: .07 }, g);
+  E.el("rect", { x: ox - 150, y: oy - 280, width: 240, height: 520, rx: 26, fill: "#1A365D" }, g);          // body
+  E.el("rect", { x: ox - 150, y: oy - 280, width: 240, height: 70, rx: 26, fill: "#DE4A28" }, g);           // red top
+  E.el("rect", { x: ox - 150, y: oy - 240, width: 240, height: 30, fill: "#DE4A28" }, g);
+  E.el("rect", { x: ox - 115, y: oy - 180, width: 170, height: 110, rx: 12, fill: "#F7F5F0" }, g);         // screen
+  const price = E.el("text", { x: ox - 30, y: oy - 108, "text-anchor": "middle", "font-size": 50, "font-weight": 900, fill: "#1C1C1E", "font-family": "Inter" }, g);
+  E.el("text", { x: ox - 30, y: oy - 80, "text-anchor": "middle", "font-size": 18, "font-weight": 700, fill: "#606068", "font-family": "Inter" }, g).textContent = "YEN / LITER";
+  for (let k = 0; k < 3; k++) E.el("rect", { x: ox - 115 + k * 60, y: oy - 30, width: 50, height: 34, rx: 8, fill: "#2C4F80" }, g);
+  E.el("rect", { x: ox - 175, y: oy + 220, width: 290, height: 30, rx: 8, fill: "#1C1C1E" }, g);            // base
+  E.el("path", { d: `M${ox + 90},${oy - 60} C ${ox + 190},${oy - 40} ${ox + 200},${oy + 120} ${ox + 150},${oy + 170}`, fill: "none", stroke: "#1C1C1E", "stroke-width": 14, "stroke-linecap": "round" }, g);   // hose
+  E.el("rect", { x: ox + 120, y: oy + 150, width: 70, height: 36, rx: 10, fill: "#1C1C1E", transform: `rotate(-30 ${ox + 155} ${oy + 168})` }, g);
+  const arrow = E.el("g", {}, g);
+  E.el("rect", { x: -16, y: -40, width: 32, height: 160, rx: 8, fill: "#DE4A28" }, arrow);
+  E.el("polygon", { points: "-50,-30 0,-100 50,-30", fill: "#DE4A28" }, arrow);
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    const p = E.easeIO((ts - 1.0) / 1.6);
+    price.textContent = String(Math.round(from + (to - from) * p));
+    const q = E.back((ts - 1.2) / 0.6);
+    arrow.setAttribute("opacity", E.clamp(q * 2));
+    arrow.setAttribute("transform", `translate(${ox + 250},${oy - 120 + (1 - E.clamp(q)) * 60})`);
+  } };
+}
+// barrelsArt: oil barrels pile up (a glut); a pipe keeps adding one more.
+function barrelsArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 150, rx: 360, ry: 50, fill: "#000", opacity: .07 }, g);
+  const spots = [[-240, 0], [-120, 0], [0, 0], [120, 0], [240, 0], [-180, 1], [-60, 1], [60, 1], [180, 1], [-120, 2], [0, 2], [120, 2]];
+  const bs = spots.map(([x, r], k) => {
+    const b = E.el("g", {}, g), col = k % 4 === 3 ? "#DE4A28" : "#1A365D";
+    E.el("rect", { x: -52, y: -150, width: 104, height: 150, rx: 10, fill: col }, b);
+    E.el("ellipse", { cx: 0, cy: -150, rx: 52, ry: 14, fill: col === "#DE4A28" ? "#E8774F" : "#2C4F80" }, b);
+    E.el("rect", { x: -52, y: -110, width: 104, height: 8, fill: "#F7F5F0", opacity: .5 }, b);
+    E.el("rect", { x: -52, y: -50, width: 104, height: 8, fill: "#F7F5F0", opacity: .5 }, b);
+    return { b, x: ox + x, y: oy + 140 - r * 160 };
+  });
+  return { update(ts) {
+    bs.forEach((o, k) => { const q = E.back((ts - 0.3 - k * 0.18) / 0.45);
+      o.b.setAttribute("opacity", E.clamp(q * 2)); o.b.setAttribute("transform", `translate(${o.x},${o.y - (1 - E.clamp(q)) * 80})`); });
   } };
 }
