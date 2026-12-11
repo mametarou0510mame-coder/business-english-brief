@@ -503,6 +503,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "scale") extra = scaleArt(svg, 1470, 560);
   if (v.art === "pump") extra = pumpArt(svg, 1420, 560, v.art_from, v.art_to);
   if (v.art === "barrels") extra = barrelsArt(svg, 1420, 600);
+  if (v.art === "work") extra = workArt(svg, 1400, 560);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1250,5 +1251,35 @@ function barrelsArt(svg, ox, oy) {
   return { update(ts) {
     bs.forEach((o, k) => { const q = E.back((ts - 0.3 - k * 0.18) / 0.45);
       o.b.setAttribute("opacity", E.clamp(q * 2)); o.b.setAttribute("transform", `translate(${o.x},${o.y - (1 - E.clamp(q)) * 80})`); });
+  } };
+}
+
+// ---------------------------------------------------------------- added 2026-12-11 (ai-productivity): workArt
+// workArt: a clock (hours stay the same) next to a stack of output boxes that keeps growing.
+function workArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 170, rx: 340, ry: 46, fill: "#000", opacity: .07 }, g);
+  const cx = ox - 170, cy = oy - 40;
+  E.el("circle", { cx, cy, r: 120, fill: "#fff", stroke: "#1A365D", "stroke-width": 14 }, g);
+  for (let k = 0; k < 12; k++) { const a = k * Math.PI / 6;
+    E.el("line", { x1: cx + Math.sin(a) * 92, y1: cy - Math.cos(a) * 92, x2: cx + Math.sin(a) * 104, y2: cy - Math.cos(a) * 104, stroke: "#1A365D", "stroke-width": k % 3 ? 4 : 8, "stroke-linecap": "round" }, g); }
+  const hh = E.el("line", { x1: cx, y1: cy, x2: cx, y2: cy - 55, stroke: "#1C1C1E", "stroke-width": 12, "stroke-linecap": "round" }, g);
+  const mh = E.el("line", { x1: cx, y1: cy, x2: cx, y2: cy - 82, stroke: "#DE4A28", "stroke-width": 7, "stroke-linecap": "round" }, g);
+  E.el("circle", { cx, cy, r: 10, fill: "#1C1C1E" }, g);
+  E.el("text", { x: cx, y: oy + 150, "text-anchor": "middle", "font-size": 30, "font-weight": 900, fill: "#1A365D", "font-family": "Inter" }, g).textContent = "HOURS ±0";
+  const boxes = [];
+  for (let k = 0; k < 7; k++) {
+    const b = E.el("g", {}, g), col = k === 6 ? "#DE4A28" : (k % 2 ? "#2C4F80" : "#1A365D");
+    E.el("rect", { x: -70, y: -44, width: 140, height: 44, rx: 6, fill: col, stroke: "#F7F5F0", "stroke-width": 3 }, b);
+    E.el("rect", { x: -14, y: -44, width: 28, height: 44, fill: "#F7F5F0", opacity: .35 }, b);
+    boxes.push({ b, y: oy + 110 - k * 46 });
+  }
+  E.el("text", { x: ox + 120, y: oy + 150, "text-anchor": "middle", "font-size": 30, "font-weight": 900, fill: "#DE4A28", "font-family": "Inter" }, g).textContent = "OUTPUT ↑";
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    const a = ts * 0.6;
+    mh.setAttribute("transform", `rotate(${(a * 60) % 360} ${cx} ${cy})`); hh.setAttribute("transform", `rotate(${(a * 5) % 360} ${cx} ${cy})`);
+    boxes.forEach((o, k) => { const q = E.back((ts - 0.5 - k * 0.3) / 0.45);
+      o.b.setAttribute("opacity", E.clamp(q * 2)); o.b.setAttribute("transform", `translate(${ox + 120},${o.y - (1 - E.clamp(q)) * 70})`); });
   } };
 }

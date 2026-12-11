@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0} #t{position:relative;width:1280px;height:720px;overflow:hidden;background:#F7F5F0;font-family:Inter,"Noto Sans CJK JP",sans-serif;
+background-image:linear-gradient(#ECE8E0 1px,transparent 1px),linear-gradient(90deg,#ECE8E0 1px,transparent 1px);background-size:48px 48px}
+.a{position:absolute}
+.l1{left:56px;top:70px;font:900 112px "Noto Sans CJK JP";color:#1C1C1E;line-height:1.08;letter-spacing:-.02em}
+.l1 b{color:#DE4A28}
+.num{left:60px;top:345px;font:900 104px Inter;color:#DE4A28;letter-spacing:-.03em}
+.sub{left:64px;top:492px;font:700 34px "Noto Sans CJK JP";color:#606068}
+.pill{left:60px;top:560px;background:#1A365D;color:#fff;font:800 46px Inter;border-radius:44px;padding:10px 34px}
+.logo{left:40px;top:24px;display:flex;gap:10px;align-items:center;font:700 22px Inter;color:#1C1C1E}
+.logo i{width:34px;height:34px;border-radius:8px;background:#DE4A28;color:#fff;display:grid;place-items:center;font:900 22px Inter;font-style:normal}
+.tag{right:36px;top:26px;background:#DE4A28;color:#fff;font:900 30px "Noto Sans CJK JP";border-radius:12px;padding:6px 18px;transform:rotate(3deg)}
+</style></head><body><div id="t">
+<svg class="a" style="left:0;top:0" width="1280" height="720" id="s"></svg>
+<div class="a logo"><i>B</i>Business English Brief</div>
+<div class="a l1">生産性は急上昇<br><b>仕事は減る?</b></div>
+<div class="a num">4.9%</div>
+<div class="a sub">米国の労働生産性の伸び(7〜9月期・年率)</div>
+<div class="a pill">blame A on B</div>
+<div class="a tag">英語で学ぶ世界経済</div>
+</div>
+<script>
+const s=document.getElementById('s'),ns='http://www.w3.org/2000/svg';
+function el(t,a,p){const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);(p||s).appendChild(n);return n}
+const G=el('g',{transform:'translate(1020,470) scale(.8)'});
+el('ellipse',{cx:0,cy:210,rx:300,ry:40,fill:'#000',opacity:.07},G);
+const cx=-110,cy=40;
+el('circle',{cx,cy,r:120,fill:'#fff',stroke:'#1A365D','stroke-width':14},G);
+for(let k=0;k<12;k++){const a=k*Math.PI/6;el('line',{x1:cx+Math.sin(a)*92,y1:cy-Math.cos(a)*92,x2:cx+Math.sin(a)*104,y2:cy-Math.cos(a)*104,stroke:'#1A365D','stroke-width':k%3?4:8,'stroke-linecap':'round'},G);}
+el('line',{x1:cx,y1:cy,x2:cx+40,y2:cy-38,stroke:'#1C1C1E','stroke-width':12,'stroke-linecap':'round'},G);
+el('line',{x1:cx,y1:cy,x2:cx-80,y2:cy,stroke:'#DE4A28','stroke-width':7,'stroke-linecap':'round'},G);
+el('circle',{cx,cy,r:10,fill:'#1C1C1E'},G);
+for(let k=0;k<8;k++){const col=k===7?'#DE4A28':(k%2?'#2C4F80':'#1A365D'),y=170-k*46;
+ el('rect',{x:110,y:y-44,width:140,height:44,rx:6,fill:col,stroke:'#F7F5F0','stroke-width':3},G);
+ el('rect',{x:166,y:y-44,width:28,height:44,fill:'#F7F5F0',opacity:.35},G);}
+const A=el('g',{transform:'translate(300,-120)'},G);
+el('rect',{x:-14,y:-30,width:28,height:110,rx:8,fill:'#DE4A28'},A);el('polygon',{points:'-44,-22 0,-86 44,-22',fill:'#DE4A28'},A);
+</script></body></html>

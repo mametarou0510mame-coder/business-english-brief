@@ -1,0 +1,978 @@
+{
+ "title": "More Output, Fewer Jobs?",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE PUZZLE",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "US labor productivity, Q3 2026",
+    "value": 4.9,
+    "decimals": 1,
+    "suffix": "%",
+    "tag": "Fastest since 2020",
+    "sub": "米国の労働生産性の伸び(2026年7〜9月期・年率)",
+    "src": "Source: US Bureau of Labor Statistics (Dec 8, 2026)",
+    "art": "work",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "American workers are producing much more per hour.",
+     "jp": "米国の働き手は、1時間あたりの生産をぐっと増やしています。",
+     "hl": [
+      "much more per hour",
+      "1時間あたり"
+     ]
+    },
+    {
+     "en": "In the third quarter, US productivity grew at a 4.9 percent rate.",
+     "jp": "7〜9月期、米国の労働生産性は年率4.9%伸びました。",
+     "hl": [
+      "4.9 percent",
+      "4.9%"
+     ]
+    },
+    {
+     "en": "That's the fastest pace since 2020.",
+     "jp": "2020年以来の速いペースです。",
+     "hl": [
+      "fastest pace",
+      "速いペース"
+     ]
+    },
+    {
+     "en": "But in November, the US lost 6,000 jobs.",
+     "jp": "でも11月、米国の雇用者数は6,000人減りました。",
+     "hl": [
+      "lost 6,000 jobs",
+      "6,000人減り"
+     ]
+    },
+    {
+     "en": "And more companies now blame job cuts on AI.",
+     "jp": "さらに、人員削減をAIのせいだとする会社が増えています。",
+     "hl": [
+      "blame",
+      "AIのせい"
+     ]
+    },
+    {
+     "en": "Today: more output, fewer jobs? The AI productivity puzzle.",
+     "jp": "今日のテーマは「生産は増え、仕事は減る?」AIと生産性のなぞです。",
+     "hl": [
+      "productivity puzzle",
+      "生産性のなぞ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "what",
+   "chapter": "WHAT IS PRODUCTIVITY?",
+   "vis": {
+    "type": "bars",
+    "title": "US productivity growth (annual rate)",
+    "title_jp": "米国の労働生産性の伸び(年率)",
+    "items": [
+     {
+      "label": "2010s (avg)",
+      "value": 1.0,
+      "display": "~1%",
+      "color": "muted"
+     },
+     {
+      "label": "Last 3 years (avg)",
+      "value": 2.6,
+      "display": "2.6%",
+      "color": "navy"
+     },
+     {
+      "label": "Q2 2026",
+      "value": 2.1,
+      "display": "2.1%",
+      "color": "navy"
+     },
+     {
+      "label": "Q3 2026",
+      "value": 4.9,
+      "display": "4.9%",
+      "color": "red"
+     }
+    ],
+    "note": "Sources: US BLS (Dec 8, 2026); Axios (Nov 5, 2026)",
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Productivity means how much we make in one hour of work.",
+     "jp": "生産性とは、1時間の仕事でどれだけ生み出すかです。",
+     "hl": [
+      "one hour of work",
+      "1時間の仕事"
+     ]
+    },
+    {
+     "en": "In the 2010s, US productivity grew only about 1 percent a year.",
+     "jp": "2010年代、米国の生産性の伸びは年1%ほどでした。",
+     "hl": [
+      "about 1 percent",
+      "1%ほど"
+     ]
+    },
+    {
+     "en": "Over the last three years, it averaged 2.6 percent, Axios reports.",
+     "jp": "Axiosによると、ここ3年の平均は2.6%です。",
+     "hl": [
+      "2.6 percent",
+      "2.6%"
+     ]
+    },
+    {
+     "en": "In the second quarter of 2026, it was 2.1 percent.",
+     "jp": "2026年4〜6月期は2.1%でした。",
+     "hl": [
+      "2.1 percent",
+      "2.1%"
+     ]
+    },
+    {
+     "en": "Then the third quarter jumped to 4.9 percent.",
+     "jp": "そして7〜9月期は4.9%に跳ね上がりました。",
+     "hl": [
+      "jumped",
+      "跳ね上がり"
+     ]
+    },
+    {
+     "en": "The first estimate was 3.6 percent. In December, it was revised up.",
+     "jp": "最初の発表は3.6%で、12月に上方修正されました。",
+     "hl": [
+      "revised up",
+      "上方修正"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "chapter": "SAME HOURS, MORE OUTPUT",
+   "vis": {
+    "type": "versus",
+    "title": "Q3 2026, US businesses (annual rate)",
+    "title_jp": "7〜9月期の米国企業(年率)",
+    "left": {
+     "title": "Output",
+     "jp": "生産量",
+     "value": "+4.9%",
+     "color": "red"
+    },
+    "right": {
+     "title": "Hours worked",
+     "jp": "労働時間",
+     "value": "0.0%",
+     "color": "navy"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "How did that happen? Look at two numbers.",
+     "jp": "どうしてでしょう? 2つの数字を見てみます。",
+     "hl": [
+      "two numbers",
+      "2つの数字"
+     ]
+    },
+    {
+     "en": "Output grew at a 4.9 percent rate.",
+     "jp": "生産量は年率4.9%増えました。",
+     "hl": [
+      "Output",
+      "生産量"
+     ]
+    },
+    {
+     "en": "But total hours worked did not grow at all.",
+     "jp": "でも、働いた時間の合計はまったく増えていません。",
+     "hl": [
+      "did not grow",
+      "増えていません"
+     ]
+    },
+    {
+     "en": "Same hours, more output. That is higher productivity.",
+     "jp": "同じ時間で、より多く生み出す。これが生産性の向上です。",
+     "hl": [
+      "Same hours, more output",
+      "同じ時間で、より多く"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gains",
+   "chapter": "WHO GETS THE GAINS?",
+   "vis": {
+    "type": "flow",
+    "title": "Who gets the gains?",
+    "title_jp": "伸びた分は誰のもの?",
+    "items": [
+     {
+      "title": "Same hours",
+      "jp": "労働時間は同じ",
+      "color": "navy"
+     },
+     {
+      "title": "More output",
+      "jp": "生産は増える",
+      "color": "navy"
+     },
+     {
+      "title": "Unit labor cost −2.0%",
+      "jp": "1単位の人件費が減る",
+      "color": "amber"
+     },
+     {
+      "title": "Workers' share 52.7%",
+      "jp": "取り分は過去最低",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     1,
+     2,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "So who gets the gains?",
+     "jp": "では、伸びた分は誰のものになるのでしょうか。",
+     "hl": [
+      "gains",
+      "伸びた分"
+     ]
+    },
+    {
+     "en": "With the same hours, companies made more.",
+     "jp": "同じ時間で、会社はより多くつくりました。",
+     "hl": [
+      "made more",
+      "より多く"
+     ]
+    },
+    {
+     "en": "So labor cost per unit fell at a 2 percent rate.",
+     "jp": "そのため、1単位あたりの人件費は年率2%下がりました。",
+     "hl": [
+      "labor cost per unit",
+      "1単位あたりの人件費"
+     ]
+    },
+    {
+     "en": "Hourly pay rose 2.8 percent, but it didn't keep pace with output.",
+     "jp": "時給は2.8%上がりましたが、生産の伸びには追いつきませんでした。",
+     "hl": [
+      "keep pace with",
+      "追いつき"
+     ]
+    },
+    {
+     "en": "Workers' share of business income fell to 52.7 percent.",
+     "jp": "企業の稼ぎのうち、働き手の取り分は52.7%に下がりました。",
+     "hl": [
+      "52.7 percent",
+      "52.7%"
+     ]
+    },
+    {
+     "en": "That's the lowest since records began in 1947.",
+     "jp": "記録のある1947年以来、最も低い水準です。",
+     "hl": [
+      "the lowest",
+      "最も低い"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jobs",
+   "chapter": "MEANWHILE, JOBS",
+   "vis": {
+    "type": "cards",
+    "title": "Meanwhile, US jobs in November",
+    "title_jp": "一方、11月の米国の雇用",
+    "items": [
+     {
+      "title": "Jobs",
+      "jp": "雇用者数の増減",
+      "value": "−6,000",
+      "note": "vs +86,000 expected",
+      "color": "red"
+     },
+     {
+      "title": "Job cuts announced",
+      "jp": "人員削減の計画",
+      "value": "75,321",
+      "note": "Challenger, Gray & Christmas",
+      "color": "navy"
+     },
+     {
+      "title": "Cuts citing AI",
+      "jp": "うちAIが理由",
+      "value": "20,992",
+      "note": "28% of the total",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Meanwhile, the job market is cooling.",
+     "jp": "その一方で、雇用は冷えてきています。",
+     "hl": [
+      "cooling",
+      "冷えて"
+     ]
+    },
+    {
+     "en": "In November, the US lost 6,000 jobs.",
+     "jp": "11月、米国の雇用者数は6,000人減りました。",
+     "hl": [
+      "lost 6,000 jobs",
+      "6,000人減り"
+     ]
+    },
+    {
+     "en": "Analysts had expected a gain of 86,000.",
+     "jp": "予想は8万6,000人の増加でした。",
+     "hl": [
+      "expected",
+      "予想"
+     ]
+    },
+    {
+     "en": "Companies announced 75,321 job cuts in November, says Challenger.",
+     "jp": "チャレンジャー社によると、11月の人員削減の計画は7万5,321人。",
+     "hl": [
+      "75,321 job cuts",
+      "7万5,321人"
+     ]
+    },
+    {
+     "en": "About 28 percent of them were blamed on AI.",
+     "jp": "そのうち約28%は、AIが理由とされました。",
+     "hl": [
+      "blamed on AI",
+      "AIが理由"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aicuts",
+   "chapter": "THE AI NUMBER",
+   "vis": {
+    "type": "bars",
+    "title": "US job cuts that companies blamed on AI",
+    "title_jp": "AIを理由にした人員削減の計画(米国)",
+    "items": [
+     {
+      "label": "2025 (full year)",
+      "value": 54836,
+      "display": "54,836",
+      "color": "navy"
+     },
+     {
+      "label": "2026 (Jan–Nov)",
+      "value": 142393,
+      "display": "142,393",
+      "color": "red"
+     }
+    ],
+    "note": "Source: Challenger, Gray & Christmas (Dec 3, 2026) — announced plans",
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "And the AI number is growing fast.",
+     "jp": "そして、AIを理由にした削減は急に増えています。",
+     "hl": [
+      "growing fast",
+      "急に増えて"
+     ]
+    },
+    {
+     "en": "In all of 2025, companies blamed AI for about 55,000 job cuts.",
+     "jp": "2025年の1年間で、AIが理由の削減は約5万5,000人でした。",
+     "hl": [
+      "about 55,000",
+      "約5万5,000人"
+     ]
+    },
+    {
+     "en": "This year, through November, it's over 142,000.",
+     "jp": "今年は11月までで、14万2,000人を超えています。",
+     "hl": [
+      "over 142,000",
+      "14万2,000人"
+     ]
+    },
+    {
+     "en": "That's about 21 percent of all announced cuts.",
+     "jp": "発表された削減全体の約21%です。",
+     "hl": [
+      "21 percent",
+      "約21%"
+     ]
+    },
+    {
+     "en": "Tech firms cut the most this year. But insurers and consumer goods firms are cutting too.",
+     "jp": "今年いちばん多いのはIT企業ですが、保険や日用品の会社にも広がっています。",
+     "hl": [
+      "cutting too",
+      "広がって"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "japan",
+   "chapter": "AND JAPAN?",
+   "vis": {
+    "type": "versus",
+    "title": "Generative AI results “well above expectations”",
+    "title_jp": "生成AIの効果が「期待を大きく上回る」と答えた企業",
+    "left": {
+     "title": "Japan",
+     "jp": "日本",
+     "value": "9%",
+     "color": "red"
+    },
+    "right": {
+     "title": "US",
+     "jp": "米国",
+     "value": "38%",
+     "color": "navy"
+    },
+    "at": [
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "What about Japan?",
+     "jp": "では、日本はどうでしょうか。",
+     "hl": [
+      "Japan",
+      "日本"
+     ]
+    },
+    {
+     "en": "A government survey says 86.4 percent of Japanese firms use generative AI in some work.",
+     "jp": "総務省の調査では、日本企業の86.4%が何らかの業務で生成AIを使っています。",
+     "hl": [
+      "86.4 percent",
+      "86.4%"
+     ]
+    },
+    {
+     "en": "But in a PwC survey, only 9 percent of Japanese firms saw results well above expectations.",
+     "jp": "でもPwCの調査では、期待を大きく上回る効果を感じた日本企業は9%だけ。",
+     "hl": [
+      "only 9 percent",
+      "9%だけ"
+     ]
+    },
+    {
+     "en": "In the US, it was 38 percent.",
+     "jp": "米国では38%でした。",
+     "hl": [
+      "38 percent",
+      "38%"
+     ]
+    },
+    {
+     "en": "In Japan, many firms use AI mainly for meeting minutes and emails.",
+     "jp": "日本では、議事録やメールの作成に使う会社が多いのです。",
+     "hl": [
+      "minutes and emails",
+      "議事録やメール"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Fill gaps",
+      "jp": "人手不足を補う",
+      "color": "navy"
+     },
+     {
+      "title": "Redesign the work",
+      "jp": "仕事のやり方を変える",
+      "color": "amber"
+     },
+     {
+      "title": "Measure results",
+      "jp": "効果を数字で測る",
+      "color": "navy"
+     },
+     {
+      "title": "Keep learning",
+      "jp": "学び続ける",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ]
+    },
+    {
+     "en": "Japan is short of workers, so AI may fill gaps more than take jobs.",
+     "jp": "日本は人手不足なので、AIは仕事を奪うより穴を埋めるかもしれません。",
+     "hl": [
+      "fill gaps",
+      "穴を埋める"
+     ]
+    },
+    {
+     "en": "But big gains may need new ways of working, not just new tools.",
+     "jp": "ただ大きな効果には、道具だけでなく、仕事のやり方を変えることが必要かもしれません。",
+     "hl": [
+      "new ways of working",
+      "仕事のやり方"
+     ]
+    },
+    {
+     "en": "Ask your team: how will we measure the time AI saves?",
+     "jp": "チームで「AIで減った時間をどう測るか」を話し合ってみましょう。",
+     "hl": [
+      "measure",
+      "測る"
+     ]
+    },
+    {
+     "en": "And keep learning. Routine tasks are the easiest to automate.",
+     "jp": "そして学び続けること。決まった作業ほど、自動化しやすいからです。",
+     "hl": [
+      "Routine tasks",
+      "決まった作業"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "quote",
+    "text": "Still-limited evidence that this represents a broad AI-driven productivity boom.",
+    "jp": "これが幅広いAIによる生産性ブームだという証拠は、まだ限られている",
+    "by": "Richard de Chazal, William Blair (via Axios, Nov 5, 2026)"
+   },
+   "beats": [
+    {
+     "en": "But not everyone thinks AI is behind the boom.",
+     "jp": "でも、この伸びがAIのおかげだと考えない人もいます。",
+     "hl": [
+      "not everyone",
+      "考えない人も"
+     ]
+    },
+    {
+     "en": "One economist sees still-limited evidence of a broad AI boom.",
+     "jp": "あるエコノミストは、幅広いAIブームの証拠はまだ限られていると見ています。",
+     "hl": [
+      "still-limited evidence",
+      "まだ限られて"
+     ]
+    },
+    {
+     "en": "Axios notes that the productivity surge started years ago.",
+     "jp": "Axiosは、生産性の伸びは何年も前から始まっていると指摘します。",
+     "hl": [
+      "years ago",
+      "何年も前"
+     ]
+    },
+    {
+     "en": "Also, Challenger counts announced plans, not actual layoffs.",
+     "jp": "また、チャレンジャー社の数字は発表された計画で、実際の解雇数ではありません。",
+     "hl": [
+      "announced plans",
+      "発表された計画"
+     ]
+    },
+    {
+     "en": "Some consultants say AI can be a convenient excuse for layoffs.",
+     "jp": "AIが人員削減の都合のいい口実になりうる、という声もあります。",
+     "hl": [
+      "convenient excuse",
+      "都合のいい口実"
+     ]
+    },
+    {
+     "en": "And US hiring plans are up 36 percent this year, mostly for seasonal jobs.",
+     "jp": "また米国の採用計画は今年36%増えています。多くは季節雇用です。",
+     "hl": [
+      "up 36 percent",
+      "36%増え"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "revise up",
+      "jp": "上方修正する",
+      "key": "revised up",
+      "ex": "We revised up our sales forecast for this quarter.",
+      "ex_jp": "今四半期の売上見通しを上方修正しました。"
+     },
+     {
+      "en": "keep pace with",
+      "jp": "〜についていく・追いつく",
+      "key": "keep pace with",
+      "ex": "Our hiring can't keep pace with new orders.",
+      "ex_jp": "採用が新規の受注に追いつきません。"
+     },
+     {
+      "en": "blame A on B",
+      "jp": "AをBのせいにする",
+      "key": "blamed",
+      "ex": "They blamed the delay on the new system.",
+      "ex_jp": "彼らは遅れを新しいシステムのせいにしました。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1
+    },
+    {
+     "en": "revise up.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "revise up",
+      ""
+     ],
+     "step": "say",
+     "ph": 0
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5
+    },
+    {
+     "en": "We revised up our sales forecast for this quarter.",
+     "jp": "今四半期の売上見通しを上方修正しました。",
+     "hl": [
+      "revised up",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0
+    },
+    {
+     "en": "We revised up our sales forecast for this quarter.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "revised up",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0
+    },
+    {
+     "en": "keep pace with.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "keep pace with",
+      ""
+     ],
+     "step": "say",
+     "ph": 1
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5
+    },
+    {
+     "en": "Our hiring can't keep pace with new orders.",
+     "jp": "採用が新規の受注に追いつきません。",
+     "hl": [
+      "keep pace with",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1
+    },
+    {
+     "en": "Our hiring can't keep pace with new orders.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "keep pace with",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0
+    },
+    {
+     "en": "blame A on B.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "blame A on B",
+      ""
+     ],
+     "step": "say",
+     "ph": 2
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5
+    },
+    {
+     "en": "They blamed the delay on the new system.",
+     "jp": "彼らは遅れを新しいシステムのせいにしました。",
+     "hl": [
+      "blamed",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2
+    },
+    {
+     "en": "They blamed the delay on the new system.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "blamed",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "revise up",
+     "keep pace with",
+     "blame A on B"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "title": "More Output, Fewer Jobs?|米国の生産性が急上昇。AIで仕事は減る?【英語で学ぶ世界経済】",
+  "summary": "米国の労働生産性は2026年7〜9月期に年率4.9%伸び、2020年以来の速いペースになりました(米労働統計局、12月8日の改定値。速報値は3.6%)。生産量が4.9%増えた一方、労働時間はまったく増えず、1単位あたりの人件費は2%低下。働き手の取り分(労働分配率)は52.7%と、1947年の統計開始以来の低さです。一方で11月の雇用者数は6,000人減り、再就職支援会社チャレンジャーによると11月の人員削減計画7万5,321人のうち約28%がAIを理由としていました。日本では企業の86.4%が何らかの業務で生成AIを使う(総務省)ものの、効果が期待を大きく上回ると答えた企業は9%(米国は38%、PwC)。日本で働く人が考えたいこと、そして「AIブームの証拠はまだ限られている」という別の見方も、英語ナレーションと英日字幕で解説します。投資を勧めるものではありません。",
+  "phrases": [
+   [
+    "revise up",
+    "上方修正する"
+   ],
+   [
+    "keep pace with",
+    "〜についていく・追いつく"
+   ],
+   [
+    "blame A on B",
+    "AをBのせいにする"
+   ]
+  ],
+  "sources": [
+   [
+    "US Bureau of Labor Statistics (2026-12-08): Productivity and Costs, Third Quarter 2026, Revised",
+    "https://www.bls.gov/news.release/archives/prod2_12082026.htm"
+   ],
+   [
+    "Stock Analysis (2026-12-08): U.S. third-quarter productivity revised up from 3.6% to 4.9%, fastest pace since 2020",
+    "https://stockanalysis.com/news/us-productivity-revised-up-q3-2026/"
+   ],
+   [
+    "Axios (2026-11-05): Strong Q3 labor output shows a productivity surge",
+    "https://www.axios.com/2026/11/05/labor-output-productivity-ai"
+   ],
+   [
+    "Asharq Al-Awsat (2026-12-04): US Stocks Pressured by Weak Jobs Data, AI Worries",
+    "https://english.aawsat.com/node/5349056"
+   ],
+   [
+    "4 Corner Resources (2026-12-03): Challenger November job cuts report",
+    "https://www.4cornerresources.com/job-market-news/challenger-november-job-cuts-75321-2026/"
+   ],
+   [
+    "Crypto Briefing (2026-12-07): US companies attribute nearly 21,000 layoffs to AI in November 2026",
+    "https://cryptobriefing.com/us-companies-ai-layoffs-november-2026/"
+   ],
+   [
+    "総務省 令和8年版 情報通信白書: 生成AIの業務利用状況",
+    "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/html/nd121130.html"
+   ],
+   [
+    "PwC Japan (2026-06-10): 生成AIに関する実態調査2026 春 6カ国比較",
+    "https://www.pwc.com/jp/ja/knowledge/thoughtleadership/generative-ai-survey2026.html"
+   ],
+   [
+    "HR Dive (2026-01-13): If AI kills the entry-level job, employers may not be ready for what comes next",
+    "https://www.hrdive.com/news/AI-entry-level-jobs-talent-pipeline/809413/"
+   ]
+  ],
+  "tags": [
+   "生産性",
+   "労働生産性",
+   "生成AI",
+   "AI",
+   "雇用",
+   "人員削減",
+   "米国経済",
+   "ビジネス英語",
+   "英語学習",
+   "世界経済",
+   "経済ニュース"
+  ],
+  "thumb": "studio/thumb/ai-productivity.jpg",
+  "short": {
+   "file": "short.mp4",
+   "title": "「〜のせいにする」。英語で言うと? #ビジネス英語 #shorts",
+   "ig_caption": "「〜のせいにする」、英語で何と言う?\n\n✅ blame A on B\nAをBのせいにする\n\n例文:They blamed the delay on the new system.\n(彼らは遅れを新しいシステムのせいにしました。)\n\n米国では今年、AIを理由にした人員削減の計画が14万2,000人を超えました(チャレンジャー社)。\n📌 保存して、次の会議前に見返そう\n▼ くわしい解説はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #生成AI #生産性 #経済ニュース #英日字幕"
+  },
+  "carousel_caption": "米国の労働生産性が年率4.9%と2020年以来の伸び(米労働統計局)。でも雇用は減り、人員削減の理由にAIを挙げる会社が増えています。\n\nこのニュースから、会議で使える英語を3つ。\n\n1️⃣ revise up\n上方修正する\n\n2️⃣ keep pace with\n〜についていく・追いつく\n\n3️⃣ blame A on B\nAをBのせいにする\n\n📌 保存して、次の会議の前に見返そう\n▼ 英語ナレーションの解説動画はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #生成AI #生産性 #経済ニュース #英語フレーズ"
+ },
+ "carousel": {
+  "cover": "生産性は急上昇<br><span style='color:#DE4A28'>仕事は減る?</span>",
+  "num": "4.9%",
+  "numSub": "米国の労働生産性の伸び(2026年7〜9月期・年率)",
+  "src": "Source: US BLS (Dec 8, 2026)",
+  "phrases": [
+   {
+    "en": "revise up",
+    "jp": "上方修正する",
+    "key": "revised up",
+    "ex": "We revised up our sales forecast for this quarter.",
+    "ex_jp": "今四半期の売上見通しを上方修正しました。"
+   },
+   {
+    "en": "keep pace with",
+    "jp": "〜についていく・追いつく",
+    "key": "keep pace with",
+    "ex": "Our hiring can't keep pace with new orders.",
+    "ex_jp": "採用が新規の受注に追いつきません。"
+   },
+   {
+    "en": "blame A on B",
+    "jp": "AをBのせいにする",
+    "key": "blamed",
+    "ex": "They blamed the delay on the new system.",
+    "ex_jp": "彼らは遅れを新しいシステムのせいにしました。"
+   }
+  ]
+ }
+}

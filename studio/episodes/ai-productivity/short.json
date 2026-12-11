@@ -1,0 +1,120 @@
+{
+ "title": "More Output, Fewer Jobs? (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'>「<b>〜のせいにする</b>」<br>英語で?</div><div class='e'>blame A on B</div>"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "US labor productivity, Q3 2026",
+    "value": 4.9,
+    "decimals": 1,
+    "suffix": "%",
+    "tag": "Fastest since 2020",
+    "sub": "米国の労働生産性の伸び(2026年7〜9月期・年率)",
+    "src": "Source: US Bureau of Labor Statistics (Dec 8, 2026)",
+    "art": "work",
+    "num_at": 0,
+    "tag_at": 0
+   },
+   "beats": [
+    {
+     "en": "US productivity just grew at its fastest pace since 2020.",
+     "jp": "米国の生産性は、2020年以来の速い伸び。",
+     "hl": [
+      "fastest pace",
+      "速い伸び"
+     ]
+    },
+    {
+     "en": "But more companies blame job cuts on AI.",
+     "jp": "でも削減をAIのせいにする会社が増加。",
+     "hl": [
+      "blame",
+      "せいにする"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aicuts",
+   "chapter": "",
+   "vis": {
+    "type": "bars",
+    "title": "US job cuts that companies blamed on AI",
+    "title_jp": "AIを理由にした人員削減の計画(米国)",
+    "items": [
+     {
+      "label": "2025 (full year)",
+      "value": 54836,
+      "display": "54,836",
+      "color": "navy"
+     },
+     {
+      "label": "2026 (Jan–Nov)",
+      "value": 142393,
+      "display": "142,393",
+      "color": "red"
+     }
+    ],
+    "note": "Source: Challenger, Gray & Christmas (Dec 3, 2026) — announced plans",
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "Cuts blamed on AI: about 55,000 in all of 2025.",
+     "jp": "AIが理由の削減は、2025年の1年で約5万5,000人。",
+     "hl": [
+      "about 55,000",
+      "約5万5,000人"
+     ]
+    },
+    {
+     "en": "This year, through November, over 142,000.",
+     "jp": "今年は11月までで14万2,000人超。",
+     "hl": [
+      "over 142,000",
+      "14万2,000人"
+     ]
+    },
+    {
+     "en": "At work: They blamed the delay on the new system.",
+     "jp": "仕事なら「遅れを新システムのせいにした」。",
+     "hl": [
+      "blamed",
+      "せいに"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "Don't blame it on AI.",
+    "jp": "AIのせいにしないで",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Is AI really taking jobs? Watch the full video.",
+     "jp": "AIは本当に仕事を奪っている? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}
