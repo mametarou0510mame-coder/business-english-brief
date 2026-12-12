@@ -1,0 +1,1015 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "JAPAN'S ECONOMY SHRINKS",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Japan's real GDP, Jul–Sep 2026 (annualised)",
+    "value": -0.1,
+    "decimals": 1,
+    "suffix": "%",
+    "tag": "First fall in a year",
+    "sub": "日本の実質GDP(2026年7〜9月期・年率)",
+    "src": "Source: Cabinet Office preliminary data (Nov 16, 2026), via Reuters",
+    "art": "cart",
+    "num_at": 1,
+    "tag_at": 3
+   },
+   "beats": [
+    {
+     "en": "Japan's economy contracted a little this summer.",
+     "jp": "日本経済は、この夏、少しだけ縮みました。",
+     "hl": [
+      "contracted",
+      "縮み"
+     ],
+     "start": 0.6,
+     "end": 3.376,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "From July to September, real GDP fell 0.1 percent at an annual rate.",
+     "jp": "7〜9月期の実質GDPは、年率で0.1%のマイナス。",
+     "hl": [
+      "fell 0.1 percent",
+      "0.1%のマイナス"
+     ],
+     "start": 4.026,
+     "end": 9.543,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "Economists had expected growth of 0.3 percent.",
+     "jp": "エコノミストは0.3%のプラスを予想していました。",
+     "hl": [
+      "expected growth",
+      "プラスを予想"
+     ],
+     "start": 10.193,
+     "end": 13.549,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "It's the first fall in about a year.",
+     "jp": "マイナスはおよそ1年ぶりです。",
+     "hl": [
+      "first fall",
+      "1年ぶり"
+     ],
+     "start": 14.199,
+     "end": 15.904,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "Today: what GDP shows, why it fell, and what it means for you.",
+     "jp": "今日は、GDPが示すもの、なぜ減ったのか、私たちへの意味を見ます。",
+     "hl": [
+      "why it fell",
+      "なぜ減った"
+     ],
+     "start": 16.554,
+     "end": 20.107,
+     "audio": "00_04.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 21.107
+  },
+  {
+   "id": "before",
+   "chapter": "WHAT HAPPENED?",
+   "vis": {
+    "type": "versus",
+    "title": "Real GDP growth, annualised",
+    "title_jp": "実質GDP成長率(年率)",
+    "left": {
+     "title": "Apr–Jun",
+     "jp": "4〜6月期(改定)",
+     "value": "+1.7%",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Jul–Sep",
+     "jp": "7〜9月期(速報)",
+     "value": "−0.1%",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Here's how fast things changed.",
+     "jp": "どれだけ急に変わったかを見ましょう。",
+     "hl": [
+      "how fast",
+      "どれだけ急に"
+     ],
+     "start": 21.707,
+     "end": 23.25,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "In April to June, the economy grew 1.7 percent at an annual rate.",
+     "jp": "4〜6月期は、年率1.7%の成長でした。",
+     "hl": [
+      "grew 1.7 percent",
+      "1.7%の成長"
+     ],
+     "start": 23.9,
+     "end": 28.699,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "Then in July to September, it slipped to minus 0.1 percent.",
+     "jp": "それが7〜9月期は、マイナス0.1%に。",
+     "hl": [
+      "minus 0.1 percent",
+      "マイナス0.1%"
+     ],
+     "start": 29.349,
+     "end": 33.576,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "Compared with the previous quarter, it was almost flat: minus 0.02 percent.",
+     "jp": "前の四半期と比べると、マイナス0.02%で、ほぼ横ばいです。",
+     "hl": [
+      "almost flat",
+      "ほぼ横ばい"
+     ],
+     "start": 34.226,
+     "end": 39.636,
+     "audio": "01_03.wav"
+    }
+   ],
+   "start": 21.107,
+   "end": 40.636
+  },
+  {
+   "id": "gdp",
+   "chapter": "WHAT IS GDP?",
+   "vis": {
+    "type": "share",
+    "title": "What makes up Japan's GDP?",
+    "title_jp": "日本のGDPの中身",
+    "pct": 55,
+    "label": "Consumer spending",
+    "jp": "個人消費(私たちの買い物)",
+    "note": "about 55% of GDP · Source: Trading Economics",
+    "at": [
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "GDP is the value of everything a country produces.",
+     "jp": "GDPは、国が生み出すすべての価値の合計です。",
+     "hl": [
+      "everything a country produces",
+      "すべての価値"
+     ],
+     "start": 41.236,
+     "end": 44.765,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "The biggest part is consumer spending: about 55 percent.",
+     "jp": "いちばん大きいのは個人消費で、約55%を占めます。",
+     "hl": [
+      "about 55 percent",
+      "約55%"
+     ],
+     "start": 45.415,
+     "end": 49.31,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "That means food, cars, trips, and everything we buy.",
+     "jp": "食べ物、車、旅行など、私たちが買うものすべてです。",
+     "hl": [
+      "everything we buy",
+      "買うものすべて"
+     ],
+     "start": 49.96,
+     "end": 52.95,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "So when people spend less, GDP feels it quickly.",
+     "jp": "だから人々が買い物を控えると、GDPにすぐ響きます。",
+     "hl": [
+      "spend less",
+      "買い物を控える"
+     ],
+     "start": 53.6,
+     "end": 56.667,
+     "audio": "02_03.wav"
+    }
+   ],
+   "start": 40.636,
+   "end": 57.667
+  },
+  {
+   "id": "parts",
+   "chapter": "WHAT HAPPENED?",
+   "vis": {
+    "type": "cards",
+    "title": "Jul–Sep 2026, quarter on quarter",
+    "title_jp": "7〜9月期・前期比",
+    "items": [
+     {
+      "title": "Consumer spending",
+      "jp": "個人消費",
+      "value": "−0.3%",
+      "note": "weaker than expected",
+      "color": "red"
+     },
+     {
+      "title": "Business investment",
+      "jp": "設備投資",
+      "value": "+1.6%",
+      "note": "AI · labour-saving",
+      "color": "green"
+     },
+     {
+      "title": "Net exports",
+      "jp": "外需(輸出−輸入)",
+      "value": "−0.6 pt",
+      "note": "pulled growth down",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Now let's look inside the numbers.",
+     "jp": "では、数字の中身を見ていきます。",
+     "hl": [
+      "inside the numbers",
+      "数字の中身"
+     ],
+     "start": 58.267,
+     "end": 60.058,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "Consumer spending fell 0.3 percent from the previous quarter.",
+     "jp": "個人消費は前期比で0.3%減りました。",
+     "hl": [
+      "fell 0.3 percent",
+      "0.3%減り"
+     ],
+     "start": 60.708,
+     "end": 64.904,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "Business investment rose 1.6 percent, helped by AI and labour-saving projects.",
+     "jp": "設備投資は1.6%増。AIや省力化の投資が支えました。",
+     "hl": [
+      "rose 1.6 percent",
+      "1.6%増"
+     ],
+     "start": 65.554,
+     "end": 71.251,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "But net exports cut growth by 0.6 points.",
+     "jp": "でも外需は、成長率を0.6ポイント押し下げました。",
+     "hl": [
+      "cut growth",
+      "押し下げ"
+     ],
+     "start": 71.901,
+     "end": 74.885,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "Exports fell, and imports of energy jumped.",
+     "jp": "輸出が減り、エネルギーの輸入が急に増えたからです。",
+     "hl": [
+      "imports of energy",
+      "エネルギーの輸入"
+     ],
+     "start": 75.535,
+     "end": 78.182,
+     "audio": "03_04.wav"
+    }
+   ],
+   "start": 57.667,
+   "end": 79.182
+  },
+  {
+   "id": "why",
+   "chapter": "WHY?",
+   "vis": {
+    "type": "flow",
+    "title": "Why shoppers held back",
+    "title_jp": "なぜ消費が減ったのか",
+    "items": [
+     {
+      "title": "High prices",
+      "jp": "物価高・円安",
+      "color": "navy"
+     },
+     {
+      "title": "Bad weather",
+      "jp": "大雨・台風",
+      "color": "navy"
+     },
+     {
+      "title": "Fewer cars & ACs",
+      "jp": "車・エアコンの反動減",
+      "color": "navy"
+     },
+     {
+      "title": "Spending falls",
+      "jp": "消費が減る",
+      "color": "red"
+     }
+    ],
+    "at": [
+     0,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why did people spend less? First, prices are still high.",
+     "jp": "なぜ買い物が減ったのか。まず、物価がまだ高いことです。",
+     "hl": [
+      "prices are still high",
+      "物価がまだ高い"
+     ],
+     "start": 79.782,
+     "end": 83.275,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Energy costs are high, and a weak yen, near 160 per dollar, adds to costs.",
+     "jp": "エネルギーは高く、1ドル160円近い円安がコストを押し上げます。",
+     "hl": [
+      "a weak yen",
+      "円安"
+     ],
+     "start": 83.925,
+     "end": 89.521,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "Second, heavy rain and typhoons kept people at home.",
+     "jp": "次に、大雨や台風で人々が出かけませんでした。",
+     "hl": [
+      "kept people at home",
+      "出かけません"
+     ],
+     "start": 90.171,
+     "end": 93.211,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "Third, sales of cars and air conditioners dropped after a boost in spring.",
+     "jp": "3つ目は、春に伸びた車とエアコンの販売が反動で減ったこと。",
+     "hl": [
+      "after a boost",
+      "伸びた反動"
+     ],
+     "start": 93.861,
+     "end": 98.396,
+     "audio": "04_03.wav"
+    },
+    {
+     "en": "Together, these pushed consumer spending down.",
+     "jp": "これらが重なって、消費が落ち込みました。",
+     "hl": [
+      "pushed consumer spending down",
+      "消費が落ち込み"
+     ],
+     "start": 99.046,
+     "end": 101.516,
+     "audio": "04_04.wav"
+    }
+   ],
+   "start": 79.182,
+   "end": 102.516
+  },
+  {
+   "id": "pipeline",
+   "chapter": "WHAT'S NEXT?",
+   "vis": {
+    "type": "bars",
+    "title": "Price rises waiting in the pipeline (year on year)",
+    "title_jp": "これから届く値上がり(前年比)",
+    "items": [
+     {
+      "label": "Consumer (Sep)",
+      "value": 2.4,
+      "display": "2.4%",
+      "color": "navy"
+     },
+     {
+      "label": "Wholesale (Oct)",
+      "value": 7.1,
+      "display": "7.1%",
+      "color": "amber"
+     },
+     {
+      "label": "Imports, yen (Oct)",
+      "value": 24.8,
+      "display": "24.8%",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ],
+    "note": "Sources: MHLW (via Xinhua) · Bank of Japan (via Reuters)"
+   },
+   "beats": [
+    {
+     "en": "And price pressure may not be over yet.",
+     "jp": "そして、値上がりの圧力はまだ終わっていないかもしれません。",
+     "hl": [
+      "may not be over",
+      "終わっていない"
+     ],
+     "start": 103.116,
+     "end": 105.42,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "In September, consumer prices were up 2.4 percent from a year earlier.",
+     "jp": "9月の消費者物価は、前年より2.4%上昇。",
+     "hl": [
+      "up 2.4 percent",
+      "2.4%上昇"
+     ],
+     "start": 106.07,
+     "end": 110.637,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "But in October, wholesale prices, what companies pay, were up 7.1 percent.",
+     "jp": "でも10月の企業物価、つまり企業が払う値段は7.1%上昇。",
+     "hl": [
+      "wholesale prices",
+      "企業物価"
+     ],
+     "start": 111.287,
+     "end": 116.302,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "And import prices in yen jumped 24.8 percent.",
+     "jp": "円ベースの輸入物価は24.8%も上がりました。",
+     "hl": [
+      "jumped 24.8 percent",
+      "24.8%"
+     ],
+     "start": 116.952,
+     "end": 120.697,
+     "audio": "05_03.wav"
+    },
+    {
+     "en": "If companies pass on these costs, shoppers could feel more pain.",
+     "jp": "企業がこのコストを価格に転嫁すれば、家計の負担はさらに増えるかもしれません。",
+     "hl": [
+      "pass on these costs",
+      "価格に転嫁"
+     ],
+     "start": 121.347,
+     "end": 124.944,
+     "audio": "05_04.wav"
+    }
+   ],
+   "start": 102.516,
+   "end": 125.944
+  },
+  {
+   "id": "quote",
+   "chapter": "WHAT'S NEXT?",
+   "vis": {
+    "type": "quote",
+    "text": "Exports are unlikely to provide much of a lift in the coming quarters.",
+    "jp": "今後数四半期、輸出が景気を大きく押し上げることはなさそうだ",
+    "by": "Stefan Angrick, Moody's Analytics (via Dow Jones)"
+   },
+   "beats": [
+    {
+     "en": "Exports may not help much either.",
+     "jp": "輸出にも、あまり期待できないかもしれません。",
+     "hl": [
+      "may not help much",
+      "あまり期待できない"
+     ],
+     "start": 126.544,
+     "end": 128.207,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "Stefan Angrick of Moody's Analytics says exports are unlikely to give much of a lift.",
+     "jp": "ムーディーズ・アナリティクスのアングリック氏は、輸出の押し上げは期待しにくいと見ています。",
+     "hl": [
+      "much of a lift",
+      "押し上げ"
+     ],
+     "start": 128.857,
+     "end": 134.49,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "U.S. tariffs and higher costs are hurting Japanese exporters.",
+     "jp": "アメリカの関税とコスト高が、日本の輸出企業に重くのしかかっています。",
+     "hl": [
+      "U.S. tariffs",
+      "アメリカの関税"
+     ],
+     "start": 135.14,
+     "end": 138.896,
+     "audio": "06_02.wav"
+    }
+   ],
+   "start": 125.944,
+   "end": 139.896
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "cards",
+    "title": "What it means for business in Japan",
+    "title_jp": "日本のビジネスにとっての意味",
+    "items": [
+     {
+      "title": "Sellers",
+      "jp": "消費者向けの会社",
+      "value": "Value wins",
+      "note": "shoppers are careful",
+      "color": "red"
+     },
+     {
+      "title": "Companies",
+      "jp": "会社の投資",
+      "value": "Invest",
+      "note": "AI · labour-saving",
+      "color": "navy"
+     },
+     {
+      "title": "Borrowers",
+      "jp": "お金を借りる人・会社",
+      "value": "Rates ↑?",
+      "note": "BOJ meets Dec 17–18",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "So what does this mean for business in Japan?",
+     "jp": "では、日本のビジネスにとって何を意味するでしょうか。",
+     "hl": [
+      "business in Japan",
+      "日本のビジネス"
+     ],
+     "start": 140.496,
+     "end": 142.747,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "If you sell to consumers, expect careful shoppers. Value matters more.",
+     "jp": "消費者向けの会社なら、慎重な買い物客を想定。お得感がより大切になります。",
+     "hl": [
+      "careful shoppers",
+      "慎重な買い物客"
+     ],
+     "start": 143.397,
+     "end": 147.849,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "Companies are still investing, especially in AI and saving labour.",
+     "jp": "一方、会社はAIや省力化を中心に、まだ投資を続けています。",
+     "hl": [
+      "still investing",
+      "投資を続け"
+     ],
+     "start": 148.499,
+     "end": 152.768,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "And watch interest rates. The Bank of Japan's rate is 1.25 percent.",
+     "jp": "そして金利に注意。日銀の政策金利は1.25%です。",
+     "hl": [
+      "interest rates",
+      "金利"
+     ],
+     "start": 153.418,
+     "end": 158.451,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "Many analysts expect a hike to 1.5 percent at the December meeting.",
+     "jp": "多くのアナリストは、12月の会合で1.5%への利上げを予想しています。",
+     "hl": [
+      "a hike",
+      "利上げ"
+     ],
+     "start": 159.101,
+     "end": 163.875,
+     "audio": "07_04.wav"
+    }
+   ],
+   "start": 139.896,
+   "end": 164.875
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Quarter on quarter",
+      "jp": "前期比",
+      "value": "−0.02%",
+      "note": "basically flat",
+      "color": "navy"
+     },
+     {
+      "title": "Real wages, Sep",
+      "jp": "実質賃金(9月)",
+      "value": "+2.2%",
+      "note": "9th month of growth",
+      "color": "green"
+     },
+     {
+      "title": "FY2026 forecast",
+      "jp": "2026年度の成長見通し",
+      "value": "+0.89%",
+      "note": "JCER survey, 37 economists",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "But there's another side to this story.",
+     "jp": "でも、別の見方もあります。",
+     "hl": [
+      "another side",
+      "別の見方"
+     ],
+     "start": 165.475,
+     "end": 167.193,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "The drop was tiny. Quarter on quarter, the economy was basically flat.",
+     "jp": "落ち込みはごくわずか。前期比では、ほぼ横ばいでした。",
+     "hl": [
+      "basically flat",
+      "ほぼ横ばい"
+     ],
+     "start": 167.843,
+     "end": 172.287,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "And real wages rose 2.2 percent in September, the ninth rise in a row.",
+     "jp": "そして9月の実質賃金は2.2%増で、9か月連続のプラスです。",
+     "hl": [
+      "real wages",
+      "実質賃金"
+     ],
+     "start": 172.937,
+     "end": 177.842,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "Daiwa Securities' Kento Minami says there's no need to be overly pessimistic.",
+     "jp": "大和証券のエコノミストは「悲観しすぎる必要はない」と言います。",
+     "hl": [
+      "overly pessimistic",
+      "悲観しすぎる"
+     ],
+     "start": 178.492,
+     "end": 183.427,
+     "audio": "08_03.wav"
+    },
+    {
+     "en": "Economists surveyed by JCER expect 0.89 percent growth this fiscal year.",
+     "jp": "日本経済研究センターの調査では、今年度は0.89%成長の見通しです。",
+     "hl": [
+      "0.89 percent growth",
+      "0.89%成長"
+     ],
+     "start": 184.077,
+     "end": 190.392,
+     "audio": "08_04.wav"
+    },
+    {
+     "en": "The real question: will rising wages beat rising prices?",
+     "jp": "本当の問題は、賃金の上昇が物価の上昇に勝てるかです。",
+     "hl": [
+      "beat rising prices",
+      "物価の上昇に勝てる"
+     ],
+     "start": 191.042,
+     "end": 194.713,
+     "audio": "08_05.wav"
+    }
+   ],
+   "start": 164.875,
+   "end": 195.713
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "contract",
+      "jp": "(経済・市場が)縮小する",
+      "key": "contracted",
+      "ex": "The market contracted last year, so we need new customers.",
+      "ex_jp": "市場は昨年縮小したので、新しい顧客が必要です。"
+     },
+     {
+      "en": "flat",
+      "jp": "横ばいの",
+      "key": "flat",
+      "ex": "Sales were flat compared with last quarter.",
+      "ex_jp": "売上は前の四半期と比べて横ばいでした。"
+     },
+     {
+      "en": "pick up",
+      "jp": "持ち直す・回復する",
+      "key": "pick up",
+      "ex": "We expect demand to pick up in the spring.",
+      "ex_jp": "春には需要が持ち直すと見ています。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 196.313,
+     "end": 198.055,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "contract.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "contract",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 198.705,
+     "end": 199.459,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 200.109,
+     "end": 202.609,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "The market contracted last year, so we need new customers.",
+     "jp": "市場は昨年縮小したので、新しい顧客が必要です。",
+     "hl": [
+      "contracted",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 203.259,
+     "end": 206.612,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "The market contracted last year, so we need new customers.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "contracted",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 207.262,
+     "end": 210.615,
+     "audio": "09_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 211.265,
+     "end": 214.265,
+     "audio": "09_05.wav"
+    },
+    {
+     "en": "flat.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "flat",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 214.915,
+     "end": 215.432,
+     "audio": "09_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 216.082,
+     "end": 218.582,
+     "audio": "09_07.wav"
+    },
+    {
+     "en": "Sales were flat compared with last quarter.",
+     "jp": "売上は前の四半期と比べて横ばいでした。",
+     "hl": [
+      "flat",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 219.232,
+     "end": 221.449,
+     "audio": "09_08.wav"
+    },
+    {
+     "en": "Sales were flat compared with last quarter.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "flat",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 222.099,
+     "end": 224.315,
+     "audio": "09_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 224.965,
+     "end": 227.965,
+     "audio": "09_10.wav"
+    },
+    {
+     "en": "pick up.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "pick up",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 228.615,
+     "end": 229.194,
+     "audio": "09_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 229.844,
+     "end": 232.344,
+     "audio": "09_12.wav"
+    },
+    {
+     "en": "We expect demand to pick up in the spring.",
+     "jp": "春には需要が持ち直すと見ています。",
+     "hl": [
+      "pick up",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 232.994,
+     "end": 235.179,
+     "audio": "09_13.wav"
+    },
+    {
+     "en": "We expect demand to pick up in the spring.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "pick up",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 235.829,
+     "end": 238.015,
+     "audio": "09_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 238.665,
+     "end": 241.665,
+     "audio": "09_15.wav"
+    }
+   ],
+   "start": 195.713,
+   "end": 242.665
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "contract",
+     "flat",
+     "pick up"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 243.265,
+     "end": 246.238,
+     "audio": "10_00.wav"
+    }
+   ],
+   "start": 242.665,
+   "end": 247.238
+  }
+ ],
+ "total": 247.238,
+ "portrait": null
+}

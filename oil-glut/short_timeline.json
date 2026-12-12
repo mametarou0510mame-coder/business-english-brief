@@ -1,0 +1,150 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Brent crude, Oct 8 peak → mid-Nov 2026",
+    "value": 32,
+    "prefix": "−",
+    "suffix": "%",
+    "tag": "From $136 to about $93",
+    "sub": "ブレント原油の下落率(10月8日→11月中旬)",
+    "src": "Source: IEA Oil Market Report (Nov 13, 2026)",
+    "art": "barrels",
+    "num_at": 0,
+    "tag_at": 0
+   },
+   "beats": [
+    {
+     "en": "Oil prices fell about 32 percent from their October peak.",
+     "jp": "原油は10月の高値から約32%下落。",
+     "hl": [
+      "32 percent",
+      "約32%"
+     ],
+     "start": 0.6,
+     "end": 4.18,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "But in Japan, gasoline is set to rise.",
+     "jp": "でも日本のガソリンは値上がりへ。",
+     "hl": [
+      "set to rise",
+      "値上がり"
+     ],
+     "start": 4.83,
+     "end": 7.309,
+     "audio": "00_01.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 8.309
+  },
+  {
+   "id": "phaseout",
+   "chapter": "",
+   "vis": {
+    "type": "cards",
+    "title": "The subsidy is being phased out",
+    "title_jp": "ガソリン補助金の段階的な縮小",
+    "items": [
+     {
+      "title": "Until Dec 2",
+      "jp": "これまでの目安",
+      "value": "¥170",
+      "note": "per liter",
+      "color": "navy"
+     },
+     {
+      "title": "Dec 17",
+      "jp": "12月の目安",
+      "value": "¥175",
+      "note": "in three steps (Kyodo)",
+      "color": "amber"
+     },
+     {
+      "title": "Toward spring",
+      "jp": "春に向けて",
+      "value": "+¥5/mo",
+      "note": "depending on crude (Kyodo)",
+      "color": "red"
+     }
+    ],
+    "at": [
+     0,
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "The government is phasing out its gasoline subsidy.",
+     "jp": "政府はガソリン補助金を段階的に縮小。",
+     "hl": [
+      "phasing out",
+      "段階的に縮小"
+     ],
+     "start": 8.909,
+     "end": 11.537,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "The target goes from 170 yen to 175 yen in December.",
+     "jp": "目安は12月に170円から175円へ。",
+     "hl": [
+      "175 yen",
+      "175円"
+     ],
+     "start": 12.187,
+     "end": 17.166,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "At work: We'll phase out the old system by March.",
+     "jp": "仕事なら「3月までに旧システムを段階的に廃止します」。",
+     "hl": [
+      "phase out",
+      "段階的に廃止"
+     ],
+     "start": 17.816,
+     "end": 20.415,
+     "audio": "01_02.wav"
+    }
+   ],
+   "start": 8.309,
+   "end": 21.415
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "We'll phase it out.",
+    "jp": "段階的に廃止します",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Why is oil cheaper, but gasoline pricier? Watch the full video.",
+     "jp": "原油安なのに、なぜガソリン高? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ],
+     "start": 22.015,
+     "end": 25.668,
+     "audio": "02_00.wav"
+    }
+   ],
+   "start": 21.415,
+   "end": 26.668
+  }
+ ],
+ "total": 26.668,
+ "portrait": {
+  "head": "<div class='q'><b>段階的に廃止する</b>。<br>英語で?</div><div class='e'>phase out</div>"
+ }
+}

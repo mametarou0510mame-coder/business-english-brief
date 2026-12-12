@@ -1,0 +1,1255 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "SHIPS RETURN TO SUEZ",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Asia–Europe ships back on the Suez route",
+    "value": 56,
+    "decimals": 0,
+    "suffix": "%",
+    "tag": "Nov 2026 · over 60% expected in Dec",
+    "sub": "アジア〜欧州便のスエズ復帰率(11月)",
+    "src": "Source: Sea-Intelligence, via DSV (Nov 2026)",
+    "art": "ship",
+    "num_at": 2,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "Big container ships are coming back to the Suez Canal.",
+     "jp": "大型のコンテナ船が、スエズ運河に戻ってきています。",
+     "hl": [
+      "coming back",
+      "戻って"
+     ],
+     "start": 0.6,
+     "end": 3.587,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "For more than two years, most of them sailed around Africa instead.",
+     "jp": "2年以上の間、多くの船はアフリカを回っていました。",
+     "hl": [
+      "around Africa",
+      "アフリカを回って"
+     ],
+     "start": 4.237,
+     "end": 8.051,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "In November, about 56% of Asia-Europe capacity was back on the Suez route.",
+     "jp": "11月には、アジア〜欧州の船腹の約56%がスエズ経由に戻りました。",
+     "hl": [
+      "about 56%",
+      "約56%"
+     ],
+     "start": 8.701,
+     "end": 14.242,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "That should cut shipping costs. But it may create a new problem: too many ships.",
+     "jp": "運ぶコストは下がるはず。でも新しい問題も。船が多すぎるのです。",
+     "hl": [
+      "too many ships",
+      "船が多すぎる"
+     ],
+     "start": 14.892,
+     "end": 19.524,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "Today: the Suez comeback, and what it means for Japan.",
+     "jp": "今日のテーマは、スエズ航路の復帰と、日本にとっての意味です。",
+     "hl": [
+      "comeback",
+      "復帰"
+     ],
+     "start": 20.174,
+     "end": 23.26,
+     "audio": "00_04.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 24.26
+  },
+  {
+   "id": "routes",
+   "chapter": "TWO ROUTES",
+   "vis": {
+    "type": "route",
+    "title": "Two ways from Asia to Europe",
+    "title_jp": "アジアから欧州への2つの道",
+    "view": {
+     "lat": [
+      62,
+      -42
+     ],
+     "lon": [
+      -30,
+      150
+     ]
+    },
+    "routes": [
+     {
+      "label": "Via Suez",
+      "jp": "紅海・スエズ運河経由(近道)",
+      "color": "red",
+      "pts": [
+       [
+        31.2,
+        121.5
+       ],
+       [
+        22,
+        115
+       ],
+       [
+        10,
+        110
+       ],
+       [
+        1.3,
+        104
+       ],
+       [
+        6.5,
+        94
+       ],
+       [
+        5,
+        80
+       ],
+       [
+        12,
+        52
+       ],
+       [
+        12.6,
+        43.4
+       ],
+       [
+        20,
+        38.4
+       ],
+       [
+        27.5,
+        33.8
+       ],
+       [
+        30.5,
+        32.4
+       ],
+       [
+        33,
+        28
+       ],
+       [
+        36.2,
+        14
+       ],
+       [
+        36,
+        -5.8
+       ],
+       [
+        38,
+        -10
+       ],
+       [
+        43.5,
+        -9.8
+       ],
+       [
+        48.5,
+        -6
+       ],
+       [
+        50,
+        -1.5
+       ],
+       [
+        51.9,
+        4.3
+       ]
+      ]
+     },
+     {
+      "label": "Around Africa",
+      "jp": "喜望峰回り(遠回り)",
+      "value": "+3,309 nm",
+      "color": "navy",
+      "pts": [
+       [
+        31.2,
+        121.5
+       ],
+       [
+        22,
+        115
+       ],
+       [
+        10,
+        110
+       ],
+       [
+        1.3,
+        104
+       ],
+       [
+        6.5,
+        94
+       ],
+       [
+        -8,
+        80
+       ],
+       [
+        -25,
+        55
+       ],
+       [
+        -37,
+        25
+       ],
+       [
+        -36.5,
+        18
+       ],
+       [
+        -25,
+        10
+       ],
+       [
+        -5,
+        -2
+       ],
+       [
+        10,
+        -20
+       ],
+       [
+        25,
+        -20
+       ],
+       [
+        36,
+        -12
+       ],
+       [
+        43.5,
+        -9.8
+       ],
+       [
+        48.5,
+        -6
+       ],
+       [
+        50,
+        -1.5
+       ],
+       [
+        51.9,
+        4.3
+       ]
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "label": "Shanghai",
+      "jp": "上海",
+      "lat": 31.2,
+      "lon": 121.5,
+      "color": "ink",
+      "dx": -60,
+      "dy": -40
+     },
+     {
+      "label": "Suez Canal",
+      "jp": "スエズ運河",
+      "lat": 30.5,
+      "lon": 32.4,
+      "color": "red",
+      "dx": 10,
+      "dy": -30
+     },
+     {
+      "label": "Cape of Good Hope",
+      "jp": "喜望峰",
+      "lat": -34.4,
+      "lon": 18.5,
+      "color": "navy",
+      "dx": 10,
+      "dy": 10
+     },
+     {
+      "label": "Rotterdam",
+      "jp": "ロッテルダム",
+      "lat": 51.9,
+      "lon": 4.3,
+      "color": "ink",
+      "dx": -300,
+      "dy": -6
+     }
+    ],
+    "at": [
+     1,
+     2
+    ],
+    "m_at": [
+     0,
+     1,
+     2,
+     0
+    ]
+   },
+   "beats": [
+    {
+     "en": "A ship from China to northern Europe has two main routes.",
+     "jp": "中国から北ヨーロッパへ向かう船には、主に2つの道があります。",
+     "hl": [
+      "two main routes",
+      "2つの道"
+     ],
+     "start": 24.86,
+     "end": 27.878,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "The short one goes through the Red Sea and the Suez Canal.",
+     "jp": "近道は、紅海とスエズ運河を通るルートです。",
+     "hl": [
+      "short one",
+      "近道"
+     ],
+     "start": 28.528,
+     "end": 31.559,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "The long one goes all the way around the southern tip of Africa.",
+     "jp": "遠回りは、アフリカの南端をぐるりと回るルートです。",
+     "hl": [
+      "all the way around",
+      "ぐるりと回る"
+     ],
+     "start": 32.209,
+     "end": 35.888,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "From China to northern Europe, that adds about 3,300 nautical miles.",
+     "jp": "中国から北ヨーロッパなら、約3,300海里(約6,100キロ)も長くなります。",
+     "hl": [
+      "3,300 nautical miles",
+      "約3,300海里"
+     ],
+     "start": 36.538,
+     "end": 41.61,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "Since early 2024, security risks in the Red Sea made most ships reroute around Africa.",
+     "jp": "2024年の初めから、紅海の安全上のリスクで、多くの船がアフリカ回りに経路を変えました。",
+     "hl": [
+      "reroute",
+      "経路を変え"
+     ],
+     "start": 42.26,
+     "end": 48.495,
+     "audio": "01_04.wav"
+    }
+   ],
+   "start": 24.26,
+   "end": 49.495
+  },
+  {
+   "id": "traffic",
+   "chapter": "HOW MUCH CAME BACK",
+   "vis": {
+    "type": "bars",
+    "title": "Container ship capacity through Suez, per week",
+    "title_jp": "スエズ運河を通るコンテナ船の能力(1週間あたり・TEU)",
+    "items": [
+     {
+      "label": "Before Nov 2023",
+      "value": 1450,
+      "display": "1.45M",
+      "color": "navy"
+     },
+     {
+      "label": "2024–mid 2026",
+      "value": 141,
+      "display": "141k",
+      "color": "muted"
+     },
+     {
+      "label": "Early Oct 2026",
+      "value": 753,
+      "display": "753k",
+      "color": "red"
+     }
+    ],
+    "note": "TEU = one 20-foot container. Source: BIMCO / Clarksons, via Maritime Executive & Seatrade Maritime (2026)",
+    "at": [
+     0,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Ship space is measured in TEU. One TEU is one twenty-foot container.",
+     "jp": "船の積める量はTEUで数えます。1TEUは20フィートコンテナ1個分です。",
+     "hl": [
+      "twenty-foot container",
+      "20フィートコンテナ"
+     ],
+     "start": 50.095,
+     "end": 55.085,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "Before late 2023, about 1.45 million TEU went through Suez every week.",
+     "jp": "2023年の終わりまでは、毎週約145万TEUがスエズを通っていました。",
+     "hl": [
+      "1.45 million TEU",
+      "約145万TEU"
+     ],
+     "start": 55.735,
+     "end": 61.917,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "From early 2024 to mid-2026, it averaged only 141,000. That's about a tenth.",
+     "jp": "2024年初めから2026年半ばは、平均わずか14万1,000。約10分の1です。",
+     "hl": [
+      "about a tenth",
+      "約10分の1"
+     ],
+     "start": 62.567,
+     "end": 70.409,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "By early October 2026, it was back to 753,000, over half the old level.",
+     "jp": "2026年10月初めには75万3,000まで回復。以前の半分を超えました。",
+     "hl": [
+      "over half",
+      "半分を超え"
+     ],
+     "start": 71.059,
+     "end": 77.95,
+     "audio": "02_03.wav"
+    }
+   ],
+   "start": 49.495,
+   "end": 78.95
+  },
+  {
+   "id": "carriers",
+   "chapter": "WHO IS BACK",
+   "vis": {
+    "type": "cards",
+    "title": "Carriers switching back to Suez",
+    "title_jp": "スエズに戻ってきた主な船会社",
+    "items": [
+     {
+      "title": "Evergreen",
+      "jp": "台湾・長栄海運",
+      "value": "Nov 8",
+      "note": "first transit (Maritime Executive)",
+      "color": "navy"
+     },
+     {
+      "title": "ONE",
+      "jp": "日本の海運3社が出資",
+      "value": "Nov 15",
+      "note": "first in nearly 3 years",
+      "color": "red"
+     },
+     {
+      "title": "Maersk / Hapag",
+      "jp": "主要3航路を戻す",
+      "value": "Dec–Jan",
+      "note": "(FreightWaves)",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     0,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Big carriers are switching back, one after another.",
+     "jp": "大手の船会社が、次々にスエズ航路へ戻っています。",
+     "hl": [
+      "one after another",
+      "次々に"
+     ],
+     "start": 79.55,
+     "end": 82.369,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "Taiwan's Evergreen made its first transit on November 8.",
+     "jp": "台湾のエバーグリーンは、11月8日に最初の通航をしました。",
+     "hl": [
+      "first transit",
+      "最初の通航"
+     ],
+     "start": 83.019,
+     "end": 86.364,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "Japan's ONE followed on November 15, for the first time in nearly three years.",
+     "jp": "日本のONEも11月15日、約3年ぶりにスエズを通りました。",
+     "hl": [
+      "nearly three years",
+      "約3年ぶり"
+     ],
+     "start": 87.014,
+     "end": 92.141,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "Maersk and Hapag-Lloyd plan to move three main routes back from December to January.",
+     "jp": "マースクとハパックロイドは、12月から1月にかけて主要3航路を戻す計画です。",
+     "hl": [
+      "three main routes",
+      "主要3航路"
+     ],
+     "start": 92.791,
+     "end": 98.151,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "Analysts expect a full return in the first quarter of 2027.",
+     "jp": "専門家は、2027年1〜3月期に全面的に戻ると見ています。",
+     "hl": [
+      "full return",
+      "全面的に戻る"
+     ],
+     "start": 98.801,
+     "end": 103.198,
+     "audio": "03_04.wav"
+    }
+   ],
+   "start": 78.95,
+   "end": 104.198
+  },
+  {
+   "id": "why",
+   "chapter": "WHY RATES MAY FALL",
+   "vis": {
+    "type": "flow",
+    "title": "Why freight rates may fall",
+    "title_jp": "運賃が下がるかもしれない理由",
+    "items": [
+     {
+      "title": "Shorter trips",
+      "jp": "航海が短くなる",
+      "color": "navy"
+     },
+     {
+      "title": "Spare ships",
+      "jp": "船が余りだす",
+      "color": "navy"
+     },
+     {
+      "title": "New ships",
+      "jp": "新しい船も続々",
+      "color": "amber"
+     },
+     {
+      "title": "Lower rates?",
+      "jp": "運賃が下がる?",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why could this lower shipping prices? Follow the ships.",
+     "jp": "なぜ運賃が下がるかもしれないのか。船の動きを追ってみましょう。",
+     "hl": [
+      "shipping prices",
+      "運賃"
+     ],
+     "start": 104.798,
+     "end": 107.754,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Shorter trips mean faster loops. One Asia-Europe service goes from 13 weeks to 11.",
+     "jp": "航海が短いと、1周が速くなります。あるアジア〜欧州の便は13週から11週に。",
+     "hl": [
+      "faster loops",
+      "1周が速く"
+     ],
+     "start": 108.404,
+     "end": 114.044,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "The long detour had raised demand for ships by about 10%. That extra demand is fading.",
+     "jp": "遠回りで船の需要は約10%増えていました。その分が、今消えつつあります。",
+     "hl": [
+      "fading",
+      "消えつつ"
+     ],
+     "start": 114.694,
+     "end": 120.555,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "Meanwhile, many new ships are in the pipeline, about 45% of today's fleet.",
+     "jp": "一方で、建造待ちの新しい船がたくさん。今ある船の約45%分です。",
+     "hl": [
+      "in the pipeline",
+      "建造待ち"
+     ],
+     "start": 121.205,
+     "end": 126.232,
+     "audio": "04_03.wav"
+    },
+    {
+     "en": "More ships chasing the same cargo usually means lower prices.",
+     "jp": "同じ荷物を、より多くの船が取り合えば、ふつうは値下がりします。",
+     "hl": [
+      "lower prices",
+      "値下がり"
+     ],
+     "start": 126.882,
+     "end": 130.762,
+     "audio": "04_04.wav"
+    }
+   ],
+   "start": 104.198,
+   "end": 131.762
+  },
+  {
+   "id": "forecast",
+   "chapter": "THE 2027 OUTLOOK",
+   "vis": {
+    "type": "versus",
+    "title": "2027 outlook: demand vs. ship supply",
+    "title_jp": "2027年の見通し(調査会社ゼネタ)",
+    "left": {
+     "title": "Demand",
+     "jp": "荷動き(需要)の伸び",
+     "value": "up to +4%",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Capacity",
+     "jp": "船の供給の伸び",
+     "value": "+6.8%",
+     "color": "red"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "The research firm Xeneta expects demand to grow by up to 4% in 2027.",
+     "jp": "調査会社ゼネタは、2027年の荷動きの伸びを最大4%と見ています。",
+     "hl": [
+      "up to 4%",
+      "最大4%"
+     ],
+     "start": 132.362,
+     "end": 138.496,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "But ship capacity could grow by about 6.8%.",
+     "jp": "一方、船の供給は約6.8%増える見通しです。",
+     "hl": [
+      "about 6.8%",
+      "約6.8%"
+     ],
+     "start": 139.146,
+     "end": 142.389,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "It says spot rates could fall by as much as 30% on average.",
+     "jp": "同社は、スポット運賃が年平均で最大30%下がる可能性があるとしています。",
+     "hl": [
+      "as much as 30%",
+      "最大30%"
+     ],
+     "start": 143.039,
+     "end": 147.044,
+     "audio": "05_02.wav"
+    }
+   ],
+   "start": 131.762,
+   "end": 148.044
+  },
+  {
+   "id": "japan",
+   "chapter": "JAPAN'S SHIPPING LINE",
+   "vis": {
+    "type": "cards",
+    "title": "ONE: Japan's container line",
+    "title_jp": "ONEは日本の海運大手3社の合弁",
+    "items": [
+     {
+      "title": "NYK",
+      "jp": "日本郵船",
+      "value": "38%",
+      "note": "(ONE Holdings)",
+      "color": "navy"
+     },
+     {
+      "title": "MOL",
+      "jp": "商船三井",
+      "value": "31%",
+      "note": "(ONE Holdings)",
+      "color": "navy"
+     },
+     {
+      "title": "K Line",
+      "jp": "川崎汽船",
+      "value": "31%",
+      "note": "(ONE Holdings)",
+      "color": "navy"
+     },
+     {
+      "title": "Net profit",
+      "jp": "純利益(2026年3月期)",
+      "value": "−92%",
+      "note": "(gCaptain)",
+      "color": "red"
+     }
+    ],
+    "at": [
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "For Japan, this is close to home. ONE is owned by Japan's three big shipping lines.",
+     "jp": "日本にとっても身近な話。ONEは、日本の海運大手3社が出資する会社です。",
+     "hl": [
+      "three big shipping lines",
+      "海運大手3社"
+     ],
+     "start": 148.644,
+     "end": 153.902,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "NYK holds 38%, and Mitsui O.S.K. Lines and K Line hold 31% each.",
+     "jp": "日本郵船が38%、商船三井と川崎汽船が31%ずつです。",
+     "hl": [
+      "31% each",
+      "31%ずつ"
+     ],
+     "start": 154.552,
+     "end": 161.272,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "In the year to March 2026, ONE's net profit fell 92%.",
+     "jp": "2026年3月期、ONEの純利益は92%減りました。",
+     "hl": [
+      "fell 92%",
+      "92%減"
+     ],
+     "start": 161.922,
+     "end": 166.628,
+     "audio": "06_02.wav"
+    },
+    {
+     "en": "Lower freight rates help shippers, but they squeeze shipping lines.",
+     "jp": "運賃が下がると、荷主は助かります。でも海運会社には厳しくなります。",
+     "hl": [
+      "squeeze",
+      "厳しく"
+     ],
+     "start": 167.278,
+     "end": 170.654,
+     "audio": "06_03.wav"
+    }
+   ],
+   "start": 148.044,
+   "end": 171.654
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Contracts",
+      "jp": "運送契約を見直す",
+      "color": "navy"
+     },
+     {
+      "title": "Faster arrival",
+      "jp": "到着が早まる",
+      "color": "navy"
+     },
+     {
+      "title": "Plan B",
+      "jp": "遅れへの備え",
+      "color": "amber"
+     },
+     {
+      "title": "Overcapacity",
+      "jp": "海運は船余り",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ],
+     "start": 172.254,
+     "end": 174.592,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "If you import or export, it may be time to renegotiate freight contracts.",
+     "jp": "輸出入に関わるなら、運送契約を再交渉するときかもしれません。",
+     "hl": [
+      "renegotiate",
+      "再交渉"
+     ],
+     "start": 175.242,
+     "end": 179.849,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "Shorter routes can also mean earlier arrivals, and less stock waiting at sea.",
+     "jp": "航路が短くなれば、到着が早まり、海の上の在庫も減ります。",
+     "hl": [
+      "earlier arrivals",
+      "到着が早まり"
+     ],
+     "start": 180.499,
+     "end": 184.73,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "But keep a plan B. If ships turn back, delays of two to four weeks can return.",
+     "jp": "でも備えは必要。船がまた遠回りすれば、2〜4週間の遅れが戻ってきます。",
+     "hl": [
+      "plan B",
+      "備え"
+     ],
+     "start": 185.38,
+     "end": 189.848,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "For shipping and logistics firms, the challenge is the opposite: too much capacity.",
+     "jp": "海運・物流の会社にとっては逆に、船の余りが課題になります。",
+     "hl": [
+      "too much capacity",
+      "船の余り"
+     ],
+     "start": 190.498,
+     "end": 195.557,
+     "audio": "07_04.wav"
+    }
+   ],
+   "start": 171.654,
+   "end": 196.557
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Rates still high",
+      "jp": "スポット運賃(アジア→北欧州)",
+      "value": "$3,400",
+      "note": "+40–50% vs a year ago (Freightos)",
+      "color": "navy"
+     },
+     {
+      "title": "Sailings cut",
+      "jp": "欠航するアジア〜欧州便",
+      "value": "8",
+      "note": "(FreightWaves, Nov 17)",
+      "color": "amber"
+     },
+     {
+      "title": "If ships turn back",
+      "jp": "また遠回りした時の遅れ",
+      "value": "2–4 wks",
+      "note": "(DSV)",
+      "color": "red"
+     }
+    ],
+    "at": [
+     0,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "But rates are still high. Asia to North Europe costs about 3,400 dollars per 40-foot box.",
+     "jp": "でも運賃はまだ高い。アジアから北ヨーロッパは、40フィートコンテナ1本で約3,400ドル。",
+     "hl": [
+      "still high",
+      "まだ高い"
+     ],
+     "start": 197.157,
+     "end": 203.897,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "That is 40 to 50% higher than a year ago.",
+     "jp": "1年前より40〜50%高い水準です。",
+     "hl": [
+      "40 to 50%",
+      "40〜50%"
+     ],
+     "start": 204.547,
+     "end": 207.257,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "Carriers are also cancelling some sailings, which cuts supply.",
+     "jp": "船会社は一部の便を欠航させて、供給を絞っています。",
+     "hl": [
+      "cancelling some sailings",
+      "欠航させて"
+     ],
+     "start": 207.907,
+     "end": 211.412,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "And the return could reverse. If risks rise again, ships may go back around Africa.",
+     "jp": "復帰が逆戻りすることも。リスクが再び高まれば、船はまたアフリカ回りに戻るかもしれません。",
+     "hl": [
+      "reverse",
+      "逆戻り"
+     ],
+     "start": 212.062,
+     "end": 217.442,
+     "audio": "08_03.wav"
+    },
+    {
+     "en": "Even Xeneta's chief analyst warns that lower rates are not guaranteed.",
+     "jp": "ゼネタのチーフアナリストも、値下がりは「保証されていない」と注意しています。",
+     "hl": [
+      "not guaranteed",
+      "保証されていない"
+     ],
+     "start": 218.092,
+     "end": 222.34,
+     "audio": "08_04.wav"
+    }
+   ],
+   "start": 196.557,
+   "end": 223.34
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "reroute",
+      "jp": "経路を変更する",
+      "key": "reroute",
+      "ex": "We had to reroute the shipment through Singapore.",
+      "ex_jp": "荷物の経路を、シンガポール経由に変更しなければなりませんでした。"
+     },
+     {
+      "en": "in the pipeline",
+      "jp": "準備中で・進行中で",
+      "key": "in the pipeline",
+      "ex": "We have three new products in the pipeline.",
+      "ex_jp": "新製品が3つ、準備中です。"
+     },
+     {
+      "en": "renegotiate",
+      "jp": "(条件を)再交渉する",
+      "key": "renegotiate",
+      "ex": "Let's renegotiate the freight rates before the contract renews.",
+      "ex_jp": "契約更新の前に、運賃を再交渉しましょう。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 223.94,
+     "end": 225.686,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "reroute.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "reroute",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 226.336,
+     "end": 226.968,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 227.618,
+     "end": 230.118,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "We had to reroute the shipment through Singapore.",
+     "jp": "荷物の経路を、シンガポール経由に変更しなければなりませんでした。",
+     "hl": [
+      "reroute",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 230.768,
+     "end": 232.951,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "We had to reroute the shipment through Singapore.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "reroute",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 233.601,
+     "end": 235.785,
+     "audio": "09_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 236.435,
+     "end": 239.435,
+     "audio": "09_05.wav"
+    },
+    {
+     "en": "in the pipeline.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "in the pipeline",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 240.085,
+     "end": 240.928,
+     "audio": "09_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 241.578,
+     "end": 244.078,
+     "audio": "09_07.wav"
+    },
+    {
+     "en": "We have three new products in the pipeline.",
+     "jp": "新製品が3つ、準備中です。",
+     "hl": [
+      "in the pipeline",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 244.728,
+     "end": 246.753,
+     "audio": "09_08.wav"
+    },
+    {
+     "en": "We have three new products in the pipeline.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "in the pipeline",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 247.403,
+     "end": 249.428,
+     "audio": "09_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 250.078,
+     "end": 253.078,
+     "audio": "09_10.wav"
+    },
+    {
+     "en": "renegotiate.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "renegotiate",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 253.728,
+     "end": 254.674,
+     "audio": "09_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 255.324,
+     "end": 257.824,
+     "audio": "09_12.wav"
+    },
+    {
+     "en": "Let's renegotiate the freight rates before the contract renews.",
+     "jp": "契約更新の前に、運賃を再交渉しましょう。",
+     "hl": [
+      "renegotiate",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 258.474,
+     "end": 261.974,
+     "audio": "09_13.wav"
+    },
+    {
+     "en": "Let's renegotiate the freight rates before the contract renews.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "renegotiate",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 262.624,
+     "end": 266.123,
+     "audio": "09_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 266.773,
+     "end": 269.773,
+     "audio": "09_15.wav"
+    }
+   ],
+   "start": 223.34,
+   "end": 270.773
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "reroute",
+     "in the pipeline",
+     "renegotiate"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 271.373,
+     "end": 274.347,
+     "audio": "10_00.wav"
+    }
+   ],
+   "start": 270.773,
+   "end": 275.347
+  }
+ ],
+ "total": 275.347,
+ "portrait": null
+}

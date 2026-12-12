@@ -1,0 +1,1136 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "COCOA & CHOCOLATE",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Cocoa futures, Dec 2024 peak to Mar 2026 low",
+    "value": 78,
+    "decimals": 0,
+    "prefix": "−",
+    "suffix": "%",
+    "tag": "from over $12,900 to $2,846 a ton",
+    "sub": "カカオ先物はピークから78%下落",
+    "src": "Source: Barchart (ICE cocoa futures)",
+    "art": "cocoa",
+    "num_at": 1,
+    "tag_at": 1
+   },
+   "beats": [
+    {
+     "en": "In late 2024, cocoa, the bean behind chocolate, hit a record price.",
+     "jp": "2024年末、チョコレートの原料カカオが、過去最高値をつけました。",
+     "hl": [
+      "record price",
+      "過去最高値"
+     ],
+     "start": 0.6,
+     "end": 5.586,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "By March 2026, it had fallen 78% from that peak.",
+     "jp": "2026年3月には、そこから78%も下がりました。",
+     "hl": [
+      "78%",
+      "78%"
+     ],
+     "start": 6.236,
+     "end": 10.565,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "But chocolate did not get cheaper. In Japan, Meiji raised prices in November.",
+     "jp": "でもチョコは安くなっていません。日本では明治が11月に値上げしました。",
+     "hl": [
+      "did not get cheaper",
+      "安くなっていません"
+     ],
+     "start": 11.215,
+     "end": 16.065,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "Today: why cheaper ingredients don't mean cheaper prices, at least not quickly.",
+     "jp": "今日は、原料が安くなっても、値段がすぐには下がらない理由を見ます。",
+     "hl": [
+      "not quickly",
+      "すぐには"
+     ],
+     "start": 16.715,
+     "end": 21.311,
+     "audio": "00_03.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 22.311
+  },
+  {
+   "id": "price",
+   "chapter": "BOOM AND BUST",
+   "vis": {
+    "type": "bars",
+    "title": "Cocoa futures, US$ per ton",
+    "title_jp": "カカオ先物の価格(1トンあたり・ドル)",
+    "items": [
+     {
+      "label": "Dec 2024",
+      "value": 12931,
+      "display": "$12,931",
+      "color": "red"
+     },
+     {
+      "label": "Mar 2026",
+      "value": 2846,
+      "display": "$2,846",
+      "color": "navy"
+     },
+     {
+      "label": "Aug 2026",
+      "value": 6821,
+      "display": "$6,821",
+      "color": "navy"
+     },
+     {
+      "label": "Oct 2026",
+      "value": 5600,
+      "display": "≈$5,600",
+      "color": "navy"
+     }
+    ],
+    "note": "Source: Barchart via Yahoo Finance (ICE continuous contract; Aug = 2026 high)",
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's look at the price of cocoa futures, in dollars per ton.",
+     "jp": "カカオ先物の価格を、1トンあたりのドルで見てみましょう。",
+     "hl": [
+      "cocoa futures",
+      "カカオ先物"
+     ],
+     "start": 22.911,
+     "end": 26.415,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "In December 2024, it peaked at almost 13,000 dollars.",
+     "jp": "2024年12月、約1万3,000ドルでピークをつけました。",
+     "hl": [
+      "peaked",
+      "ピーク"
+     ],
+     "start": 27.065,
+     "end": 31.59,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "In March this year, it fell below 3,000 dollars.",
+     "jp": "今年3月には、3,000ドルを下回りました。",
+     "hl": [
+      "below 3,000 dollars",
+      "3,000ドルを下回り"
+     ],
+     "start": 32.24,
+     "end": 35.492,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "It bounced back to about 6,800 dollars at the end of August.",
+     "jp": "8月末には、約6,800ドルまで戻しました。",
+     "hl": [
+      "bounced back",
+      "戻しました"
+     ],
+     "start": 36.142,
+     "end": 40.194,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "In late October, it was near 5,600 dollars. Still far below the peak.",
+     "jp": "10月下旬は約5,600ドル。ピークよりはずっと下です。",
+     "hl": [
+      "far below the peak",
+      "ずっと下"
+     ],
+     "start": 40.844,
+     "end": 46.498,
+     "audio": "01_04.wav"
+    }
+   ],
+   "start": 22.311,
+   "end": 47.498
+  },
+  {
+   "id": "where",
+   "chapter": "WHY COCOA FELL",
+   "vis": {
+    "type": "map",
+    "title": "Where cocoa grows",
+    "title_jp": "カカオの主な産地",
+    "markers": [
+     {
+      "label": "Côte d'Ivoire",
+      "jp": "コートジボワール",
+      "lat": 7.5,
+      "lon": -5.5,
+      "color": "red",
+      "dx": -420,
+      "dy": -10
+     },
+     {
+      "label": "Ghana",
+      "jp": "ガーナ",
+      "lat": 7.9,
+      "lon": -1.0,
+      "color": "red",
+      "dx": 0,
+      "dy": 40
+     },
+     {
+      "label": "Ecuador",
+      "jp": "エクアドル",
+      "lat": -1.8,
+      "lon": -78.2,
+      "color": "navy",
+      "dx": -330,
+      "dy": 30
+     }
+    ],
+    "arcs": [],
+    "at": [
+     1,
+     1,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why did cocoa fall so fast? Start with where it grows.",
+     "jp": "なぜカカオはこんなに速く下がったのか。まず産地から。",
+     "hl": [
+      "where it grows",
+      "産地"
+     ],
+     "start": 48.098,
+     "end": 51.242,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "Côte d'Ivoire and Ghana grow about 60% of the world's cocoa.",
+     "jp": "コートジボワールとガーナで、世界のカカオの約60%を生産します。",
+     "hl": [
+      "about 60%",
+      "約60%"
+     ],
+     "start": 51.892,
+     "end": 55.906,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "In the 2024–25 season, bad weather cut output sharply, and prices jumped.",
+     "jp": "2024〜25年のシーズンは天候不順で生産が大きく落ち、価格が急騰しました。",
+     "hl": [
+      "bad weather",
+      "天候不順"
+     ],
+     "start": 56.556,
+     "end": 62.817,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "Then the weather improved. The next crop was more than a third bigger.",
+     "jp": "その後天候が回復し、次の収穫は3分の1以上増えました。",
+     "hl": [
+      "more than a third",
+      "3分の1以上"
+     ],
+     "start": 63.467,
+     "end": 67.182,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "Output also grew in Ecuador, J.P. Morgan says.",
+     "jp": "エクアドルでも生産が増えた、とJPモルガンは言います。",
+     "hl": [
+      "Ecuador",
+      "エクアドル"
+     ],
+     "start": 67.832,
+     "end": 70.932,
+     "audio": "02_04.wav"
+    }
+   ],
+   "start": 47.498,
+   "end": 71.932
+  },
+  {
+   "id": "why",
+   "chapter": "WHY COCOA FELL",
+   "vis": {
+    "type": "cards",
+    "title": "Why cocoa got cheaper",
+    "title_jp": "カカオが安くなった3つの理由",
+    "items": [
+     {
+      "title": "Supply back",
+      "jp": "天候回復で生産が増加",
+      "value": "+1/3",
+      "note": "2025–26 crop (World Bank)",
+      "color": "navy"
+     },
+     {
+      "title": "Weaker demand",
+      "jp": "米国のチョコ販売数量",
+      "value": "−1.3%",
+      "note": "units, 2025 (NIQ)",
+      "color": "red"
+     },
+     {
+      "title": "Tariff removed",
+      "jp": "米国がカカオの関税を撤廃",
+      "value": "Nov 2025",
+      "note": "(AP)",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "So three things pushed cocoa prices down.",
+     "jp": "カカオ価格を押し下げたのは、3つの要因です。",
+     "hl": [
+      "three things",
+      "3つの要因"
+     ],
+     "start": 72.532,
+     "end": 74.847,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "First, supply came back with better weather.",
+     "jp": "1つ目、天候の回復で供給が戻りました。",
+     "hl": [
+      "supply came back",
+      "供給が戻り"
+     ],
+     "start": 75.497,
+     "end": 77.885,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "Second, high prices hurt demand. US shoppers bought 1.3% fewer chocolate units in 2025.",
+     "jp": "2つ目、高値で需要が落ちました。米国では2025年、チョコの販売数量が1.3%減りました。",
+     "hl": [
+      "hurt demand",
+      "需要が落ち"
+     ],
+     "start": 78.535,
+     "end": 86.197,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "Third, the US removed its tariffs on cocoa in November 2025.",
+     "jp": "3つ目、米国が2025年11月に、カカオへの関税をなくしました。",
+     "hl": [
+      "tariffs",
+      "関税"
+     ],
+     "start": 86.847,
+     "end": 91.75,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "The World Bank expects beverage prices, including cocoa, to fall 24% this year.",
+     "jp": "世界銀行は、カカオを含む飲料品の価格が今年24%下がる見通しを示しています。",
+     "hl": [
+      "24%",
+      "24%"
+     ],
+     "start": 92.4,
+     "end": 98.427,
+     "audio": "03_04.wav"
+    }
+   ],
+   "start": 71.932,
+   "end": 99.427
+  },
+  {
+   "id": "gap",
+   "chapter": "THE PRICE GAP",
+   "vis": {
+    "type": "versus",
+    "title": "Cocoa vs. chocolate",
+    "title_jp": "カカオとチョコの値段",
+    "left": {
+     "title": "Cocoa",
+     "jp": "カカオの卸値(ピーク比)",
+     "value": "−70%",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Chocolate",
+     "jp": "米国のチョコ店頭価格(前年比・2026年初め)",
+     "value": "+14%",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Now look at the store shelf.",
+     "jp": "では、お店の棚を見てみましょう。",
+     "hl": [
+      "store shelf",
+      "お店の棚"
+     ],
+     "start": 100.027,
+     "end": 101.336,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Wholesale cocoa has dropped about 70% from its peak.",
+     "jp": "カカオの卸値は、ピークから約70%下がりました。",
+     "hl": [
+      "about 70%",
+      "約70%"
+     ],
+     "start": 101.986,
+     "end": 105.676,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "But in early 2026, US chocolate prices were 14% higher than a year before.",
+     "jp": "でも2026年初め、米国のチョコの値段は前年より14%高かったのです。",
+     "hl": [
+      "14% higher",
+      "14%高かった"
+     ],
+     "start": 106.326,
+     "end": 112.37,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "Why the gap?",
+     "jp": "なぜ、この差があるのでしょうか。",
+     "hl": [
+      "the gap",
+      "差"
+     ],
+     "start": 113.02,
+     "end": 113.756,
+     "audio": "04_03.wav"
+    }
+   ],
+   "start": 99.427,
+   "end": 114.756
+  },
+  {
+   "id": "lag",
+   "chapter": "WHY CHOCOLATE STAYS HIGH",
+   "vis": {
+    "type": "flow",
+    "title": "Why chocolate prices stay high",
+    "title_jp": "チョコが高いままの理由",
+    "items": [
+     {
+      "title": "Bought early",
+      "jp": "長期契約のカカオ",
+      "color": "navy"
+     },
+     {
+      "title": "Other costs",
+      "jp": "人件費・物流など",
+      "color": "navy"
+     },
+     {
+      "title": "Catching up",
+      "jp": "未回収のコスト",
+      "color": "amber"
+     },
+     {
+      "title": "Price points",
+      "jp": "お客が払い続ける値段",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "There are a few reasons, and most of them are about time.",
+     "jp": "理由はいくつかあり、その多くは「時間」に関係しています。",
+     "hl": [
+      "about time",
+      "時間"
+     ],
+     "start": 115.356,
+     "end": 118.263,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "Makers often buy cocoa through long-term contracts. Some still pay more than today's price.",
+     "jp": "メーカーは長期契約でカカオを買います。今の相場より高く払っている場合もあります。",
+     "hl": [
+      "long-term contracts",
+      "長期契約"
+     ],
+     "start": 118.913,
+     "end": 124.653,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "Other costs are rising too. Meiji points to labor, energy and logistics.",
+     "jp": "ほかのコストも上がっています。明治は人件費、エネルギー、物流を挙げています。",
+     "hl": [
+      "Other costs",
+      "ほかのコスト"
+     ],
+     "start": 125.303,
+     "end": 130.055,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "Hershey says its 2025 price rises did not fully cover its cocoa costs.",
+     "jp": "ハーシーは、2025年の値上げではカカオのコストを取り切れなかったと言います。",
+     "hl": [
+      "did not fully cover",
+      "取り切れなかった"
+     ],
+     "start": 130.705,
+     "end": 136.069,
+     "audio": "05_03.wav"
+    },
+    {
+     "en": "And if shoppers still pay the higher price, companies have little reason to cut.",
+     "jp": "お客が高い値段を払い続けるなら、企業には値下げする理由があまりありません。",
+     "hl": [
+      "little reason to cut",
+      "値下げする理由"
+     ],
+     "start": 136.719,
+     "end": 140.945,
+     "audio": "05_04.wav"
+    }
+   ],
+   "start": 114.756,
+   "end": 141.945
+  },
+  {
+   "id": "quote",
+   "chapter": "WHY CHOCOLATE STAYS HIGH",
+   "vis": {
+    "type": "quote",
+    "text": "We absorbed unprecedented cocoa costs for two years before taking pricing in 2025 that didn't fully cover those costs.",
+    "jp": "前例のないカカオのコストを2年間吸収し、2025年の値上げでも賄いきれなかった",
+    "by": "The Hershey Company, statement to Axios (May 2026)"
+   },
+   "beats": [
+    {
+     "en": "Hershey, the big US chocolate maker, explained it like this.",
+     "jp": "米国のチョコ大手ハーシーは、こう説明しています。",
+     "hl": [
+      "Hershey",
+      "ハーシー"
+     ],
+     "start": 142.545,
+     "end": 146.039,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "It plans to recover those costs over the next few years.",
+     "jp": "そのコストを、今後数年かけて取り戻す計画です。",
+     "hl": [
+      "recover those costs",
+      "取り戻す"
+     ],
+     "start": 146.689,
+     "end": 149.812,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "So cheaper cocoa may show up in profits before it shows up in prices.",
+     "jp": "つまりカカオ安は、値段より先に利益に表れるかもしれません。",
+     "hl": [
+      "profits",
+      "利益"
+     ],
+     "start": 150.462,
+     "end": 154.547,
+     "audio": "06_02.wav"
+    }
+   ],
+   "start": 141.945,
+   "end": 155.547
+  },
+  {
+   "id": "japan",
+   "chapter": "IN JAPAN",
+   "vis": {
+    "type": "cards",
+    "title": "Meiji's price change (announced Aug 18, 2026)",
+    "title_jp": "明治の価格改定(出荷価格)",
+    "items": [
+     {
+      "title": "Chocolate & snacks",
+      "jp": "きのこの山など11品",
+      "value": "+3–8%",
+      "note": "from Nov 1 shipments",
+      "color": "red"
+     },
+     {
+      "title": "Drinks",
+      "jp": "抹茶ラテなど3品",
+      "value": "+16–21%",
+      "note": "from Oct 1 shipments",
+      "color": "navy"
+     },
+     {
+      "title": "Reasons",
+      "jp": "原材料・人手・エネルギー",
+      "value": "Costs ↑",
+      "note": "(Meiji)",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Here in Japan, the story looks similar.",
+     "jp": "日本でも、似た動きが見られます。",
+     "hl": [
+      "similar",
+      "似た動き"
+     ],
+     "start": 156.147,
+     "end": 158.331,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "Meiji raised shipping prices on 11 chocolate and snack items by about 3 to 8%.",
+     "jp": "明治は、チョコやお菓子11品の出荷価格を約3〜8%上げました。",
+     "hl": [
+      "3 to 8%",
+      "3〜8%"
+     ],
+     "start": 158.981,
+     "end": 164.774,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "That includes Kinoko no Yama and Takenoko no Sato, from November 1.",
+     "jp": "きのこの山やたけのこの里も含まれ、11月1日の出荷分からです。",
+     "hl": [
+      "November 1",
+      "11月1日"
+     ],
+     "start": 165.424,
+     "end": 169.885,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "Three matcha latte drinks went up by about 16 to 21%.",
+     "jp": "抹茶ラテなど飲料3品は、約16〜21%の値上げです。",
+     "hl": [
+      "16 to 21%",
+      "16〜21%"
+     ],
+     "start": 170.535,
+     "end": 174.877,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "Meiji cites high raw material costs, labor shortages and higher energy costs.",
+     "jp": "明治は原材料の高止まり、人手不足、エネルギー高を理由に挙げています。",
+     "hl": [
+      "labor shortages",
+      "人手不足"
+     ],
+     "start": 175.527,
+     "end": 180.572,
+     "audio": "07_04.wav"
+    }
+   ],
+   "start": 155.547,
+   "end": 181.572
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Cost ≠ price",
+      "jp": "原価と値段は別の速さ",
+      "color": "navy"
+     },
+     {
+      "title": "Contracts",
+      "jp": "契約価格の見直し時期",
+      "color": "navy"
+     },
+     {
+      "title": "Explain",
+      "jp": "お客への説明",
+      "color": "amber"
+     },
+     {
+      "title": "Next swing",
+      "jp": "次の変動に備える",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ],
+     "start": 182.172,
+     "end": 184.511,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "First, costs and prices move at different speeds. Prices usually lag.",
+     "jp": "まず、原価と値段は違う速さで動きます。値段はふつう遅れて動きます。",
+     "hl": [
+      "lag",
+      "遅れて"
+     ],
+     "start": 185.161,
+     "end": 189.62,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "If you buy materials, check when your contract prices reset.",
+     "jp": "仕入れの担当なら、契約価格がいつ見直されるかを確かめましょう。",
+     "hl": [
+      "contract prices",
+      "契約価格"
+     ],
+     "start": 190.27,
+     "end": 193.756,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "If you sell, be ready to explain why your price has not dropped yet.",
+     "jp": "売る側なら、なぜまだ値下げしないのかを説明できるようにしておきましょう。",
+     "hl": [
+      "explain",
+      "説明"
+     ],
+     "start": 194.406,
+     "end": 198.186,
+     "audio": "08_03.wav"
+    },
+    {
+     "en": "And plan for the next swing. Cocoa has already bounced once this year.",
+     "jp": "そして次の変動に備える。カカオは今年すでに一度、反発しています。",
+     "hl": [
+      "the next swing",
+      "次の変動"
+     ],
+     "start": 198.836,
+     "end": 202.795,
+     "audio": "08_04.wav"
+    }
+   ],
+   "start": 181.572,
+   "end": 203.795
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Some cuts",
+      "jp": "モンデリーズが値下げ",
+      "value": "2026",
+      "note": "UK & Germany (AP)",
+      "color": "green"
+     },
+     {
+      "title": "Supply risk",
+      "jp": "コートジボワールの入荷",
+      "value": "≈−40%",
+      "note": "season to Nov 22, y/y (Finimize)",
+      "color": "red"
+     },
+     {
+      "title": "Weather",
+      "jp": "エルニーニョで再びひっ迫も",
+      "value": "El Niño",
+      "note": "risk (World Bank)",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "But there is another side to this story.",
+     "jp": "でも、別の見方もあります。",
+     "hl": [
+      "another side",
+      "別の見方"
+     ],
+     "start": 204.395,
+     "end": 206.19,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "Prices do come down sometimes. Mondelez cut prices in the UK and Germany this year.",
+     "jp": "値下げもあります。モンデリーズは今年、英国とドイツで値下げしました。",
+     "hl": [
+      "cut prices",
+      "値下げ"
+     ],
+     "start": 206.84,
+     "end": 212.411,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "And cheap cocoa may not last. Ivory Coast arrivals this season are about 40% lower.",
+     "jp": "そしてカカオ安は続かないかもしれません。今季のコートジボワールの入荷は約4割少ないのです。",
+     "hl": [
+      "may not last",
+      "続かない"
+     ],
+     "start": 213.061,
+     "end": 219.023,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "The World Bank warns that a strong El Niño could tighten supply again.",
+     "jp": "世界銀行は、強いエルニーニョで供給が再びひっ迫するおそれを指摘しています。",
+     "hl": [
+      "tighten supply",
+      "ひっ迫"
+     ],
+     "start": 219.673,
+     "end": 223.571,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "Mondelez says it wants to become a less cocoa-reliant company.",
+     "jp": "モンデリーズは、カカオに頼りすぎない会社を目指すと言っています。",
+     "hl": [
+      "less cocoa-reliant",
+      "カカオに頼りすぎない"
+     ],
+     "start": 224.221,
+     "end": 227.776,
+     "audio": "09_04.wav"
+    }
+   ],
+   "start": 203.795,
+   "end": 228.776
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "pass on",
+      "jp": "(コストを)価格に転嫁する",
+      "key": "pass on",
+      "ex": "We can't pass on all of the cost increase to customers.",
+      "ex_jp": "コスト上昇分をすべてお客様に転嫁することはできません。"
+     },
+     {
+      "en": "time lag",
+      "jp": "時間のずれ・時間差",
+      "key": "time lag",
+      "ex": "There's a time lag before lower costs show up in our margins.",
+      "ex_jp": "コストが下がっても、利益率に表れるまでには時間差があります。"
+     },
+     {
+      "en": "price point",
+      "jp": "価格帯・売値",
+      "key": "price point",
+      "ex": "Our customers are very sensitive to this price point.",
+      "ex_jp": "うちのお客様は、この価格帯にとても敏感です。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 229.376,
+     "end": 231.121,
+     "audio": "10_00.wav"
+    },
+    {
+     "en": "pass on.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "pass on",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 231.771,
+     "end": 232.396,
+     "audio": "10_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 233.046,
+     "end": 235.546,
+     "audio": "10_02.wav"
+    },
+    {
+     "en": "We can't pass on all of the cost increase to customers.",
+     "jp": "コスト上昇分をすべてお客様に転嫁することはできません。",
+     "hl": [
+      "pass on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 236.196,
+     "end": 238.956,
+     "audio": "10_03.wav"
+    },
+    {
+     "en": "We can't pass on all of the cost increase to customers.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "pass on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 239.606,
+     "end": 242.366,
+     "audio": "10_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 243.016,
+     "end": 246.016,
+     "audio": "10_05.wav"
+    },
+    {
+     "en": "time lag.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "time lag",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 246.666,
+     "end": 247.367,
+     "audio": "10_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 248.017,
+     "end": 250.517,
+     "audio": "10_07.wav"
+    },
+    {
+     "en": "There's a time lag before lower costs show up in our margins.",
+     "jp": "コストが下がっても、利益率に表れるまでには時間差があります。",
+     "hl": [
+      "time lag",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 251.167,
+     "end": 254.5,
+     "audio": "10_08.wav"
+    },
+    {
+     "en": "There's a time lag before lower costs show up in our margins.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "time lag",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 255.15,
+     "end": 258.482,
+     "audio": "10_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 259.132,
+     "end": 262.132,
+     "audio": "10_10.wav"
+    },
+    {
+     "en": "price point.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "price point",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 262.782,
+     "end": 263.546,
+     "audio": "10_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 264.196,
+     "end": 266.696,
+     "audio": "10_12.wav"
+    },
+    {
+     "en": "Our customers are very sensitive to this price point.",
+     "jp": "うちのお客様は、この価格帯にとても敏感です。",
+     "hl": [
+      "price point",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 267.346,
+     "end": 270.212,
+     "audio": "10_13.wav"
+    },
+    {
+     "en": "Our customers are very sensitive to this price point.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "price point",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 270.862,
+     "end": 273.726,
+     "audio": "10_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 274.376,
+     "end": 277.376,
+     "audio": "10_15.wav"
+    }
+   ],
+   "start": 228.776,
+   "end": 278.376
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "pass on",
+     "time lag",
+     "price point"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 278.976,
+     "end": 281.95,
+     "audio": "11_00.wav"
+    }
+   ],
+   "start": 278.376,
+   "end": 282.95
+  }
+ ],
+ "total": 282.95,
+ "portrait": null
+}

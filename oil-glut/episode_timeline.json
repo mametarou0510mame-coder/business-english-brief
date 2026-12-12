@@ -1,0 +1,1135 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "OIL'S U-TURN",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Brent crude, Oct 8 peak → mid-Nov 2026",
+    "value": 32,
+    "prefix": "−",
+    "suffix": "%",
+    "tag": "From $136 to about $93",
+    "sub": "ブレント原油の下落率(10月8日→11月中旬)",
+    "src": "Source: IEA Oil Market Report (Nov 13, 2026)",
+    "art": "barrels",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "In early October, oil hit 136 dollars a barrel.",
+     "jp": "10月はじめ、原油は1バレル136ドルまで上がりました。",
+     "hl": [
+      "136 dollars",
+      "136ドル"
+     ],
+     "start": 0.6,
+     "end": 4.563,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "Then it fell. By mid-November, it was down about 32 percent.",
+     "jp": "そこから下がり、11月中旬には約32%安くなりました。",
+     "hl": [
+      "32 percent",
+      "約32%"
+     ],
+     "start": 5.213,
+     "end": 9.216,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "That's about 93 dollars a barrel, says the IEA.",
+     "jp": "IEAによると、1バレル約93ドルです。",
+     "hl": [
+      "93 dollars",
+      "約93ドル"
+     ],
+     "start": 9.866,
+     "end": 13.098,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "The world is now pumping more oil than it uses.",
+     "jp": "世界は今、使う量より多くの石油を生産しています。",
+     "hl": [
+      "more oil than it uses",
+      "使う量より多く"
+     ],
+     "start": 13.748,
+     "end": 16.282,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "Yet in Japan, gasoline prices are set to rise.",
+     "jp": "なのに日本では、ガソリンが値上がりする見通しです。",
+     "hl": [
+      "set to rise",
+      "値上がり"
+     ],
+     "start": 16.932,
+     "end": 20.001,
+     "audio": "00_04.wav"
+    },
+    {
+     "en": "Today: oil's U-turn, from shortage to surplus.",
+     "jp": "今日のテーマは、石油の「不足から余り」への大転換です。",
+     "hl": [
+      "from shortage to surplus",
+      "不足から余り"
+     ],
+     "start": 20.651,
+     "end": 23.66,
+     "audio": "00_05.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 24.66
+  },
+  {
+   "id": "turn",
+   "chapter": "SHORTAGE TO SURPLUS",
+   "vis": {
+    "type": "versus",
+    "title": "IEA forecast for 2027 (million barrels a day)",
+    "title_jp": "IEAの2027年の見通し(日量・百万バレル)",
+    "left": {
+     "title": "Supply",
+     "jp": "供給",
+     "value": "108.1",
+     "color": "red"
+    },
+    "right": {
+     "title": "Demand",
+     "jp": "需要",
+     "value": "104.3",
+     "color": "navy"
+    },
+    "at": [
+     0,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "On November 13, the IEA said the oil market is flipping.",
+     "jp": "11月13日、IEAは石油市場が反転していると発表しました。",
+     "hl": [
+      "flipping",
+      "反転"
+     ],
+     "start": 25.26,
+     "end": 28.985,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "Supply is passing demand for the first time since the war began.",
+     "jp": "戦争が始まってから初めて、供給が需要を上回ります。",
+     "hl": [
+      "for the first time",
+      "初めて"
+     ],
+     "start": 29.635,
+     "end": 33.472,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "For 2027, it sees supply at 108.1 million barrels a day.",
+     "jp": "2027年の供給は、日量1億810万バレルと見ています。",
+     "hl": [
+      "108.1 million",
+      "1億810万"
+     ],
+     "start": 34.122,
+     "end": 39.441,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "Demand is seen at only 104.3 million.",
+     "jp": "需要は1億430万バレルにとどまる見通しです。",
+     "hl": [
+      "104.3 million",
+      "1億430万"
+     ],
+     "start": 40.091,
+     "end": 43.407,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "That leaves almost 4 million barrels a day with nowhere to go.",
+     "jp": "毎日400万バレル近くが、行き場を失う計算です。",
+     "hl": [
+      "nowhere to go",
+      "行き場を失う"
+     ],
+     "start": 44.057,
+     "end": 47.828,
+     "audio": "01_04.wav"
+    }
+   ],
+   "start": 24.66,
+   "end": 48.828
+  },
+  {
+   "id": "why",
+   "chapter": "HOW A GLUT FORMS",
+   "vis": {
+    "type": "flow",
+    "title": "How a surplus forms",
+    "title_jp": "石油が余るしくみ",
+    "items": [
+     {
+      "title": "Gulf oil returns",
+      "jp": "中東の輸出が戻る",
+      "color": "navy"
+     },
+     {
+      "title": "Americas pump more",
+      "jp": "米州が増産",
+      "color": "navy"
+     },
+     {
+      "title": "Demand is weak",
+      "jp": "需要は弱い",
+      "color": "amber"
+     },
+     {
+      "title": "Stocks build up",
+      "jp": "在庫が積み上がる",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     3,
+     4,
+     5
+    ]
+   },
+   "beats": [
+    {
+     "en": "How does a shortage turn into a surplus so fast?",
+     "jp": "不足は、なぜこんなに早く余りに変わるのでしょうか。",
+     "hl": [
+      "so fast",
+      "こんなに早く"
+     ],
+     "start": 49.428,
+     "end": 52.032,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "First, Gulf oil is flowing again.",
+     "jp": "まず、中東の石油が再び流れ始めました。",
+     "hl": [
+      "flowing again",
+      "再び流れ"
+     ],
+     "start": 52.682,
+     "end": 54.632,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "Shut-in supply fell from 10.9 million barrels a day in May to 3.2 million in November.",
+     "jp": "止まっていた供給は、5月の日量1,090万バレルから11月は320万バレルに減りました。",
+     "hl": [
+      "3.2 million",
+      "320万バレル"
+     ],
+     "start": 55.282,
+     "end": 62.036,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "Second, countries in the Americas are pumping more.",
+     "jp": "次に、南北アメリカの国々が増産しています。",
+     "hl": [
+      "pumping more",
+      "増産"
+     ],
+     "start": 62.686,
+     "end": 65.515,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "Third, high prices cut demand. The IEA sees use falling 2.7 million barrels this year.",
+     "jp": "さらに高値で需要が減り、IEAは今年、日量270万バレル減ると見ています。",
+     "hl": [
+      "cut demand",
+      "需要が減り"
+     ],
+     "start": 66.165,
+     "end": 72.352,
+     "audio": "02_04.wav"
+    },
+    {
+     "en": "So oil is building up in tanks and on ships.",
+     "jp": "その結果、石油がタンクや船の上に積み上がっています。",
+     "hl": [
+      "building up",
+      "積み上がって"
+     ],
+     "start": 73.002,
+     "end": 75.424,
+     "audio": "02_05.wav"
+    }
+   ],
+   "start": 48.828,
+   "end": 76.424
+  },
+  {
+   "id": "where",
+   "chapter": "NEW BARRELS",
+   "vis": {
+    "type": "map",
+    "title": "Where the new oil comes from",
+    "title_jp": "増える石油はどこから",
+    "markers": [
+     {
+      "label": "US 14.09M b/d",
+      "jp": "米国",
+      "lat": 39,
+      "lon": -98,
+      "color": "red"
+     },
+     {
+      "label": "Canada",
+      "jp": "カナダ",
+      "lat": 58,
+      "lon": -110,
+      "color": "navy"
+     },
+     {
+      "label": "Guyana",
+      "jp": "ガイアナ",
+      "lat": 6,
+      "lon": -59,
+      "color": "navy"
+     },
+     {
+      "label": "Brazil",
+      "jp": "ブラジル",
+      "lat": -12,
+      "lon": -50,
+      "color": "navy"
+     },
+     {
+      "label": "Gulf",
+      "jp": "中東",
+      "lat": 26,
+      "lon": 51,
+      "color": "amber"
+     },
+     {
+      "label": "Japan",
+      "jp": "日本",
+      "lat": 36,
+      "lon": 138,
+      "color": "red",
+      "dx": -10
+     }
+    ],
+    "arcs": [
+     [
+      4,
+      5
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "at": [
+     1,
+     2,
+     2,
+     2,
+     3,
+     4
+    ],
+    "arc_at": [
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's look at where the extra oil is coming from.",
+     "jp": "増えた石油が、どこから来ているのか見てみましょう。",
+     "hl": [
+      "extra oil",
+      "増えた石油"
+     ],
+     "start": 77.024,
+     "end": 79.426,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "US crude output hit a record 14.09 million barrels a day in late November.",
+     "jp": "米国の原油生産は11月下旬、日量1,409万バレルと過去最高になりました。",
+     "hl": [
+      "a record",
+      "過去最高"
+     ],
+     "start": 80.076,
+     "end": 86.093,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "The IEA says the US, Canada, Brazil, Guyana and Argentina add 1.6 million this year.",
+     "jp": "IEAによると、米国・カナダ・ブラジル・ガイアナ・アルゼンチンで今年160万バレル増えます。",
+     "hl": [
+      "1.6 million",
+      "160万バレル"
+     ],
+     "start": 86.743,
+     "end": 93.346,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "In October, Gulf crude exports were back to 82% of pre-war levels.",
+     "jp": "10月、中東の原油輸出は戦争前の82%まで戻りました。",
+     "hl": [
+      "82%",
+      "82%"
+     ],
+     "start": 93.996,
+     "end": 98.663,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "Japan buys most of its crude from the Gulf, so this matters here.",
+     "jp": "日本は原油の多くを中東から買うので、私たちにも関係があります。",
+     "hl": [
+      "matters here",
+      "関係があります"
+     ],
+     "start": 99.313,
+     "end": 103.04,
+     "audio": "03_04.wav"
+    }
+   ],
+   "start": 76.424,
+   "end": 104.04
+  },
+  {
+   "id": "price",
+   "chapter": "THE PRICE",
+   "vis": {
+    "type": "bars",
+    "title": "Brent crude, average price",
+    "title_jp": "原油価格(ブレント、平均・1バレルあたり)",
+    "items": [
+     {
+      "label": "Oct 2026",
+      "value": 124,
+      "display": "$124",
+      "color": "navy"
+     },
+     {
+      "label": "Nov 2026",
+      "value": 96,
+      "display": "$96",
+      "color": "navy"
+     },
+     {
+      "label": "2027 (forecast)",
+      "value": 85,
+      "display": "$85",
+      "color": "amber"
+     },
+     {
+      "label": "Q4 2027 (forecast)",
+      "value": 77,
+      "display": "$77",
+      "color": "red"
+     }
+    ],
+    "note": "Forecasts: US EIA Short-Term Energy Outlook (Dec 8, 2026)",
+    "at": [
+     0,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "You can see the turn in the price.",
+     "jp": "この転換は、価格にはっきり表れています。",
+     "hl": [
+      "the turn",
+      "転換"
+     ],
+     "start": 104.64,
+     "end": 106.197,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Brent crude averaged 124 dollars in October.",
+     "jp": "ブレント原油は、10月の平均が124ドルでした。",
+     "hl": [
+      "124 dollars",
+      "124ドル"
+     ],
+     "start": 106.847,
+     "end": 110.371,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "In November, it averaged 96 dollars. That's 28 dollars lower.",
+     "jp": "11月の平均は96ドル。28ドル下がりました。",
+     "hl": [
+      "28 dollars lower",
+      "28ドル下がり"
+     ],
+     "start": 111.021,
+     "end": 115.683,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "The US EIA expects an average of 85 dollars in 2027.",
+     "jp": "米エネルギー情報局は、2027年の平均を85ドルと見ています。",
+     "hl": [
+      "85 dollars",
+      "85ドル"
+     ],
+     "start": 116.333,
+     "end": 121.691,
+     "audio": "04_03.wav"
+    },
+    {
+     "en": "And about 77 dollars by the end of 2027.",
+     "jp": "2027年の終わりには、約77ドルの見通しです。",
+     "hl": [
+      "77 dollars",
+      "77ドル"
+     ],
+     "start": 122.341,
+     "end": 125.967,
+     "audio": "04_04.wav"
+    }
+   ],
+   "start": 104.04,
+   "end": 126.967
+  },
+  {
+   "id": "pump",
+   "chapter": "JAPAN'S TWIST",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Gasoline in Japan without subsidy, Nov 2",
+    "value": 222,
+    "prefix": "¥",
+    "suffix": "",
+    "tag": "Subsidized price: ¥170",
+    "sub": "補助金なしのガソリン価格(1L・11月2日)",
+    "src": "Source: nippon.com (Nov 17, 2026)",
+    "art": "pump",
+    "num_at": 2,
+    "tag_at": 1,
+    "art_from": 222,
+    "art_to": 222
+   },
+   "beats": [
+    {
+     "en": "Now here's the twist for Japan.",
+     "jp": "ここで、日本ならではのひねりがあります。",
+     "hl": [
+      "the twist",
+      "ひねり"
+     ],
+     "start": 127.567,
+     "end": 129.241,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "Since March, subsidies have kept gasoline around 170 yen a liter.",
+     "jp": "3月から補助金で、ガソリンは1リットル170円前後に抑えられてきました。",
+     "hl": [
+      "170 yen",
+      "170円"
+     ],
+     "start": 129.891,
+     "end": 134.462,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "Without them, the price on November 2 would have been about 222 yen.",
+     "jp": "補助金がなければ、11月2日の価格は約222円でした。",
+     "hl": [
+      "222 yen",
+      "222円"
+     ],
+     "start": 135.112,
+     "end": 139.931,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "The subsidies have cost about 1.4 trillion yen so far.",
+     "jp": "補助金には、これまで約1.4兆円かかっています。",
+     "hl": [
+      "1.4 trillion yen",
+      "1.4兆円"
+     ],
+     "start": 140.581,
+     "end": 144.145,
+     "audio": "05_03.wav"
+    }
+   ],
+   "start": 126.967,
+   "end": 145.145
+  },
+  {
+   "id": "phaseout",
+   "chapter": "PHASING OUT",
+   "vis": {
+    "type": "cards",
+    "title": "The subsidy is being phased out",
+    "title_jp": "ガソリン補助金の段階的な縮小",
+    "items": [
+     {
+      "title": "Until Dec 2",
+      "jp": "これまでの目安",
+      "value": "¥170",
+      "note": "per liter",
+      "color": "navy"
+     },
+     {
+      "title": "Dec 17",
+      "jp": "12月の目安",
+      "value": "¥175",
+      "note": "in three steps (Kyodo)",
+      "color": "amber"
+     },
+     {
+      "title": "Toward spring",
+      "jp": "春に向けて",
+      "value": "+¥5/mo",
+      "note": "depending on crude (Kyodo)",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "So the government is now phasing out the subsidy.",
+     "jp": "そこで政府は、補助金を段階的に減らし始めました。",
+     "hl": [
+      "phasing out",
+      "段階的に減らし"
+     ],
+     "start": 145.745,
+     "end": 148.345,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "The target price was 170 yen a liter.",
+     "jp": "目安の価格は、1リットル170円でした。",
+     "hl": [
+      "target price",
+      "目安の価格"
+     ],
+     "start": 148.995,
+     "end": 151.742,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "In December, it rises in three steps to 175 yen.",
+     "jp": "12月は3段階で、175円まで上がります。",
+     "hl": [
+      "three steps",
+      "3段階"
+     ],
+     "start": 152.391,
+     "end": 156.643,
+     "audio": "06_02.wav"
+    },
+    {
+     "en": "After that, it may rise 5 yen a month toward spring, depending on crude.",
+     "jp": "その後は原油しだいで、春に向けて毎月5円ずつ上がる見通しです。",
+     "hl": [
+      "5 yen a month",
+      "毎月5円"
+     ],
+     "start": 157.293,
+     "end": 161.662,
+     "audio": "06_03.wav"
+    },
+    {
+     "en": "Cheaper crude helps, but it may not reach the pump right away.",
+     "jp": "原油安は助けになりますが、すぐにはガソリン代に表れないかもしれません。",
+     "hl": [
+      "right away",
+      "すぐには"
+     ],
+     "start": 162.312,
+     "end": 165.428,
+     "audio": "06_04.wav"
+    }
+   ],
+   "start": 145.145,
+   "end": 166.428
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Fuel surcharges",
+      "jp": "燃油サーチャージ",
+      "color": "navy"
+     },
+     {
+      "title": "Delivery costs",
+      "jp": "配送・物流コスト",
+      "color": "amber"
+     },
+     {
+      "title": "Budgets for 2027",
+      "jp": "来年度の予算",
+      "color": "navy"
+     },
+     {
+      "title": "Lock in or wait?",
+      "jp": "価格を固めるか待つか",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ],
+     "start": 167.028,
+     "end": 169.365,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "Fuel surcharges on flights and shipping often follow oil prices with a delay.",
+     "jp": "航空や輸送の燃油サーチャージは、原油価格に遅れて動くことが多いです。",
+     "hl": [
+      "with a delay",
+      "遅れて"
+     ],
+     "start": 170.015,
+     "end": 174.664,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "But at the pump, prices are going up as the subsidy shrinks.",
+     "jp": "でもガソリンスタンドでは、補助金の縮小で値上がりします。",
+     "hl": [
+      "going up",
+      "値上がり"
+     ],
+     "start": 175.314,
+     "end": 178.66,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "If you plan budgets for 2027, check what oil price you assume.",
+     "jp": "来年度の予算を組むなら、原油価格をいくらと見るか確認しましょう。",
+     "hl": [
+      "check",
+      "確認"
+     ],
+     "start": 179.31,
+     "end": 183.477,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "Some buyers lock in fuel prices now. Others wait for lower prices.",
+     "jp": "今のうちに燃料価格を確定させる会社もあれば、値下がりを待つ会社もあります。",
+     "hl": [
+      "lock in",
+      "確定させる"
+     ],
+     "start": 184.127,
+     "end": 188.478,
+     "audio": "07_04.wav"
+    }
+   ],
+   "start": 166.428,
+   "end": 189.478
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Still shut in",
+      "jp": "中東で止まったままの供給(11月)",
+      "value": "3.2M",
+      "note": "barrels a day (US EIA)",
+      "color": "red"
+     },
+     {
+      "title": "Low stocks on land",
+      "jp": "陸上の在庫は2016年以来の低さ",
+      "value": "2016",
+      "note": "(IEA)",
+      "color": "amber"
+     },
+     {
+      "title": "Diesel still tight",
+      "jp": "軽油の利ざやはガソリンの4倍近く(10月)",
+      "value": "$80",
+      "note": "vs $22 for gasoline (IEA)",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "But some experts warn the surplus could be fragile.",
+     "jp": "ただ、この余りはもろいかもしれない、という見方もあります。",
+     "hl": [
+      "fragile",
+      "もろい"
+     ],
+     "start": 190.078,
+     "end": 192.606,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "In November, 3.2 million barrels a day in the Middle East were still shut in.",
+     "jp": "11月、中東では日量320万バレルがまだ止まったままでした。",
+     "hl": [
+      "still shut in",
+      "止まったまま"
+     ],
+     "start": 193.256,
+     "end": 197.931,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "Stocks on land are the lowest since at least 2016, says the IEA.",
+     "jp": "IEAによると、陸上の在庫は少なくとも2016年以来の低さです。",
+     "hl": [
+      "lowest",
+      "低さ"
+     ],
+     "start": 198.581,
+     "end": 202.853,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "And diesel is still tight. Its margin was nearly four times gasoline's in October.",
+     "jp": "軽油はまだ足りず、10月の利ざやはガソリンの4倍近くでした。",
+     "hl": [
+      "still tight",
+      "まだ足りず"
+     ],
+     "start": 203.503,
+     "end": 208.844,
+     "audio": "08_03.wav"
+    },
+    {
+     "en": "So prices could jump again if supply is disrupted.",
+     "jp": "供給が乱れれば、価格がまた跳ね上がる可能性もあります。",
+     "hl": [
+      "jump again",
+      "また跳ね上がる"
+     ],
+     "start": 209.494,
+     "end": 212.681,
+     "audio": "08_04.wav"
+    }
+   ],
+   "start": 189.478,
+   "end": 213.681
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "phase out",
+      "jp": "段階的に廃止する",
+      "key": "phase out",
+      "ex": "We'll phase out the old system by March.",
+      "ex_jp": "3月までに、古いシステムを段階的に廃止します。"
+     },
+     {
+      "en": "build up",
+      "jp": "積み上がる・たまる",
+      "key": "building up",
+      "ex": "Unsold stock is building up in the warehouse.",
+      "ex_jp": "売れ残りの在庫が、倉庫に積み上がっています。"
+     },
+     {
+      "en": "lock in",
+      "jp": "(価格などを)確定させる",
+      "key": "lock in",
+      "ex": "Let's lock in the price before it goes up.",
+      "ex_jp": "値上がりする前に、価格を確定させましょう。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 214.281,
+     "end": 216.023,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "phase out.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "phase out",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 216.673,
+     "end": 217.387,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 218.037,
+     "end": 220.537,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "We'll phase out the old system by March.",
+     "jp": "3月までに、古いシステムを段階的に廃止します。",
+     "hl": [
+      "phase out",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 221.187,
+     "end": 223.172,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "We'll phase out the old system by March.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "phase out",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 223.822,
+     "end": 225.808,
+     "audio": "09_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 226.458,
+     "end": 229.458,
+     "audio": "09_05.wav"
+    },
+    {
+     "en": "build up.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "build up",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 230.108,
+     "end": 230.741,
+     "audio": "09_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 231.391,
+     "end": 233.891,
+     "audio": "09_07.wav"
+    },
+    {
+     "en": "Unsold stock is building up in the warehouse.",
+     "jp": "売れ残りの在庫が、倉庫に積み上がっています。",
+     "hl": [
+      "building up",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 234.541,
+     "end": 237.06,
+     "audio": "09_08.wav"
+    },
+    {
+     "en": "Unsold stock is building up in the warehouse.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "building up",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 237.71,
+     "end": 240.228,
+     "audio": "09_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 240.878,
+     "end": 243.878,
+     "audio": "09_10.wav"
+    },
+    {
+     "en": "lock in.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "lock in",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 244.528,
+     "end": 245.174,
+     "audio": "09_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 245.824,
+     "end": 248.324,
+     "audio": "09_12.wav"
+    },
+    {
+     "en": "Let's lock in the price before it goes up.",
+     "jp": "値上がりする前に、価格を確定させましょう。",
+     "hl": [
+      "lock in",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 248.974,
+     "end": 251.098,
+     "audio": "09_13.wav"
+    },
+    {
+     "en": "Let's lock in the price before it goes up.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "lock in",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 251.748,
+     "end": 253.872,
+     "audio": "09_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 254.522,
+     "end": 257.522,
+     "audio": "09_15.wav"
+    }
+   ],
+   "start": 213.681,
+   "end": 258.522
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "phase out",
+     "build up",
+     "lock in"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 259.122,
+     "end": 262.095,
+     "audio": "10_00.wav"
+    }
+   ],
+   "start": 258.522,
+   "end": 263.095
+  }
+ ],
+ "total": 263.095,
+ "portrait": null
+}
