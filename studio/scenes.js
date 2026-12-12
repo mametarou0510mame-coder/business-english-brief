@@ -504,6 +504,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "pump") extra = pumpArt(svg, 1420, 560, v.art_from, v.art_to);
   if (v.art === "barrels") extra = barrelsArt(svg, 1420, 600);
   if (v.art === "work") extra = workArt(svg, 1400, 560);
+  if (v.art === "jet") extra = jetArt(svg, 1400, 560);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1281,5 +1282,40 @@ function workArt(svg, ox, oy) {
     mh.setAttribute("transform", `rotate(${(a * 60) % 360} ${cx} ${cy})`); hh.setAttribute("transform", `rotate(${(a * 5) % 360} ${cx} ${cy})`);
     boxes.forEach((o, k) => { const q = E.back((ts - 0.5 - k * 0.3) / 0.45);
       o.b.setAttribute("opacity", E.clamp(q * 2)); o.b.setAttribute("transform", `translate(${ox + 120},${o.y - (1 - E.clamp(q)) * 70})`); });
+  } };
+}
+
+// ---------------------------------------------------------------- added 2026-12-12 (airline-squeeze): jetArt
+// jetArt: a side-view airliner glides in; below it a red FUEL bar grows while a navy PROFIT coin stack shrinks.
+function jetArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 200, rx: 340, ry: 40, fill: "#000", opacity: .07 }, g);
+  const jet = E.el("g", {}, g);
+  E.el("path", { d: "M-250,0 C-250,-40 -200,-52 -140,-52 L190,-52 C240,-52 280,-30 300,0 C280,26 240,40 190,40 L-200,40 C-235,40 -250,24 -250,0 Z", fill: "#fff", stroke: "#1A365D", "stroke-width": 8 }, jet);
+  E.el("polygon", { points: "-230,-40 -170,-40 -215,-150 -255,-150", fill: "#1A365D" }, jet);
+  E.el("rect", { x: -248, y: -148, width: 36, height: 30, fill: "#DE4A28" }, jet);
+  E.el("polygon", { points: "-40,10 60,10 -60,110 -110,110", fill: "#2C4F80" }, jet);
+  E.el("rect", { x: -40, y: 70, width: 70, height: 30, rx: 15, fill: "#1A365D" }, jet);
+  for (let k = 0; k < 11; k++) E.el("circle", { cx: -150 + k * 30, cy: -18, r: 8, fill: "#1A365D", opacity: .75 }, jet);
+  E.el("path", { d: "M235,-40 C262,-36 282,-22 292,-6 L245,-6 Z", fill: "#1A365D" }, jet);
+  E.el("rect", { x: -250, y: 8, width: 550, height: 8, fill: "#DE4A28", opacity: .9 }, jet);
+  const bx = ox - 300, by = oy + 130;
+  E.el("text", { x: bx, y: by - 16, "font-size": 28, "font-weight": 900, fill: "#DE4A28", "font-family": "Inter" }, g).textContent = "FUEL ↑";
+  E.el("rect", { x: bx, y: by, width: 360, height: 40, rx: 20, fill: "#EDE9E2" }, g);
+  const fuel = E.el("rect", { x: bx, y: by, width: 0, height: 40, rx: 20, fill: "#DE4A28" }, g);
+  const coins = [];
+  for (let k = 0; k < 6; k++) { const c = E.el("g", {}, g);
+    E.el("ellipse", { cx: 0, cy: 0, rx: 62, ry: 18, fill: "#1A365D", stroke: "#F7F5F0", "stroke-width": 3 }, c);
+    E.el("ellipse", { cx: 0, cy: -4, rx: 50, ry: 12, fill: "#2C4F80" }, c);
+    coins.push({ c, y: oy + 180 - k * 24 }); }
+  E.el("text", { x: ox + 210, y: oy + 240, "text-anchor": "middle", "font-size": 28, "font-weight": 900, fill: "#1A365D", "font-family": "Inter" }, g).textContent = "PROFIT ↓";
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    const p = E.easeIO((ts - 0.2) / 1.6);
+    jet.setAttribute("transform", `translate(${ox + 40 + (1 - p) * 260},${oy - 170 + Math.sin(ts * 1.4) * 8})`);
+    const f = E.easeIO((ts - 1.0) / 2.0); fuel.setAttribute("width", 40 + 320 * f);
+    const left = 6 - Math.round(4 * f);
+    coins.forEach((o, k) => { o.c.setAttribute("opacity", k < left ? E.ease((ts - 0.3 - k * 0.15) / 0.3) : 0);
+      o.c.setAttribute("transform", `translate(${ox + 210},${o.y})`); });
   } };
 }

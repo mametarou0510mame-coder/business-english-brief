@@ -1,0 +1,1033 @@
+{
+ "title": "Full Planes, Thin Profits",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE PUZZLE",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Airline profit per passenger, 2027",
+    "value": 2.7,
+    "decimals": 2,
+    "prefix": "$",
+    "tag": "Down from $8.90 in 2025",
+    "sub": "航空会社の乗客1人あたり純利益(2027年予測)",
+    "src": "Source: IATA (Dec 8, 2026)",
+    "art": "jet",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "Planes are nearly full, and fares are rising.",
+     "jp": "飛行機はほぼ満席で、運賃も上がっています。",
+     "hl": [
+      "nearly full",
+      "ほぼ満席"
+     ]
+    },
+    {
+     "en": "But airlines may earn just $2.70 per passenger next year.",
+     "jp": "でも来年、航空会社の利益は乗客1人あたりわずか2.70ドルの見通しです。",
+     "hl": [
+      "$2.70 per passenger",
+      "2.70ドル"
+     ]
+    },
+    {
+     "en": "In 2025, it was $8.90.",
+     "jp": "2025年は8.90ドルでした。",
+     "hl": [
+      "$8.90",
+      "8.90ドル"
+     ]
+    },
+    {
+     "en": "That's the forecast from IATA, the global airline group.",
+     "jp": "世界の航空会社の業界団体、IATAの予測です。",
+     "hl": [
+      "IATA",
+      "IATA"
+     ]
+    },
+    {
+     "en": "Today: full planes, thin profits. Why are airlines squeezed?",
+     "jp": "今日のテーマは「満席なのに薄い利益」。航空会社はなぜ苦しいのか。",
+     "hl": [
+      "squeezed",
+      "苦しい"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "what",
+   "chapter": "THE BIG PICTURE",
+   "vis": {
+    "type": "bars",
+    "title": "Airline industry net profit (US$ billion)",
+    "title_jp": "世界の航空業界の純利益(10億ドル)",
+    "items": [
+     {
+      "label": "2026 (old forecast)",
+      "value": 41.0,
+      "display": "$41.0bn",
+      "color": "muted"
+     },
+     {
+      "label": "2026 (now)",
+      "value": 21.6,
+      "display": "$21.6bn",
+      "color": "navy"
+     },
+     {
+      "label": "2027 (forecast)",
+      "value": 13.9,
+      "display": "$13.9bn",
+      "color": "red"
+     }
+    ],
+    "note": "Sources: IATA (Dec 8, 2026); Aviation Wire (Dec 8, 2026)",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's look at the whole industry.",
+     "jp": "業界全体を見てみましょう。",
+     "hl": [
+      "whole industry",
+      "業界全体"
+     ]
+    },
+    {
+     "en": "A year ago, IATA expected $41 billion in profit for 2026.",
+     "jp": "1年前、IATAは2026年の純利益を410億ドルと見ていました。",
+     "hl": [
+      "$41 billion",
+      "410億ドル"
+     ]
+    },
+    {
+     "en": "Now it expects only $21.6 billion for 2026.",
+     "jp": "今は、2026年を216億ドルと見ています。",
+     "hl": [
+      "only $21.6 billion",
+      "216億ドル"
+     ]
+    },
+    {
+     "en": "And for 2027, just $13.9 billion.",
+     "jp": "そして2027年は、139億ドルにとどまる見通しです。",
+     "hl": [
+      "$13.9 billion",
+      "139億ドル"
+     ]
+    },
+    {
+     "en": "That's a net margin of only 1.1 percent.",
+     "jp": "売上に対する純利益の割合は、わずか1.1%です。",
+     "hl": [
+      "net margin",
+      "純利益の割合"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "chapter": "COSTS RUN FASTER",
+   "vis": {
+    "type": "versus",
+    "title": "2027 forecast: growth from 2026",
+    "title_jp": "2027年の予測(2026年比の伸び)",
+    "left": {
+     "title": "Revenue",
+     "jp": "売上",
+     "value": "+8.4%",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Costs",
+     "jp": "費用",
+     "value": "+9.4%",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why so thin? Revenue is still growing.",
+     "jp": "なぜこんなに薄いのか。売上はまだ伸びています。",
+     "hl": [
+      "still growing",
+      "伸びて"
+     ]
+    },
+    {
+     "en": "Next year, revenue should rise 8.4 percent, to about $1.3 trillion.",
+     "jp": "来年の売上は8.4%増え、約1.3兆ドルの見通しです。",
+     "hl": [
+      "8.4 percent",
+      "8.4%"
+     ]
+    },
+    {
+     "en": "But costs should rise 9.4 percent.",
+     "jp": "でも、費用は9.4%増える見通しです。",
+     "hl": [
+      "9.4 percent",
+      "9.4%"
+     ]
+    },
+    {
+     "en": "When costs outpace revenue, profits get squeezed.",
+     "jp": "費用の伸びが売上を上回ると、利益は圧迫されます。",
+     "hl": [
+      "outpace",
+      "上回る"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fuel",
+   "chapter": "THE FUEL BILL",
+   "vis": {
+    "type": "cards",
+    "title": "The biggest cost: fuel (2027 forecast)",
+    "title_jp": "最大の費用は燃料(2027年予測)",
+    "items": [
+     {
+      "title": "Fuel bill",
+      "jp": "燃料費",
+      "value": "$438bn",
+      "note": "+18%, a record",
+      "color": "red"
+     },
+     {
+      "title": "Share of costs",
+      "jp": "費用に占める割合",
+      "value": "34.3%",
+      "note": "31.9% in 2026",
+      "color": "navy"
+     },
+     {
+      "title": "Jet fuel",
+      "jp": "ジェット燃料(想定)",
+      "value": "$162",
+      "note": "per barrel, IATA assumption",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "The biggest problem is fuel.",
+     "jp": "いちばんの問題は燃料です。",
+     "hl": [
+      "fuel",
+      "燃料"
+     ]
+    },
+    {
+     "en": "IATA expects a record fuel bill of $438 billion in 2027.",
+     "jp": "IATAは2027年の燃料費を、過去最高の4,380億ドルと予測しています。",
+     "hl": [
+      "record fuel bill",
+      "過去最高"
+     ]
+    },
+    {
+     "en": "That's up 18 percent from this year.",
+     "jp": "今年より18%多い額です。",
+     "hl": [
+      "18 percent",
+      "18%"
+     ]
+    },
+    {
+     "en": "Fuel will make up 34.3 percent of all costs.",
+     "jp": "燃料は、費用全体の34.3%を占める見通しです。",
+     "hl": [
+      "34.3 percent",
+      "34.3%"
+     ]
+    },
+    {
+     "en": "IATA assumes jet fuel will average $162 a barrel.",
+     "jp": "IATAは、ジェット燃料を平均1バレル162ドルと想定しています。",
+     "hl": [
+      "$162 a barrel",
+      "162ドル"
+     ]
+    },
+    {
+     "en": "And the gap between crude oil and jet fuel prices is historically high.",
+     "jp": "さらに、原油とジェット燃料の価格差も歴史的な高さです。",
+     "hl": [
+      "historically high",
+      "歴史的な高さ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "planes",
+   "chapter": "NOT ENOUGH NEW PLANES",
+   "vis": {
+    "type": "flow",
+    "title": "Not enough new planes",
+    "title_jp": "新しい飛行機が足りない",
+    "items": [
+     {
+      "title": "18,000+ ordered",
+      "jp": "未納1万8,000機超",
+      "color": "navy"
+     },
+     {
+      "title": "Old planes fly on",
+      "jp": "古い機体が飛び続ける",
+      "color": "navy"
+     },
+     {
+      "title": "Efficiency +1.1%",
+      "jp": "燃費改善1.1%どまり",
+      "color": "amber"
+     },
+     {
+      "title": "Higher costs",
+      "jp": "コストが上がる",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     3,
+     4,
+     5
+    ]
+   },
+   "beats": [
+    {
+     "en": "There's another problem: airlines can't get enough new planes.",
+     "jp": "もう一つの問題は、新しい飛行機が足りないことです。",
+     "hl": [
+      "new planes",
+      "新しい飛行機"
+     ]
+    },
+    {
+     "en": "Over 18,000 planes are on order. That's a record backlog.",
+     "jp": "注文済みで届いていない機体は1万8,000機超。過去最多です。",
+     "hl": [
+      "record backlog",
+      "過去最多"
+     ]
+    },
+    {
+     "en": "That's about 60 percent of the planes flying today.",
+     "jp": "今飛んでいる機体の、約6割にあたります。",
+     "hl": [
+      "60 percent",
+      "約6割"
+     ]
+    },
+    {
+     "en": "So airlines keep flying older, less efficient planes.",
+     "jp": "そのため、燃費の悪い古い機体を使い続けています。",
+     "hl": [
+      "less efficient",
+      "燃費の悪い"
+     ]
+    },
+    {
+     "en": "Fuel efficiency may improve only 1.1 percent next year.",
+     "jp": "来年の燃費の改善は、1.1%にとどまる見通しです。",
+     "hl": [
+      "only 1.1 percent",
+      "1.1%"
+     ]
+    },
+    {
+     "en": "Before these problems, it improved 2 to 3 percent a year.",
+     "jp": "以前は、毎年2〜3%改善していました。",
+     "hl": [
+      "2 to 3 percent",
+      "2〜3%"
+     ]
+    },
+    {
+     "en": "IATA says the backlog may not clear until the mid-2030s.",
+     "jp": "IATAは、解消は2030年代半ばまでかかりそうだとしています。",
+     "hl": [
+      "mid-2030s",
+      "2030年代半ば"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "regions",
+   "chapter": "WHO MAKES MONEY?",
+   "vis": {
+    "type": "map",
+    "title": "Airline net profit by region, 2027 forecast",
+    "title_jp": "地域別の純利益(2027年予測)",
+    "markers": [
+     {
+      "label": "N. America $8.0bn",
+      "lat": 45,
+      "lon": -100,
+      "color": "navy"
+     },
+     {
+      "label": "Europe $5.5bn",
+      "lat": 50,
+      "lon": 5,
+      "color": "navy"
+     },
+     {
+      "label": "Asia Pacific $0.4bn",
+      "lat": 33,
+      "lon": 125,
+      "color": "red",
+      "dx": -120
+     },
+     {
+      "label": "Latin America −$0.5bn",
+      "lat": -15,
+      "lon": -60,
+      "color": "muted"
+     },
+     {
+      "label": "Africa −$0.1bn",
+      "lat": 2,
+      "lon": 20,
+      "color": "muted"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     5,
+     5
+    ]
+   },
+   "beats": [
+    {
+     "en": "Profits also differ a lot by region.",
+     "jp": "利益は、地域によっても大きく違います。",
+     "hl": [
+      "by region",
+      "地域"
+     ]
+    },
+    {
+     "en": "North American airlines may earn $8 billion, the most.",
+     "jp": "北米の航空会社は80億ドルで、最大の見通しです。",
+     "hl": [
+      "the most",
+      "最大"
+     ]
+    },
+    {
+     "en": "European airlines, $5.5 billion.",
+     "jp": "欧州は55億ドル。",
+     "hl": [
+      "$5.5 billion",
+      "55億ドル"
+     ]
+    },
+    {
+     "en": "But Asia Pacific, including Japan, may earn only $400 million.",
+     "jp": "でも日本を含むアジア太平洋は、わずか4億ドルの見通しです。",
+     "hl": [
+      "only $400 million",
+      "4億ドル"
+     ]
+    },
+    {
+     "en": "That's about 20 cents per passenger.",
+     "jp": "乗客1人あたり、約20セントです。",
+     "hl": [
+      "20 cents",
+      "20セント"
+     ]
+    },
+    {
+     "en": "Latin America and Africa may lose money.",
+     "jp": "中南米とアフリカは、赤字の見通しです。",
+     "hl": [
+      "lose money",
+      "赤字"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "japan",
+   "chapter": "AND JAPAN?",
+   "vis": {
+    "type": "bars",
+    "title": "JAL fuel surcharge, Japan–N. America/Europe (round trip)",
+    "title_jp": "JALの燃油サーチャージ 日本〜北米・欧州 往復(発券時期別)",
+    "items": [
+     {
+      "label": "Dec 2025–Jan 2026",
+      "value": 50000,
+      "display": "¥50,000",
+      "color": "muted"
+     },
+     {
+      "label": "Sep–Oct 2026",
+      "value": 100000,
+      "display": "¥100,000",
+      "color": "navy"
+     },
+     {
+      "label": "Nov–Dec 2026",
+      "value": 124000,
+      "display": "¥124,000",
+      "color": "red"
+     }
+    ],
+    "note": "Sources: traicy (Oct 20, 2025); Aviation Wire (Oct 15, 2026) — by ticketing date",
+    "at": [
+     1,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for travelers in Japan?",
+     "jp": "日本の旅行者・出張者には、どんな影響があるでしょうか。",
+     "hl": [
+      "travelers in Japan",
+      "日本の旅行者"
+     ]
+    },
+    {
+     "en": "Japanese airlines pass on fuel costs through a fuel surcharge.",
+     "jp": "日本の航空会社は、燃料費を燃油サーチャージとして上乗せします。",
+     "hl": [
+      "pass on",
+      "上乗せ"
+     ]
+    },
+    {
+     "en": "A year ago, JAL charged 50,000 yen for a US or Europe round trip.",
+     "jp": "1年前の発券分、JALの北米・欧州往復のサーチャージは5万円でした。",
+     "hl": [
+      "50,000 yen",
+      "5万円"
+     ]
+    },
+    {
+     "en": "For September and October tickets, it was 100,000 yen.",
+     "jp": "今年9〜10月の発券分は10万円。",
+     "hl": [
+      "100,000 yen",
+      "10万円"
+     ]
+    },
+    {
+     "en": "For November and December tickets, it's 124,000 yen.",
+     "jp": "11〜12月の発券分は12万4,000円です。",
+     "hl": [
+      "124,000 yen",
+      "12万4,000円"
+     ]
+    },
+    {
+     "en": "And a government fuel subsidy is keeping it one level lower.",
+     "jp": "それでも、国の燃料補助で1段階低く抑えられています。",
+     "hl": [
+      "one level lower",
+      "1段階低く"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Recheck travel budgets",
+      "jp": "出張予算を見直す",
+      "color": "navy"
+     },
+     {
+      "title": "Watch the ticket date",
+      "jp": "発券日で料金が変わる",
+      "color": "amber"
+     },
+     {
+      "title": "Fly or meet online?",
+      "jp": "対面かオンラインか",
+      "color": "navy"
+     },
+     {
+      "title": "Explain price changes",
+      "jp": "値上げは丁寧に説明",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ]
+    },
+    {
+     "en": "First, recheck your overseas travel budget for next year.",
+     "jp": "まず、来年の海外出張の予算を見直しましょう。",
+     "hl": [
+      "travel budget",
+      "出張の予算"
+     ]
+    },
+    {
+     "en": "Surcharges change every two months, based on the ticketing date.",
+     "jp": "サーチャージは2カ月ごとに見直され、発券日で決まります。",
+     "hl": [
+      "ticketing date",
+      "発券日"
+     ]
+    },
+    {
+     "en": "Ask your team: which trips really need to be in person?",
+     "jp": "どの出張が本当に対面で必要か、チームで話し合ってみましょう。",
+     "hl": [
+      "in person",
+      "対面"
+     ]
+    },
+    {
+     "en": "If your own costs rise, explain price changes clearly to customers.",
+     "jp": "自社のコストが上がったら、値上げの理由を顧客に丁寧に説明しましょう。",
+     "hl": [
+      "explain price changes",
+      "値上げの理由"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "versus",
+    "title": "The other side: demand is strong (2027 forecast)",
+    "title_jp": "別の見方:需要は強い(2027年予測)",
+    "left": {
+     "title": "Passengers",
+     "jp": "旅客数",
+     "value": "5.1bn",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Seats filled",
+     "jp": "座席の埋まり具合",
+     "value": "83.5%",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "But there's another side to the story.",
+     "jp": "でも、別の見方もあります。",
+     "hl": [
+      "another side",
+      "別の見方"
+     ]
+    },
+    {
+     "en": "IATA expects 5.1 billion passengers in 2027, up 2.2 percent.",
+     "jp": "IATAは、2027年の旅客数を51億人、2.2%増と予測しています。",
+     "hl": [
+      "5.1 billion passengers",
+      "51億人"
+     ]
+    },
+    {
+     "en": "Planes are 83.5 percent full, near record levels.",
+     "jp": "座席の83.5%が埋まり、過去最高に近い水準です。",
+     "hl": [
+      "near record levels",
+      "過去最高に近い"
+     ]
+    },
+    {
+     "en": "Skift reports jet fuel prices have eased from their October high.",
+     "jp": "Skiftによると、ジェット燃料の価格は10月の高値から下がっています。",
+     "hl": [
+      "eased",
+      "下がって"
+     ]
+    },
+    {
+     "en": "If fuel keeps falling, profits could recover faster than expected.",
+     "jp": "燃料安が続けば、利益は予想より早く戻るかもしれません。",
+     "hl": [
+      "recover faster",
+      "早く戻る"
+     ]
+    },
+    {
+     "en": "Still, IATA warns that airlines are vulnerable to new shocks.",
+     "jp": "それでもIATAは、新たなショックに弱い状態だと警告しています。",
+     "hl": [
+      "vulnerable",
+      "弱い"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "be squeezed",
+      "jp": "(利益などが)圧迫される",
+      "key": "squeezed",
+      "ex": "Our margins are being squeezed by higher costs.",
+      "ex_jp": "コスト高で利益率が圧迫されています。"
+     },
+     {
+      "en": "outpace",
+      "jp": "〜を上回るペースで伸びる",
+      "key": "outpacing",
+      "ex": "Costs are outpacing sales this quarter.",
+      "ex_jp": "今四半期は、コストの伸びが売上を上回っています。"
+     },
+     {
+      "en": "pass on A to B",
+      "jp": "AをBに転嫁する",
+      "key": "pass on",
+      "ex": "We may need to pass on the higher costs to customers.",
+      "ex_jp": "コスト増を顧客に転嫁する必要があるかもしれません。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1
+    },
+    {
+     "en": "be squeezed.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "be squeezed",
+      ""
+     ],
+     "step": "say",
+     "ph": 0
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5
+    },
+    {
+     "en": "Our margins are being squeezed by higher costs.",
+     "jp": "コスト高で利益率が圧迫されています。",
+     "hl": [
+      "squeezed",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0
+    },
+    {
+     "en": "Our margins are being squeezed by higher costs.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "squeezed",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0
+    },
+    {
+     "en": "outpace.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "outpace",
+      ""
+     ],
+     "step": "say",
+     "ph": 1
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5
+    },
+    {
+     "en": "Costs are outpacing sales this quarter.",
+     "jp": "今四半期は、コストの伸びが売上を上回っています。",
+     "hl": [
+      "outpacing",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1
+    },
+    {
+     "en": "Costs are outpacing sales this quarter.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "outpacing",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0
+    },
+    {
+     "en": "pass on A to B.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "pass on A to B",
+      ""
+     ],
+     "step": "say",
+     "ph": 2
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5
+    },
+    {
+     "en": "We may need to pass on the higher costs to customers.",
+     "jp": "コスト増を顧客に転嫁する必要があるかもしれません。",
+     "hl": [
+      "pass on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2
+    },
+    {
+     "en": "We may need to pass on the higher costs to customers.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "pass on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "be squeezed",
+     "outpace",
+     "pass on A to B"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "title": "Full Planes, Thin Profits|満席なのに儲からない。航空会社の利益が細る理由【英語で学ぶ世界経済】",
+  "summary": "世界の航空会社の業界団体IATAは2026年12月8日、2027年の業界全体の純利益が139億ドル(純利益率1.1%)にとどまるとの見通しを発表しました。乗客1人あたりの純利益は2.70ドルで、2025年の8.90ドルから大きく減ります。売上は8.4%増の約1.3兆ドルと伸びる一方、費用は9.4%増。燃料費は過去最高の4,380億ドル(費用の34.3%)に膨らみ、新しい機体は1万8,000機超が未納のままで、燃費の悪い古い機体を使い続けざるを得ません。日本を含むアジア太平洋の純利益は4億ドルの見通しです。日本発の燃油サーチャージ(JAL、北米・欧州往復)は、1年前の5万円から11〜12月発券分で12万4,000円に。旅客数は51億人と需要は強いという別の見方も含め、英語ナレーションと英日字幕で解説します。投資を勧めるものではありません。",
+  "phrases": [
+   [
+    "be squeezed",
+    "(利益などが)圧迫される"
+   ],
+   [
+    "outpace",
+    "〜を上回るペースで伸びる"
+   ],
+   [
+    "pass on A to B",
+    "AをBに転嫁する"
+   ]
+  ],
+  "sources": [
+   [
+    "IATA (2026-12-08): Airline Margins Will Be Squeezed in 2027",
+    "https://www.iata.org/en/pressroom/2026-releases/12-08-airline-margins-will-be-squeezed-in-2027/"
+   ],
+   [
+    "Aviation Wire (2026-12-08): IATA 2027年の航空業界見通し",
+    "https://www.aviationwire.jp/archives/356033"
+   ],
+   [
+    "traicy (2026-12-08): IATA、2027年の航空業界の純利益は139億米ドルの見通し",
+    "https://www.traicy.com/posts/20261208395591/"
+   ],
+   [
+    "Leeham News (2026-12-08): Global Airlines Vulnerable to Further Shocks in 2027: IATA",
+    "https://leehamnews.com/2026/12/08/global-airlines-vulnerable-to-another-shock-in-2027-iata/"
+   ],
+   [
+    "Skift (2026-12-08): The Airline Profit Squeeze Is About to Get Worse",
+    "https://skift.com/2026/12/08/the-airline-profit-squeeze-is-about-to-get-worse/"
+   ],
+   [
+    "Aviation Wire (2026-10-15): JAL、11-12月サーチャージ引き上げ 欧米往復12.4万円に",
+    "https://www.aviationwire.jp/archives/352484"
+   ],
+   [
+    "トラベルボイス (2026-10-16): ANAとJAL、燃油サーチャージを引上げ、2026年11月発券分から",
+    "https://www.travelvoice.jp/20261016-160688/print"
+   ],
+   [
+    "traicy (2025-10-20): JAL、燃油サーチャージを同額継続 12月以降発券分、欧米往復5万円",
+    "https://www.traicy.com/?p=353950"
+   ],
+   [
+    "JAL: 国際線「燃油特別付加運賃」のご案内",
+    "https://www.jal.co.jp/jp/ja/inter/fare/fuel/detail_overseas.html?m=other_notice"
+   ]
+  ],
+  "tags": [
+   "航空会社",
+   "IATA",
+   "燃油サーチャージ",
+   "燃料費",
+   "JAL",
+   "ANA",
+   "出張",
+   "ビジネス英語",
+   "英語学習",
+   "世界経済",
+   "経済ニュース"
+  ],
+  "thumb": "studio/thumb/airline-squeeze.jpg",
+  "short": {
+   "file": "short.mp4",
+   "title": "「コストを価格に転嫁する」。英語で言うと? #ビジネス英語 #shorts",
+   "ig_caption": "「コストを転嫁する」、英語で何と言う?\n\n✅ pass on A to B\nAをBに転嫁する\n\n例文:We may need to pass on the higher costs to customers.\n(コスト増を顧客に転嫁する必要があるかもしれません。)\n\nJALの北米・欧州往復の燃油サーチャージは、1年前の5万円から11〜12月発券分で12万4,000円に。燃料費の上昇を運賃に転嫁しています。\n📌 保存して、次の会議前に見返そう\n▼ くわしい解説はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #航空会社 #燃油サーチャージ #経済ニュース #英日字幕"
+  },
+  "carousel_caption": "飛行機はほぼ満席なのに、世界の航空会社の利益は乗客1人あたり2.70ドルまで細る見通し(IATA、2027年予測)。燃料費が過去最高に膨らみ、新しい機体も足りません。\n\nこのニュースから、会議で使える英語を3つ。\n\n1️⃣ be squeezed\n(利益などが)圧迫される\n\n2️⃣ outpace\n〜を上回るペースで伸びる\n\n3️⃣ pass on A to B\nAをBに転嫁する\n\n📌 保存して、次の会議の前に見返そう\n▼ 英語ナレーションの解説動画はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #航空会社 #燃油サーチャージ #経済ニュース #英語フレーズ"
+ },
+ "carousel": {
+  "cover": "満席なのに<br><span style='color:#DE4A28'>儲からない</span>",
+  "num": "$2.70",
+  "numSub": "航空会社の乗客1人あたり純利益(2027年予測)",
+  "src": "Source: IATA (Dec 8, 2026)",
+  "phrases": [
+   {
+    "en": "be squeezed",
+    "jp": "(利益などが)圧迫される",
+    "key": "squeezed",
+    "ex": "Our margins are being squeezed by higher costs.",
+    "ex_jp": "コスト高で利益率が圧迫されています。"
+   },
+   {
+    "en": "outpace",
+    "jp": "〜を上回るペースで伸びる",
+    "key": "outpacing",
+    "ex": "Costs are outpacing sales this quarter.",
+    "ex_jp": "今四半期は、コストの伸びが売上を上回っています。"
+   },
+   {
+    "en": "pass on A to B",
+    "jp": "AをBに転嫁する",
+    "key": "pass on",
+    "ex": "We may need to pass on the higher costs to customers.",
+    "ex_jp": "コスト増を顧客に転嫁する必要があるかもしれません。"
+   }
+  ]
+ }
+}
