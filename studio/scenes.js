@@ -505,6 +505,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "barrels") extra = barrelsArt(svg, 1420, 600);
   if (v.art === "work") extra = workArt(svg, 1400, 560);
   if (v.art === "jet") extra = jetArt(svg, 1400, 560);
+  if (v.art === "debt") extra = debtArt(svg, 1400, 560);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1317,5 +1318,32 @@ function jetArt(svg, ox, oy) {
     const left = 6 - Math.round(4 * f);
     coins.forEach((o, k) => { o.c.setAttribute("opacity", k < left ? E.ease((ts - 0.3 - k * 0.15) / 0.3) : 0);
       o.c.setAttribute("transform", `translate(${ox + 210},${o.y})`); });
+  } };
+}
+
+// ---------------------------------------------------------------- added 2026-12-13 (debt-mountain): debtArt
+// debtArt: a mountain of IOU blocks (GOV navy / CORP blue / AI red) stacks up; a red "RATES" arrow climbs beside it.
+function debtArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 190, rx: 360, ry: 44, fill: "#000", opacity: .07 }, g);
+  const rows = [5, 4, 3, 2, 1], bw = 116, bh = 62, blocks = [];
+  const kinds = [["GOV", "#1A365D"], ["CORP", "#2C4F80"], ["AI", "#DE4A28"]];
+  let k = 0;
+  rows.forEach((n, r) => { for (let i = 0; i < n; i++) {
+    const [lab, col] = kinds[(i + r * 2) % 3], b = E.el("g", {}, g);
+    E.el("rect", { x: -bw / 2, y: -bh, width: bw - 6, height: bh - 6, rx: 8, fill: col }, b);
+    E.el("text", { x: -3, y: -bh / 2 + 7, "text-anchor": "middle", "font-size": 24, "font-weight": 900, fill: "#F7F5F0", "font-family": "Inter" }, b).textContent = lab;
+    blocks.push({ b, x: ox - 60 + (i - (n - 1) / 2) * bw, y: oy + 170 - r * bh, k: k++ });
+  } });
+  const ax = ox + 290, arr = E.el("g", {}, g);
+  E.el("line", { x1: 0, y1: 0, x2: 0, y2: -230, stroke: "#DE4A28", "stroke-width": 14, "stroke-linecap": "round" }, arr);
+  E.el("polygon", { points: "-30,-220 30,-220 0,-270", fill: "#DE4A28" }, arr);
+  E.el("text", { x: 0, y: 44, "text-anchor": "middle", "font-size": 28, "font-weight": 900, fill: "#DE4A28", "font-family": "Inter" }, arr).textContent = "RATES ↑";
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    blocks.forEach(o => { const q = E.back((ts - 0.3 - o.k * 0.16) / 0.45);
+      o.b.setAttribute("opacity", E.clamp(q * 2)); o.b.setAttribute("transform", `translate(${o.x},${o.y - (1 - E.clamp(q)) * 80})`); });
+    const p = E.easeIO((ts - 1.6) / 1.2);
+    arr.setAttribute("opacity", E.clamp(p * 2)); arr.setAttribute("transform", `translate(${ax},${oy + 150 + (1 - p) * 60})`);
   } };
 }
