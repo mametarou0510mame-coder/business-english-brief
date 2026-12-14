@@ -506,6 +506,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "work") extra = workArt(svg, 1400, 560);
   if (v.art === "jet") extra = jetArt(svg, 1400, 560);
   if (v.art === "debt") extra = debtArt(svg, 1400, 560);
+  if (v.art === "burger") extra = burgerArt(svg, 1400, 520);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1345,5 +1346,46 @@ function debtArt(svg, ox, oy) {
       o.b.setAttribute("opacity", E.clamp(q * 2)); o.b.setAttribute("transform", `translate(${o.x},${o.y - (1 - E.clamp(q)) * 80})`); });
     const p = E.easeIO((ts - 1.6) / 1.2);
     arr.setAttribute("opacity", E.clamp(p * 2)); arr.setAttribute("transform", `translate(${ax},${oy + 150 + (1 - p) * 60})`);
+  } };
+}
+
+// ---------------------------------------------------------------- added 2026-12-14 (appetite-shift): burgerArt
+// burgerArt: a big "MAXI" burger with fries and drink shrinks to a smaller portion; a green "PROTEIN ↑" pill pops in.
+function burgerArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 200, rx: 360, ry: 40, fill: "#000", opacity: .07 }, g);
+  const meal = E.el("g", {}, g);
+  // fries box (left)
+  const fr = E.el("g", { transform: "translate(-250,60)" }, meal);
+  for (let k = 0; k < 6; k++) E.el("rect", { x: -54 + k * 19, y: -150 + (k % 2) * 18, width: 16, height: 120, rx: 4, fill: "#F2B33D" }, fr);
+  E.el("path", { d: "M-70,-60 L70,-60 L54,120 L-54,120 Z", fill: "#DE4A28" }, fr);
+  E.el("text", { x: 0, y: 40, "text-anchor": "middle", "font-size": 30, "font-weight": 900, fill: "#F7F5F0", "font-family": "Inter" }, fr).textContent = "XL";
+  // drink (right)
+  const dr = E.el("g", { transform: "translate(250,40)" }, meal);
+  E.el("line", { x1: 10, y1: -170, x2: 30, y2: -250, stroke: "#1A365D", "stroke-width": 10, "stroke-linecap": "round" }, dr);
+  E.el("path", { d: "M-62,-170 L62,-170 L48,140 L-48,140 Z", fill: "#fff", stroke: "#1A365D", "stroke-width": 8 }, dr);
+  E.el("rect", { x: -70, y: -186, width: 140, height: 22, rx: 8, fill: "#1A365D" }, dr);
+  E.el("rect", { x: -40, y: -60, width: 80, height: 60, rx: 10, fill: "#DE4A28" }, dr);
+  // burger (center)
+  const bu = E.el("g", {}, meal);
+  E.el("path", { d: "M-170,-20 C-170,-150 170,-150 170,-20 Z", fill: "#E0A453", stroke: "#B9772E", "stroke-width": 6 }, bu);
+  for (let k = 0; k < 7; k++) E.el("ellipse", { cx: -110 + k * 36, cy: -70 - (k % 2) * 22, rx: 7, ry: 4, fill: "#FFF3D6" }, bu);
+  E.el("path", { d: "M-180,-20 Q-150,10 -120,-14 Q-90,14 -60,-14 Q-30,14 0,-14 Q30,14 60,-14 Q90,14 120,-14 Q150,10 180,-20 Z", fill: "#5FA35A" }, bu);
+  E.el("rect", { x: -175, y: -10, width: 350, height: 16, rx: 6, fill: "#F2B33D" }, bu);
+  E.el("rect", { x: -172, y: 6, width: 344, height: 52, rx: 26, fill: "#6B3A22" }, bu);
+  E.el("rect", { x: -172, y: 62, width: 344, height: 48, rx: 24, fill: "#6B3A22" }, bu);
+  E.el("path", { d: "M-170,112 L170,112 C170,160 -170,160 -170,112 Z", fill: "#E0A453", stroke: "#B9772E", "stroke-width": 6 }, bu);
+  const lab = E.el("text", { x: ox, y: oy - 250, "text-anchor": "middle", "font-size": 44, "font-weight": 900, fill: "#1A365D", "font-family": "Inter" }, g);
+  const pill = E.el("g", {}, g);
+  E.el("rect", { x: -130, y: -34, width: 260, height: 68, rx: 34, fill: "#2E8B57" }, pill);
+  E.el("text", { x: 0, y: 13, "text-anchor": "middle", "font-size": 34, "font-weight": 900, fill: "#fff", "font-family": "Inter" }, pill).textContent = "PROTEIN ↑";
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    const s = 1 - 0.38 * E.easeIO((ts - 1.6) / 1.4);
+    meal.setAttribute("transform", `translate(${ox},${oy + 40}) scale(${s})`);
+    lab.textContent = s > 0.8 ? "MAXI MEAL" : "SMALLER BITES";
+    lab.setAttribute("fill", s > 0.8 ? "#1A365D" : "#DE4A28");
+    const p = E.back((ts - 2.8) / 0.5);
+    pill.setAttribute("opacity", E.clamp(p * 2)); pill.setAttribute("transform", `translate(${ox + 200},${oy + 170}) scale(${0.6 + 0.4 * E.clamp(p)})`);
   } };
 }
