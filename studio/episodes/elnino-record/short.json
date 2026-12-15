@@ -1,0 +1,132 @@
+{
+ "title": "The Record El Niño (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'>コストに<br>「<b>連鎖的な影響</b>」英語で?</div><div class='e'>ripple effect</div>"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "East Pacific sea temperature vs normal, Nov 2026",
+    "value": 4.6,
+    "decimals": 1,
+    "prefix": "+",
+    "suffix": "°C",
+    "tag": "Highest since 1949",
+    "sub": "監視海域(NINO.3)の海面水温の平年差",
+    "src": "Source: Japan Meteorological Agency (Dec 10, 2026)",
+    "art": "ocean",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "The Pacific Ocean is unusually hot.",
+     "jp": "太平洋が異常に熱くなっています。",
+     "hl": [
+      "unusually hot",
+      "異常に熱く"
+     ]
+    },
+    {
+     "en": "Sea temperatures are 4.6 degrees above normal.",
+     "jp": "海面水温は平年より4.6度高い。",
+     "hl": [
+      "4.6 degrees",
+      "4.6度"
+     ]
+    },
+    {
+     "en": "That's a record, says Japan's weather agency.",
+     "jp": "気象庁によると、過去最高です。",
+     "hl": [
+      "a record",
+      "過去最高"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "chapter": "",
+   "vis": {
+    "type": "flow",
+    "title": "A ripple effect",
+    "title_jp": "連鎖的な影響",
+    "items": [
+     {
+      "title": "Warm ocean",
+      "jp": "海が暖まる",
+      "color": "navy"
+     },
+     {
+      "title": "Rain shifts",
+      "jp": "雨が変わる",
+      "color": "amber"
+     },
+     {
+      "title": "Crops & prices",
+      "jp": "作物と価格へ",
+      "color": "red"
+     }
+    ],
+    "at": [
+     0,
+     1,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "This El Niño has a ripple effect.",
+     "jp": "このエルニーニョは、連鎖的に影響を広げます。",
+     "hl": [
+      "ripple effect",
+      "連鎖的"
+     ]
+    },
+    {
+     "en": "Warm water moves the rain, then crops and prices feel it.",
+     "jp": "暖かい海が雨を動かし、作物と価格に響きます。",
+     "hl": [
+      "crops and prices",
+      "作物と価格"
+     ]
+    },
+    {
+     "en": "At work: The drought could have a ripple effect on our costs.",
+     "jp": "仕事なら「干ばつはうちのコストに連鎖的な影響を及ぼすかも」。",
+     "hl": [
+      "ripple effect",
+      "連鎖的な影響"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "The record El Niño.",
+    "jp": "過去最強のエルニーニョ",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "What does it mean for Japan? Watch the full video.",
+     "jp": "日本にはどんな影響があるのか。くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}

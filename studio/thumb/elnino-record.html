@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0} #t{position:relative;width:1280px;height:720px;overflow:hidden;background:#F7F5F0;font-family:Inter,"Noto Sans CJK JP",sans-serif;
+background-image:linear-gradient(#ECE8E0 1px,transparent 1px),linear-gradient(90deg,#ECE8E0 1px,transparent 1px);background-size:48px 48px}
+.a{position:absolute}
+.l1{left:56px;top:70px;font:900 108px "Noto Sans CJK JP";color:#1C1C1E;line-height:1.08;letter-spacing:-.02em}
+.l1 b{color:#DE4A28}
+.num{left:60px;top:345px;font:900 112px Inter;color:#DE4A28;letter-spacing:-.03em}
+.sub{left:64px;top:492px;font:700 34px "Noto Sans CJK JP";color:#606068}
+.pill{left:60px;top:560px;background:#1A365D;color:#fff;font:800 46px Inter;border-radius:44px;padding:10px 34px}
+.logo{left:40px;top:24px;display:flex;gap:10px;align-items:center;font:700 22px Inter;color:#1C1C1E}
+.logo i{width:34px;height:34px;border-radius:8px;background:#DE4A28;color:#fff;display:grid;place-items:center;font:900 22px Inter;font-style:normal}
+.tag{right:36px;top:26px;background:#DE4A28;color:#fff;font:900 30px "Noto Sans CJK JP";border-radius:12px;padding:6px 18px;transform:rotate(3deg)}
+</style></head><body><div id="t">
+<svg class="a" style="left:0;top:0" width="1280" height="720" id="s"></svg>
+<div class="a logo"><i>B</i>Business English Brief</div>
+<div class="a l1">過去最強の<br><b>エルニーニョ</b></div>
+<div class="a num">+4.6℃</div>
+<div class="a sub">海面水温の平年差・1949年以降で最高</div>
+<div class="a pill">ripple effect</div>
+<div class="a tag">英語で学ぶ世界経済</div>
+</div>
+<script>
+const s=document.getElementById('s'),ns='http://www.w3.org/2000/svg';
+function el(t,a,p){const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);(p||s).appendChild(n);return n}
+const G=el('g',{transform:'translate(1000,380) scale(.6)'});
+// sun
+const su=el('g',{transform:'translate(-150,-230)'},G);
+el('circle',{cx:0,cy:0,r:80,fill:'#FFAA3C'},su);
+for(let k=0;k<10;k++){const a=k*Math.PI/5;el('line',{x1:100*Math.cos(a),y1:100*Math.sin(a),x2:135*Math.cos(a),y2:135*Math.sin(a),stroke:'#FFAA3C','stroke-width':12,'stroke-linecap':'round'},su)}
+// waves
+for(let k=0;k<4;k++){let d=`M-330,${30+k*58}`;for(let i=0;i<8;i++)d+=' q 22,-28 44,0 q 22,28 44,0';el('path',{d,fill:'none',stroke:k<2?'#DE4A28':'#E8774F','stroke-width':16,'stroke-linecap':'round'},G)}
+// thermometer
+const th=el('g',{transform:'translate(220,-150)'},G);
+el('rect',{x:-30,y:-170,width:60,height:300,rx:30,fill:'#fff',stroke:'#1A365D','stroke-width':9},th);
+el('rect',{x:-14,y:-150,width:28,height:290,rx:14,fill:'#DE4A28'},th);
+el('circle',{cx:0,cy:165,r:52,fill:'#DE4A28',stroke:'#1A365D','stroke-width':9},th);
+for(let k=0;k<5;k++)el('line',{x1:30,x2:58,y1:-130+k*55,y2:-130+k*55,stroke:'#1A365D','stroke-width':6},th);
+el('text',{x:-60,y:320,'text-anchor':'middle','font-size':44,'font-weight':900,fill:'#1A365D','font-family':'Inter'},G).textContent='PACIFIC OCEAN';
+</script></body></html>

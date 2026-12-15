@@ -507,6 +507,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "jet") extra = jetArt(svg, 1400, 560);
   if (v.art === "debt") extra = debtArt(svg, 1400, 560);
   if (v.art === "burger") extra = burgerArt(svg, 1400, 520);
+  if (v.art === "ocean") extra = oceanArt(svg, 1400, 540);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1387,5 +1388,33 @@ function burgerArt(svg, ox, oy) {
     lab.setAttribute("fill", s > 0.8 ? "#1A365D" : "#DE4A28");
     const p = E.back((ts - 2.8) / 0.5);
     pill.setAttribute("opacity", E.clamp(p * 2)); pill.setAttribute("transform", `translate(${ox + 200},${oy + 170}) scale(${0.6 + 0.4 * E.clamp(p)})`);
+  } };
+}
+
+// ocean: warm sea (waves turning red) + sun + rising thermometer (bigstat art="ocean")
+function oceanArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  const sun = E.el("g", {}, g);
+  E.el("circle", { cx: 0, cy: 0, r: 70, fill: "#FFAA3C" }, sun);
+  for (let k = 0; k < 10; k++) { const a = k * Math.PI / 5; E.el("line", { x1: 90 * Math.cos(a), y1: 90 * Math.sin(a), x2: 120 * Math.cos(a), y2: 120 * Math.sin(a), stroke: "#FFAA3C", "stroke-width": 10, "stroke-linecap": "round" }, sun); }
+  const waves = [0, 1, 2, 3].map(k => {
+    let d = `M${ox - 330},${oy + 20 + k * 52}`;
+    for (let i = 0; i < 8; i++) d += ` q 22,-26 44,0 q 22,26 44,0`;
+    return E.el("path", { d, fill: "none", "stroke-width": 14, "stroke-linecap": "round" }, g);
+  });
+  const th = E.el("g", { transform: `translate(${ox + 250},${oy - 150})` }, g);
+  E.el("rect", { x: -26, y: -150, width: 52, height: 270, rx: 26, fill: "#fff", stroke: "#1A365D", "stroke-width": 8 }, th);
+  E.el("circle", { cx: 0, cy: 150, r: 46, fill: "#DE4A28", stroke: "#1A365D", "stroke-width": 8 }, th);
+  const merc = E.el("rect", { x: -12, width: 24, rx: 12, fill: "#DE4A28" }, th);
+  for (let k = 0; k < 5; k++) E.el("line", { x1: 26, x2: 50, y1: -110 + k * 50, y2: -110 + k * 50, stroke: "#1A365D", "stroke-width": 5 }, th);
+  const lab = E.el("text", { x: ox - 60, y: oy + 270, "text-anchor": "middle", "font-size": 38, "font-weight": 900, fill: "#1A365D", "font-family": "Inter" }, g);
+  lab.textContent = "PACIFIC OCEAN";
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    sun.setAttribute("transform", `translate(${ox - 150},${oy - 220}) rotate(${ts * 12})`);
+    const p = E.easeIO((ts - 0.8) / 2.2);
+    const mix = (a, b) => Math.round(a + (b - a) * p);
+    waves.forEach((w, k) => { w.setAttribute("stroke", `rgb(${mix(26, 222)},${mix(54, 74)},${mix(93, 40)})`); w.setAttribute("transform", `translate(${Math.sin(ts * 1.6 + k) * 14},0)`); });
+    const h = 60 + 190 * p; merc.setAttribute("y", 150 - h); merc.setAttribute("height", h);
   } };
 }
