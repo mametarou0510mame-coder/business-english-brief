@@ -508,6 +508,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "debt") extra = debtArt(svg, 1400, 560);
   if (v.art === "burger") extra = burgerArt(svg, 1400, 520);
   if (v.art === "ocean") extra = oceanArt(svg, 1400, 540);
+  if (v.art === "factory") extra = factoryArt(svg, 1400, 560);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1416,5 +1417,35 @@ function oceanArt(svg, ox, oy) {
     const mix = (a, b) => Math.round(a + (b - a) * p);
     waves.forEach((w, k) => { w.setAttribute("stroke", `rgb(${mix(26, 222)},${mix(54, 74)},${mix(93, 40)})`); w.setAttribute("transform", `translate(${Math.sin(ts * 1.6 + k) * 14},0)`); });
     const h = 60 + 190 * p; merc.setAttribute("y", 150 - h); merc.setAttribute("height", h);
+  } };
+}
+
+// factory with a mood gauge (added 2026-12-16 for tankan-mood)
+function factoryArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 190, rx: 380, ry: 40, fill: "#000", opacity: .07 }, g);
+  const f = E.el("g", {}, g);
+  E.el("rect", { x: ox - 300, y: oy - 10, width: 600, height: 190, fill: "#D6DAE2", stroke: "#1A365D", "stroke-width": 7 }, f);
+  for (let k = 0; k < 4; k++) E.el("path", { d: `M${ox - 300 + k * 150},${oy - 10} l75,-70 l75,70 Z`, fill: "#96A0B2", stroke: "#1A365D", "stroke-width": 7, "stroke-linejoin": "round" }, f);
+  const stacks = [ox - 230, ox - 150].map(x => { E.el("rect", { x: x - 22, y: oy - 200, width: 44, height: 190, fill: "#BAC2D0", stroke: "#1A365D", "stroke-width": 7 }, f); return x; });
+  const wins = [];
+  for (let k = 0; k < 6; k++) wins.push(E.el("rect", { x: ox - 270 + k * 92, y: oy + 50, width: 60, height: 50, rx: 6, fill: "#7C8496" }, f));
+  E.el("rect", { x: ox + 170, y: oy + 110, width: 80, height: 70, fill: "#1A365D" }, f);
+  const puffs = [];
+  stacks.forEach((x, i) => { for (let k = 0; k < 3; k++) puffs.push({ c: E.el("circle", { cx: x, cy: oy - 220, r: 22, fill: "#C8CCD4" }, g), x, k, i }); });
+  // gauge
+  const ga = E.el("g", { transform: `translate(${ox + 150},${oy - 210})` }, g);
+  E.el("path", { d: "M-130,0 A130,130 0 0 1 130,0", fill: "none", stroke: "#E4E0D8", "stroke-width": 30 }, ga);
+  E.el("path", { d: "M-130,0 A130,130 0 0 1 -92,-92", fill: "none", stroke: "#8E8E96", "stroke-width": 30 }, ga);
+  E.el("path", { d: "M92,-92 A130,130 0 0 1 130,0", fill: "none", stroke: "#DE4A28", "stroke-width": 30 }, ga);
+  const needle = E.el("line", { x1: 0, y1: 0, x2: 0, y2: -110, stroke: "#1C1C1E", "stroke-width": 10, "stroke-linecap": "round" }, ga);
+  E.el("circle", { cx: 0, cy: 0, r: 16, fill: "#1C1C1E" }, ga);
+  E.el("text", { x: 0, y: 60, "text-anchor": "middle", "font-size": 34, "font-weight": 900, fill: "#1A365D", "font-family": "Inter" }, ga).textContent = "BUSINESS MOOD";
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    const p = E.easeIO((ts - 0.6) / 2.2);
+    needle.setAttribute("transform", `rotate(${-80 + 140 * p})`);
+    wins.forEach((w, k) => w.setAttribute("fill", p > (k + 1) / 7 ? "#FFAA3C" : "#7C8496"));
+    puffs.forEach(q => { const t = ((ts * 0.5 + q.k / 3 + q.i * 0.15) % 1); q.c.setAttribute("cy", oy - 220 - t * 120); q.c.setAttribute("cx", q.x + t * 40); q.c.setAttribute("r", 16 + t * 22); q.c.setAttribute("opacity", (1 - t) * 0.8 * E.ease((ts - 0.3) / 0.5)); });
   } };
 }

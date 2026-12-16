@@ -1,0 +1,124 @@
+{
+ "title": "Japan's Factories Are Upbeat (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'>取引先が<br>「<b>前向き</b>」英語で?</div><div class='e'>upbeat</div>"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Japan's big manufacturers: business mood, Dec 2026",
+    "value": 27,
+    "prefix": "+",
+    "tag": "Highest since 1991",
+    "sub": "日銀短観・大企業製造業の業況判断DI",
+    "src": "Source: Bank of Japan Tankan (Dec 14, 2026), via OANDA Lab",
+    "art": "factory",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "Japan's big factories are in a good mood.",
+     "jp": "日本の大手メーカーの景況感が良くなっています。",
+     "hl": [
+      "good mood",
+      "景況感"
+     ]
+    },
+    {
+     "en": "The Bank of Japan's survey score hit plus 27.",
+     "jp": "日銀の短観で、指数はプラス27に。",
+     "hl": [
+      "plus 27",
+      "プラス27"
+     ]
+    },
+    {
+     "en": "That's the highest since 1991.",
+     "jp": "1991年以来の高さです。",
+     "hl": [
+      "since 1991",
+      "1991年以来"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "catch",
+   "chapter": "",
+   "vis": {
+    "type": "versus",
+    "title": "Large manufacturers: now vs. three months ahead",
+    "title_jp": "大企業製造業:いまと3か月後の見通し",
+    "left": {
+     "title": "Now",
+     "jp": "現在",
+     "value": "+27",
+     "color": "red"
+    },
+    "right": {
+     "title": "3 months ahead",
+     "jp": "先行き",
+     "value": "+23",
+     "color": "navy"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "Firms are upbeat about today.",
+     "jp": "企業は、いまについては前向きです。",
+     "hl": [
+      "upbeat",
+      "前向き"
+     ]
+    },
+    {
+     "en": "But they expect the mood to cool in three months.",
+     "jp": "でも、3か月後には冷えると見ています。",
+     "hl": [
+      "cool",
+      "冷える"
+     ]
+    },
+    {
+     "en": "At work: Our clients are more upbeat than last year.",
+     "jp": "仕事なら「取引先は昨年より前向きです」。",
+     "hl": [
+      "upbeat",
+      "前向き"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "Japan's factories are upbeat.",
+    "jp": "企業の景況感が35年ぶりの高さ",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Why are firms careful about next year? Watch the full video.",
+     "jp": "なぜ来年には慎重なのか。くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}
