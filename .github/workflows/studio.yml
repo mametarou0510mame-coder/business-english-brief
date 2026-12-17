@@ -27,8 +27,8 @@ jobs:
           for i in 1 2 3; do timeout 600 sudo apt-get update -qq -o Acquire::Retries=3 && timeout 900 sudo apt-get install -y -qq -o Acquire::Retries=3 ffmpeg fonts-inter fonts-noto-cjk > /dev/null && break; done
           pip install -q playwright
           sudo apt-get install -y -qq espeak-ng > /dev/null
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro>=0.9" soundfile
+          pip install -q "torch==2.9.1" --index-url https://download.pytorch.org/whl/cpu  # pinned 2026-12-17: newer torch dropped torch.jit.script (breaks spacy-curated-transformers)
+          pip install -q "kokoro>=0.9" soundfile "torch==2.9.1" --extra-index-url https://download.pytorch.org/whl/cpu
           python -m playwright install --with-deps chromium > /dev/null
       - name: Render
         env:
