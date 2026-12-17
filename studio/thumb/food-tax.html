@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0} #t{position:relative;width:1280px;height:720px;overflow:hidden;background:#F7F5F0;font-family:Inter,"Noto Sans CJK JP",sans-serif;
+background-image:linear-gradient(#ECE8E0 1px,transparent 1px),linear-gradient(90deg,#ECE8E0 1px,transparent 1px);background-size:48px 48px}
+.a{position:absolute}
+.l1{left:56px;top:70px;font:900 104px "Noto Sans CJK JP";color:#1C1C1E;line-height:1.08;letter-spacing:-.02em}
+.l1 b{color:#DE4A28}
+.num{left:60px;top:345px;font:900 112px Inter;color:#DE4A28;letter-spacing:-.03em}
+.sub{left:64px;top:492px;font:700 34px "Noto Sans CJK JP";color:#606068}
+.pill{left:60px;top:560px;background:#1A365D;color:#fff;font:800 46px Inter;border-radius:44px;padding:10px 34px}
+.logo{left:40px;top:24px;display:flex;gap:10px;align-items:center;font:700 22px Inter;color:#1C1C1E}
+.logo i{width:34px;height:34px;border-radius:8px;background:#DE4A28;color:#fff;display:grid;place-items:center;font:900 22px Inter;font-style:normal}
+.tag{right:36px;top:26px;background:#DE4A28;color:#fff;font:900 30px "Noto Sans CJK JP";border-radius:12px;padding:6px 18px;transform:rotate(3deg)}
+</style></head><body><div id="t">
+<svg class="a" style="left:0;top:0" width="1280" height="720" id="s"></svg>
+<div class="a logo"><i>B</i>Business English Brief</div>
+<div class="a l1">食料品の<br>消費税が<b>下がる</b></div>
+<div class="a num">8%→1%</div>
+<div class="a sub">2027年4月から2年間 / 値段は本当に下がる?</div>
+<div class="a pill">pass on</div>
+<div class="a tag">英語で学ぶ世界経済</div>
+</div>
+<script>
+const s=document.getElementById('s'),ns='http://www.w3.org/2000/svg';
+function el(t,a,p){const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);(p||s).appendChild(n);return n}
+function tx(x,y,t,a,p){const n=el('text',Object.assign({x,y,'font-family':'Inter','font-weight':800,'font-size':30,fill:'#1C1C1E'},a),p);n.textContent=t;return n}
+const G=el('g',{transform:'translate(1010,400) rotate(4) scale(.95)'});
+el('ellipse',{cx:0,cy:290,rx:230,ry:26,fill:'#000',opacity:.08},G);
+let z='M-180,-260 L180,-260 L180,250';for(let k=0;k<10;k++)z+=' l-18,18 l-18,-18';
+el('path',{d:z+' Z',fill:'#fff',stroke:'#1A365D','stroke-width':7,'stroke-linejoin':'round'},G);
+tx(0,-195,'RECEIPT',{'text-anchor':'middle','font-size':42,'font-weight':900,fill:'#1A365D'},G);
+el('line',{x1:-140,x2:140,y1:-170,y2:-170,stroke:'#C8CCD4','stroke-width':4,'stroke-dasharray':'10 8'},G);
+[['Rice','¥400'],['Vegetables','¥350'],['Milk','¥250']].forEach(([a,b],k)=>{tx(-140,-115+k*50,a,{},G);tx(140,-115+k*50,b,{'text-anchor':'end'},G)});
+el('line',{x1:-140,x2:140,y1:25,y2:25,stroke:'#C8CCD4','stroke-width':4,'stroke-dasharray':'10 8'},G);
+tx(-140,78,'Tax 1%',{fill:'#DE4A28'},G);tx(140,78,'¥10',{'text-anchor':'end',fill:'#DE4A28'},G);
+tx(-145,160,'TOTAL',{'font-size':36,'font-weight':900},G);tx(140,160,'¥1,010',{'text-anchor':'end','font-size':42,'font-weight':900,fill:'#DE4A28'},G);
+</script></body></html>

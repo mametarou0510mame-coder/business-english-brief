@@ -1,0 +1,125 @@
+{
+ "title": "Japan Cuts the Food Tax (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'>浮いた分を<br>「<b>値下げに反映</b>」英語で?</div><div class='e'>pass on</div>"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Japan's tax on food, from April 2027",
+    "value": 1,
+    "suffix": "%",
+    "tag": "Down from 8%",
+    "sub": "食料品の消費税率(2027年4月から2年間)",
+    "src": "Source: Reuters, Kyodo via Bernama (Dec 14, 2026)",
+    "art": "receipt",
+    "num_at": 1,
+    "tag_at": 1
+   },
+   "beats": [
+    {
+     "en": "Japan is cutting the tax on food.",
+     "jp": "日本が食料品の消費税を下げます。",
+     "hl": [
+      "cutting the tax",
+      "消費税を下げ"
+     ]
+    },
+    {
+     "en": "From April 2027, it drops from 8% to 1%.",
+     "jp": "2027年4月から、8%が1%に。",
+     "hl": [
+      "1%",
+      "1%"
+     ]
+    },
+    {
+     "en": "A 1,080-yen basket becomes 1,010 yen.",
+     "jp": "1,080円のかごが1,010円になります。",
+     "hl": [
+      "1,010 yen",
+      "1,010円"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shelf",
+   "chapter": "",
+   "vis": {
+    "type": "flow",
+    "title": "From tax cut to shop price",
+    "title_jp": "減税から店頭価格まで",
+    "items": [
+     {
+      "title": "Tax falls 7 points",
+      "jp": "税率が下がる",
+      "color": "navy"
+     },
+     {
+      "title": "Stores set prices",
+      "jp": "価格を決めるのは店",
+      "color": "navy"
+     },
+     {
+      "title": "Full cut passed on?",
+      "jp": "全部値下げ?",
+      "color": "amber"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "But stores still decide the price.",
+     "jp": "でも、値段を決めるのはお店です。",
+     "hl": [
+      "stores",
+      "お店"
+     ]
+    },
+    {
+     "en": "Will they pass on the full cut?",
+     "jp": "減税分を全部、値下げに反映するでしょうか?",
+     "hl": [
+      "pass on",
+      "反映"
+     ]
+    },
+    {
+     "en": "At work: We'll pass on the savings to our customers.",
+     "jp": "仕事なら「浮いた分は、お客様への値下げに反映します」。",
+     "hl": [
+      "pass on",
+      "値下げに反映"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "Japan cuts the food tax.",
+    "jp": "食料品の消費税が1%に",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Who pays for it? Watch the full video.",
+     "jp": "その費用はだれが払う? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}

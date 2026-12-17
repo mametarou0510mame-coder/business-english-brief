@@ -509,6 +509,8 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "burger") extra = burgerArt(svg, 1400, 520);
   if (v.art === "ocean") extra = oceanArt(svg, 1400, 540);
   if (v.art === "factory") extra = factoryArt(svg, 1400, 560);
+  if (v.art === "receipt") extra = receiptArt(svg, 1400, 520, v);
+  if (v.art === "coins") extra = coinsArt(svg, 1400, 560);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -520,7 +522,7 @@ SCENES.bigstat = (root, v) => {
       const c = i => cues[Math.min(i, cues.length - 1)];
       if (art) art.update([0, 1, 2].map(k => (ts - 0.2 - k * 0.25) / 0.7), 0.85);
       if (globe) globe.update(ts);
-      if (extra) extra.update(ts);
+      if (extra) extra.update(ts, cues);
       kick.style.opacity = E.ease(ts / 0.4);
       const t0 = c(v.num_at || 0), p = E.easeIO((ts - t0 - 0.2) / 1.3);
       num.style.opacity = ts > t0 ? 1 : 0;
@@ -1447,5 +1449,62 @@ function factoryArt(svg, ox, oy) {
     needle.setAttribute("transform", `rotate(${-80 + 140 * p})`);
     wins.forEach((w, k) => w.setAttribute("fill", p > (k + 1) / 7 ? "#FFAA3C" : "#7C8496"));
     puffs.forEach(q => { const t = ((ts * 0.5 + q.k / 3 + q.i * 0.15) % 1); q.c.setAttribute("cy", oy - 220 - t * 120); q.c.setAttribute("cx", q.x + t * 40); q.c.setAttribute("r", 16 + t * 22); q.c.setAttribute("opacity", (1 - t) * 0.8 * E.ease((ts - 0.3) / 0.5)); });
+  } };
+}
+
+// ---------------------------------------------------------------- added 2026-12-17 (food-tax): receiptArt
+// receiptArt: a grocery receipt prints out; the tax line flips 8% -> 1% and the total drops ¥1,080 -> ¥1,010.
+function receiptArt(svg, ox, oy, v = {}) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 300, rx: 260, ry: 30, fill: "#000", opacity: .07 }, g);
+  const clip = E.el("clipPath", { id: "rcpClip" }, g);
+  const clipR = E.el("rect", { x: ox - 230, y: oy - 280, width: 460, height: 0 }, clip);
+  const paper = E.el("g", { "clip-path": "url(#rcpClip)" }, g);
+  let zig = `M${ox - 190},${oy - 270} L${ox + 190},${oy - 270} L${ox + 190},${oy + 260}`;
+  for (let k = 0; k < 10; k++) zig += ` l-19,18 l-19,-18`;
+  E.el("path", { d: zig + " Z", fill: "#fff", stroke: "#1A365D", "stroke-width": 6, "stroke-linejoin": "round" }, paper);
+  const T = (x, y, txt, o = {}) => { const t = E.el("text", Object.assign({ x, y, "font-size": 30, "font-weight": 700, fill: "#1C1C1E", "font-family": "Inter" }, o), paper); t.textContent = txt; return t; };
+  T(ox, oy - 205, "RECEIPT", { "text-anchor": "middle", "font-size": 40, "font-weight": 900, fill: "#1A365D" });
+  E.el("line", { x1: ox - 150, x2: ox + 150, y1: oy - 180, y2: oy - 180, stroke: "#C8CCD4", "stroke-width": 4, "stroke-dasharray": "10 8" }, paper);
+  [["Rice", "¥400"], ["Vegetables", "¥350"], ["Milk", "¥250"]].forEach(([a, b], k) => { T(ox - 150, oy - 125 + k * 50, a); T(ox + 150, oy - 125 + k * 50, b, { "text-anchor": "end" }); });
+  E.el("line", { x1: ox - 150, x2: ox + 150, y1: oy + 15, y2: oy + 15, stroke: "#C8CCD4", "stroke-width": 4, "stroke-dasharray": "10 8" }, paper);
+  const taxL = T(ox - 150, oy + 65, "Tax 8%"), taxV = T(ox + 150, oy + 65, "¥80", { "text-anchor": "end" });
+  const totL = T(ox - 150, oy + 150, "TOTAL", { "font-size": 40, "font-weight": 900 }), totV = T(ox + 150, oy + 150, "¥1,080", { "text-anchor": "end", "font-size": 44, "font-weight": 900 });
+  const stamp = E.el("g", {}, g);
+  E.el("rect", { x: -120, y: -42, width: 240, height: 84, rx: 16, fill: "none", stroke: "#DE4A28", "stroke-width": 8 }, stamp);
+  E.el("text", { x: 0, y: 16, "text-anchor": "middle", "font-size": 44, "font-weight": 900, fill: "#DE4A28", "font-family": "Inter" }, stamp).textContent = "−¥70";
+  return { update(ts, cues) {
+    const tf = cues && cues.length ? cues[Math.min(v.num_at || 1, cues.length - 1)] + 0.8 : 2.4;
+    g.setAttribute("opacity", E.ease(ts / 0.4));
+    clipR.setAttribute("height", 600 * E.easeIO((ts - 0.2) / 1.4));
+    const on = ts > tf;
+    taxL.textContent = on ? "Tax 1%" : "Tax 8%"; taxV.textContent = on ? "¥10" : "¥80"; totV.textContent = on ? "¥1,010" : "¥1,080";
+    [taxL, taxV, totV].forEach(t => t.setAttribute("fill", on ? "#DE4A28" : "#1C1C1E"));
+    const p = E.back((ts - tf - 0.3) / 0.5);
+    stamp.setAttribute("opacity", E.clamp(p * 2)); stamp.setAttribute("transform", `translate(${ox + 170},${oy + 240}) rotate(-8) scale(${0.6 + 0.4 * E.clamp(p)})`);
+  } };
+}
+
+// coinsArt (added 2026-12-17, food-tax): stacks of yen coins labelled TAX REVENUE; part of the last stack slides away with a red "−" tag.
+function coinsArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 200, rx: 330, ry: 34, fill: "#000", opacity: .07 }, g);
+  const coin = (x, y) => { const c = E.el("g", { transform: `translate(${x},${y})` }, g);
+    E.el("rect", { x: -70, y: -14, width: 140, height: 28, fill: "#E0A93C", stroke: "#1A365D", "stroke-width": 5 }, c);
+    E.el("ellipse", { cx: 0, cy: -14, rx: 70, ry: 18, fill: "#F5C85A", stroke: "#1A365D", "stroke-width": 5 }, c); return c; };
+  const stacks = [[-200, 9], [0, 11], [200, 13]].map(([dx, n]) => { const cs = []; for (let k = 0; k < n; k++) cs.push(coin(ox + dx, oy + 180 - k * 30)); return cs; });
+  const yen = E.el("text", { x: ox + 200, y: oy + 180 - 13 * 30 - 30, "text-anchor": "middle", "font-size": 56, "font-weight": 900, fill: "#1A365D", "font-family": "Inter" }, g); yen.textContent = "¥";
+  const lab = E.el("text", { x: ox, y: oy + 270, "text-anchor": "middle", "font-size": 38, "font-weight": 900, fill: "#1A365D", "font-family": "Inter" }, g); lab.textContent = "TAX REVENUE";
+  const tag = E.el("g", {}, g);
+  E.el("rect", { x: -90, y: -36, width: 180, height: 72, rx: 36, fill: "#DE4A28" }, tag);
+  E.el("text", { x: 0, y: 14, "text-anchor": "middle", "font-size": 40, "font-weight": 900, fill: "#fff", "font-family": "Inter" }, tag).textContent = "− ¥4T";
+  const all = stacks.flat();
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.4));
+    all.forEach((c, i) => c.setAttribute("opacity", E.ease((ts - 0.1 - i * 0.04) / 0.3)));
+    const p = E.easeIO((ts - 2.2) / 1.0), last = stacks[2];
+    for (let k = 10; k < 13; k++) { const c = last[k]; c.setAttribute("transform", `translate(${ox + 200 + p * 120},${oy + 180 - k * 30 - p * 40})`); c.setAttribute("opacity", Math.min(+c.getAttribute("opacity"), 1 - p)); }
+    yen.setAttribute("y", oy + 180 - (13 - 3 * p) * 30 - 30);
+    const q = E.back((ts - 2.8) / 0.5); tag.setAttribute("opacity", E.clamp(q * 2)); tag.setAttribute("transform", `translate(${ox + 330},${oy - 120}) scale(${0.6 + 0.4 * E.clamp(q)})`);
   } };
 }

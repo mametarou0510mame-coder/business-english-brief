@@ -1,0 +1,979 @@
+{
+ "title": "Japan Cuts the Food Tax",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Japan's tax on food, from April 2027",
+    "value": 1,
+    "suffix": "%",
+    "tag": "Down from 8%",
+    "sub": "食料品の消費税率(2027年4月から2年間)",
+    "src": "Source: Reuters, Kyodo via Bernama (Dec 14, 2026)",
+    "art": "receipt",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "Japan is cutting the tax on food.",
+     "jp": "日本が、食料品にかかる消費税を下げます。",
+     "hl": [
+      "cutting the tax",
+      "消費税を下げ"
+     ]
+    },
+    {
+     "en": "From April 2027, it drops from 8% to just 1%.",
+     "jp": "2027年4月から、税率は8%から1%になります。",
+     "hl": [
+      "1%",
+      "1%"
+     ]
+    },
+    {
+     "en": "The lower rate lasts for two years, until March 2029.",
+     "jp": "この税率は2年間、2029年3月まで続きます。",
+     "hl": [
+      "two years",
+      "2年間"
+     ]
+    },
+    {
+     "en": "Japan has never cut its consumption tax since it began in 1989.",
+     "jp": "消費税を下げるのは、1989年の導入以来初めてです。",
+     "hl": [
+      "never cut",
+      "初めて"
+     ]
+    },
+    {
+     "en": "Today: what this means for shoppers, stores and the budget.",
+     "jp": "今日は、買い物客・お店・国の予算への影響を見ていきます。",
+     "hl": [
+      "shoppers, stores and the budget",
+      "買い物客・お店・国の予算"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "road",
+   "chapter": "HOW IT HAPPENED",
+   "vis": {
+    "type": "flow",
+    "title": "How the tax cut became law",
+    "title_jp": "減税法が成立するまで",
+    "items": [
+     {
+      "title": "Jan 2026: PM's idea",
+      "jp": "高市首相が提案",
+      "color": "navy"
+     },
+     {
+      "title": "Nov 6: Lower house yes",
+      "jp": "衆議院で可決",
+      "color": "navy"
+     },
+     {
+      "title": "Dec 11: Committee says no",
+      "jp": "参院の委員会で否決",
+      "color": "muted"
+     },
+     {
+      "title": "Dec 14: Law passed",
+      "jp": "参院本会議で成立",
+      "color": "red"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "The idea came from Prime Minister Sanae Takaichi in January.",
+     "jp": "この案は、1月に高市早苗首相が打ち出しました。",
+     "hl": [
+      "Sanae Takaichi",
+      "高市早苗首相"
+     ]
+    },
+    {
+     "en": "The lower house passed the bill on November 6.",
+     "jp": "衆議院は11月6日に法案を可決しました。",
+     "hl": [
+      "passed the bill",
+      "可決"
+     ]
+    },
+    {
+     "en": "Then an upper house committee voted it down.",
+     "jp": "その後、参議院の委員会では否決されました。",
+     "hl": [
+      "voted it down",
+      "否決"
+     ]
+    },
+    {
+     "en": "But on December 14, the full upper house passed it, 126 to 117.",
+     "jp": "しかし12月14日、参議院本会議で126対117で成立しました。",
+     "hl": [
+      "126 to 117",
+      "126対117"
+     ]
+    },
+    {
+     "en": "Kyodo says a reversal like this last happened in 1979.",
+     "jp": "共同通信によると、こうした逆転可決は1979年以来です。",
+     "hl": [
+      "1979",
+      "1979年"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "chapter": "DO THE MATH",
+   "vis": {
+    "type": "versus",
+    "title": "A food basket worth ¥1,000 before tax",
+    "title_jp": "税抜き1,000円の食料品",
+    "left": {
+     "title": "Now (8%)",
+     "jp": "いま(税率8%)",
+     "value": "¥1,080",
+     "color": "muted"
+    },
+    "right": {
+     "title": "April 2027 (1%)",
+     "jp": "2027年4月から(税率1%)",
+     "value": "¥1,010",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's do the math with a basket of food.",
+     "jp": "食料品のかごで計算してみましょう。",
+     "hl": [
+      "do the math",
+      "計算"
+     ]
+    },
+    {
+     "en": "Before tax, it costs 1,000 yen. Today, you pay 1,080 yen.",
+     "jp": "税抜き1,000円なら、いまの支払いは1,080円です。",
+     "hl": [
+      "1,080 yen",
+      "1,080円"
+     ]
+    },
+    {
+     "en": "From April, the same basket costs 1,010 yen.",
+     "jp": "4月からは、同じかごが1,010円になります。",
+     "hl": [
+      "1,010 yen",
+      "1,010円"
+     ]
+    },
+    {
+     "en": "That's 70 yen less, or about 6.5% cheaper.",
+     "jp": "70円安く、約6.5%の値下がりです。",
+     "hl": [
+      "70 yen less",
+      "70円安く"
+     ]
+    },
+    {
+     "en": "But only if stores pass on the full cut.",
+     "jp": "ただし、お店が減税分をすべて価格に反映すれば、の話です。",
+     "hl": [
+      "pass on",
+      "価格に反映"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "chapter": "TAKEOUT VS EATING IN",
+   "vis": {
+    "type": "bars",
+    "title": "Same food, different tax",
+    "title_jp": "同じ料理でも税率が違う(%)",
+    "items": [
+     {
+      "label": "Takeout now",
+      "value": 8,
+      "display": "8%",
+      "color": "muted"
+     },
+     {
+      "label": "Eat-in now",
+      "value": 10,
+      "display": "10%",
+      "color": "muted"
+     },
+     {
+      "label": "Takeout 2027",
+      "value": 1,
+      "display": "1%",
+      "color": "red"
+     },
+     {
+      "label": "Eat-in 2027",
+      "value": 10,
+      "display": "10%",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "note": "Source: Reuters, Kyodo via Bernama; japan.co.jp (Dec 2026)"
+   },
+   "beats": [
+    {
+     "en": "The cut covers food and non-alcoholic drinks, including takeout.",
+     "jp": "対象は食料品とお酒以外の飲み物で、持ち帰りも含みます。",
+     "hl": [
+      "non-alcoholic drinks",
+      "お酒以外の飲み物"
+     ]
+    },
+    {
+     "en": "Today, takeout is taxed at 8%, and eating in at 10%.",
+     "jp": "いまは持ち帰りが8%、店内飲食が10%です。",
+     "hl": [
+      "10%",
+      "10%"
+     ]
+    },
+    {
+     "en": "From April, takeout drops to just 1%.",
+     "jp": "4月からは、持ち帰りがわずか1%になります。",
+     "hl": [
+      "1%",
+      "1%"
+     ]
+    },
+    {
+     "en": "But eating in at a restaurant stays at 10%.",
+     "jp": "でも、お店で食べると10%のままです。",
+     "hl": [
+      "stays at 10%",
+      "10%のまま"
+     ]
+    },
+    {
+     "en": "So the gap grows from 2 points to 9 points.",
+     "jp": "差は2ポイントから9ポイントに広がります。",
+     "hl": [
+      "9 points",
+      "9ポイント"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "chapter": "WHO PAYS?",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Lost tax revenue per year",
+    "value": 4,
+    "prefix": "¥",
+    "suffix": " trillion",
+    "tag": "About 3% of the budget",
+    "sub": "減る税収・1年あたり(予算は約125兆円)",
+    "src": "Source: Reuters (Dec 14, 2026)",
+    "art": "coins",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "Now the big question: who pays for it?",
+     "jp": "ここで大きな疑問。その費用はだれが払うのでしょう?",
+     "hl": [
+      "who pays",
+      "だれが払う"
+     ]
+    },
+    {
+     "en": "Reuters says the cut will cost about 4 trillion yen a year.",
+     "jp": "ロイターによると、減税で税収は年に約4兆円減ります。",
+     "hl": [
+      "4 trillion yen",
+      "約4兆円"
+     ]
+    },
+    {
+     "en": "That's roughly 3% of a 125-trillion-yen budget.",
+     "jp": "約125兆円の予算の、およそ3%です。",
+     "hl": [
+      "3%",
+      "3%"
+     ]
+    },
+    {
+     "en": "Takaichi says she won't issue deficit bonds to pay for it.",
+     "jp": "高市首相は、赤字国債は出さないとしています。",
+     "hl": [
+      "deficit bonds",
+      "赤字国債"
+     ]
+    },
+    {
+     "en": "She points to strong tax revenue, spending reforms and a reserve fund.",
+     "jp": "税収の上振れ、歳出改革、特別会計の余剰金で賄う考えです。",
+     "hl": [
+      "reserve fund",
+      "余剰金"
+     ]
+    },
+    {
+     "en": "The details will come with next year's budget.",
+     "jp": "くわしい財源は、来年度予算で決まります。",
+     "hl": [
+      "next year's budget",
+      "来年度予算"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aid",
+   "chapter": "CASH FOR WORKERS",
+   "vis": {
+    "type": "cards",
+    "title": "A cash benefit, too",
+    "title_jp": "働く人への給付金も",
+    "items": [
+     {
+      "title": "Who",
+      "jp": "対象",
+      "value": "34M",
+      "note": "people / 約3,400万人",
+      "color": "navy"
+     },
+     {
+      "title": "Income",
+      "jp": "年収",
+      "value": "≤¥4.8M",
+      "note": "from ¥0.56M / 56万〜480万円",
+      "color": "navy"
+     },
+     {
+      "title": "Per person",
+      "jp": "1人あたり",
+      "value": "¥25,000",
+      "note": "max, FY2027–28 / 最大",
+      "color": "red"
+     },
+     {
+      "title": "Cost",
+      "jp": "費用",
+      "value": "¥0.6T",
+      "note": "a year / 年約6,000億円",
+      "color": "amber"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "There's also cash for about 34 million working people.",
+     "jp": "約3,400万人の働く人には、給付金もあります。",
+     "hl": [
+      "34 million",
+      "3,400万人"
+     ]
+    },
+    {
+     "en": "It's for people earning 560,000 to 4.8 million yen a year.",
+     "jp": "年収56万円から480万円の人が対象です。",
+     "hl": [
+      "4.8 million yen",
+      "480万円"
+     ]
+    },
+    {
+     "en": "They can get up to 25,000 yen per person at first.",
+     "jp": "最初は1人あたり最大2万5,000円です。",
+     "hl": [
+      "25,000 yen",
+      "2万5,000円"
+     ]
+    },
+    {
+     "en": "Reuters puts its cost at about 600 billion yen a year.",
+     "jp": "ロイターによると、費用は年に約6,000億円です。",
+     "hl": [
+      "600 billion yen",
+      "約6,000億円"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shelf",
+   "chapter": "WILL PRICES FALL?",
+   "vis": {
+    "type": "flow",
+    "title": "From tax cut to shop price",
+    "title_jp": "減税から店頭価格まで",
+    "items": [
+     {
+      "title": "Tax falls 7 points",
+      "jp": "税率が下がる",
+      "color": "navy"
+     },
+     {
+      "title": "Stores set prices",
+      "jp": "価格を決めるのは店",
+      "color": "navy"
+     },
+     {
+      "title": "Full cut passed on?",
+      "jp": "全部値下げ?",
+      "color": "amber"
+     },
+     {
+      "title": "Inflation looks lower",
+      "jp": "物価が低く見える",
+      "color": "red"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "The tax goes down, but stores still decide the price.",
+     "jp": "税金は下がっても、値段を決めるのはお店です。",
+     "hl": [
+      "stores still decide",
+      "お店"
+     ]
+    },
+    {
+     "en": "Shops also need new registers, price tags and receipts.",
+     "jp": "お店は、レジや値札、レシートも変える必要があります。",
+     "hl": [
+      "registers",
+      "レジ"
+     ]
+    },
+    {
+     "en": "Economists doubt the full cut will reach shelves, Nikkei Asia reports.",
+     "jp": "日経アジアによると、減税分が全部値下げされるかは疑問視されています。",
+     "hl": [
+      "full cut",
+      "減税分が全部"
+     ]
+    },
+    {
+     "en": "Takaichi has said keeping prices the same would be a price increase.",
+     "jp": "高市首相は、価格を据え置けば実質的な値上げだという考えを示しています。",
+     "hl": [
+      "price increase",
+      "値上げ"
+     ]
+    },
+    {
+     "en": "For a while, official inflation figures may also look lower.",
+     "jp": "しばらくは、物価の統計も低く見えるかもしれません。",
+     "hl": [
+      "look lower",
+      "低く見える"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "cards",
+    "title": "What it means at work",
+    "title_jp": "仕事への意味",
+    "items": [
+     {
+      "title": "Retail & food",
+      "jp": "小売・食品メーカー",
+      "value": "POS",
+      "note": "price tags, receipts / 値札・レシート",
+      "color": "navy"
+     },
+     {
+      "title": "Restaurants",
+      "jp": "外食",
+      "value": "1% vs 10%",
+      "note": "takeout vs eat-in / 持ち帰りと店内",
+      "color": "red"
+     },
+     {
+      "title": "Billing",
+      "jp": "請求・契約",
+      "value": "Apr 1",
+      "note": "orders across the date / 日付をまたぐ取引",
+      "color": "navy"
+     },
+     {
+      "title": "Planning",
+      "jp": "計画",
+      "value": "2029",
+      "note": "rate set to go back / 税率が戻る予定",
+      "color": "amber"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "If you work in retail or food, April 2027 is a deadline.",
+     "jp": "小売や食品の仕事なら、2027年4月は締め切りです。",
+     "hl": [
+      "deadline",
+      "締め切り"
+     ]
+    },
+    {
+     "en": "Registers, price tags and receipts all need to change.",
+     "jp": "レジも値札もレシートも、すべて変更が必要です。",
+     "hl": [
+      "need to change",
+      "変更が必要"
+     ]
+    },
+    {
+     "en": "Restaurants must plan for a wider gap between takeout and eating in.",
+     "jp": "外食は、持ち帰りと店内飲食の差の拡大に備える必要があります。",
+     "hl": [
+      "wider gap",
+      "差の拡大"
+     ]
+    },
+    {
+     "en": "Orders and bills that cross April 1 need clear rules.",
+     "jp": "4月1日をまたぐ注文や請求には、はっきりしたルールが要ります。",
+     "hl": [
+      "clear rules",
+      "ルール"
+     ]
+    },
+    {
+     "en": "And plan for April 2029, when the rate is set to go back up.",
+     "jp": "そして、税率が戻る予定の2029年4月にも備えましょう。",
+     "hl": [
+      "go back up",
+      "戻る"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quote",
+   "chapter": "THE OTHER VIEW",
+   "vis": {
+    "type": "quote",
+    "text": "…the importance of meeting a pledge to limit the tax cut to two years.",
+    "jp": "「減税を2年に限るという約束を守ることが大切だ」",
+    "by": "Yoshinobu Tsutsui, Keidanren chairman (via Reuters)"
+   },
+   "beats": [
+    {
+     "en": "Not everyone is comfortable with the plan.",
+     "jp": "この計画に、だれもが安心しているわけではありません。",
+     "hl": [
+      "comfortable",
+      "安心"
+     ]
+    },
+    {
+     "en": "Japan's biggest business group stressed keeping the cut to two years.",
+     "jp": "経団連は、減税を2年に限ることが大切だと強調しました。",
+     "hl": [
+      "two years",
+      "2年"
+     ]
+    },
+    {
+     "en": "Its chairman also wants a clear funding plan in the next budget.",
+     "jp": "会長は、来年度予算で財源をはっきりさせることも求めています。",
+     "hl": [
+      "funding plan",
+      "財源"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "views",
+   "chapter": "TWO VIEWS",
+   "vis": {
+    "type": "versus",
+    "title": "Two ways to see it",
+    "title_jp": "2つの見方",
+    "left": {
+     "title": "Supporters",
+     "jp": "支持する見方",
+     "value": "Relief",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Critics",
+     "jp": "慎重な見方",
+     "value": "Strain",
+     "color": "red"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "Supporters say it will cushion households from rising living costs.",
+     "jp": "支持する人は、生活費の上昇から家計を守ると言います。",
+     "hl": [
+      "cushion",
+      "守る"
+     ]
+    },
+    {
+     "en": "Critics say it will put more strain on public finances.",
+     "jp": "慎重な人は、国の財政にさらに負担がかかると言います。",
+     "hl": [
+      "strain",
+      "負担"
+     ]
+    },
+    {
+     "en": "Reuters says investors are watching how the cut will be funded.",
+     "jp": "ロイターによると、投資家は財源の確保の仕方に注目しています。",
+     "hl": [
+      "how the cut will be funded",
+      "財源"
+     ]
+    },
+    {
+     "en": "Watch for the funding plan in next year's budget.",
+     "jp": "来年度予算の財源の中身に注目です。",
+     "hl": [
+      "funding plan",
+      "財源"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "pass on",
+      "jp": "価格に反映する・転嫁する",
+      "key": "pass on",
+      "ex": "We'll pass on the savings to our customers.",
+      "ex_jp": "浮いた分は、お客様への値下げに反映します。"
+     },
+     {
+      "en": "cushion the impact",
+      "jp": "影響を和らげる",
+      "key": "cushion the impact",
+      "ex": "This discount will cushion the impact on customers.",
+      "ex_jp": "この割引で、お客様への影響を和らげられます。"
+     },
+     {
+      "en": "shortfall",
+      "jp": "不足分・不足額",
+      "key": "shortfall",
+      "ex": "How will we cover the budget shortfall?",
+      "ex_jp": "予算の不足分は、どうやって埋めますか?"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1
+    },
+    {
+     "en": "pass on.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "pass on",
+      ""
+     ],
+     "step": "say",
+     "ph": 0
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5
+    },
+    {
+     "en": "We'll pass on the savings to our customers.",
+     "jp": "浮いた分は、お客様への値下げに反映します。",
+     "hl": [
+      "pass on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0
+    },
+    {
+     "en": "We'll pass on the savings to our customers.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "pass on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0
+    },
+    {
+     "en": "cushion the impact.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "cushion the impact",
+      ""
+     ],
+     "step": "say",
+     "ph": 1
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5
+    },
+    {
+     "en": "This discount will cushion the impact on customers.",
+     "jp": "この割引で、お客様への影響を和らげられます。",
+     "hl": [
+      "cushion the impact",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1
+    },
+    {
+     "en": "This discount will cushion the impact on customers.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "cushion the impact",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0
+    },
+    {
+     "en": "shortfall.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "shortfall",
+      ""
+     ],
+     "step": "say",
+     "ph": 2
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5
+    },
+    {
+     "en": "How will we cover the budget shortfall?",
+     "jp": "予算の不足分は、どうやって埋めますか?",
+     "hl": [
+      "shortfall",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2
+    },
+    {
+     "en": "How will we cover the budget shortfall?",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "shortfall",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "pass on",
+     "cushion the impact",
+     "shortfall"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "title": "Japan Cuts the Food Tax|食料品の消費税が8%→1%へ。値段は本当に下がる?【英語で学ぶ世界経済】",
+  "summary": "日本の国会は12月14日、食料品(酒類を除く飲み物を含む)の消費税率を2027年4月から2年間、8%から1%に下げる法律を成立させました。参議院本会議の採決は126対117で、委員会で否決された法案が本会議で可決されるのは1979年以来です(共同通信)。消費税の引き下げは1989年の導入以来初めてで、ロイターによると税収は年に約4兆円減ります。高市首相は赤字国債に頼らず、税収の上振れや歳出改革、特別会計の余剰金で賄うとしており、財源は来年度予算で決まります。年収56万〜480万円の約3,400万人には給付金(当初は1人最大2万5,000円)も出ます。持ち帰りは1%、店内飲食は10%のままで差が広がること、減税分が本当に値下げに反映されるか、レジや請求など仕事への影響、そして財政への懸念(経団連・筒井会長)まで、英語ナレーションと英日字幕で解説します。投資を勧めるものではありません。",
+  "phrases": [
+   [
+    "pass on",
+    "価格に反映する・転嫁する"
+   ],
+   [
+    "cushion the impact",
+    "影響を和らげる"
+   ],
+   [
+    "shortfall",
+    "不足分・不足額"
+   ]
+  ],
+  "sources": [
+   [
+    "Reuters via Daily Maverick (2026-12-14): Japan passes two-year food tax cut in win for PM Takaichi",
+    "https://www.dailymaverick.co.za/article/2026-12-14-japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi/"
+   ],
+   [
+    "Kyodo via BERNAMA (2026-12-14): Japan Enacts 2-Year Food Tax Cut, Cash Aid Amid Rising Prices",
+    "https://www.bernama.com/en/world/news.php?id=2647962"
+   ],
+   [
+    "NHK (2026-12-14): 消費税減税関連法 参議院本会議で可決・成立",
+    "https://news.web.nhk/newsweb/na/nd-20261214de91070"
+   ],
+   [
+    "japan.co.jp (2026-12-16): Japan Passes Food Tax Cut to 1%",
+    "https://japan.co.jp/e/reports/japan-food-consumption-tax-reduction-legislation-2026.html"
+   ],
+   [
+    "The Company Chronicle (2026-12-14), citing Nikkei Asia: Japan cuts its food sales tax from 8% to 1%",
+    "https://thecompanychronicle.com/story/japan-food-consumption-tax-8-to-1-percent-4-3-trillion-yen-december-14-2026"
+   ],
+   [
+    "Particle (2026-12-14): Japan's Diet Passes Two-Year Cut to Food Consumption Tax",
+    "https://particle.news/story/japans-diet-passes-two-year-cut-to-food-consumption-tax"
+   ]
+  ],
+  "tags": [
+   "消費税",
+   "食料品",
+   "消費税減税",
+   "高市首相",
+   "財政",
+   "物価",
+   "日本経済",
+   "世界経済",
+   "経済ニュース",
+   "ビジネス英語",
+   "英語学習",
+   "英語リスニング",
+   "Japan consumption tax"
+  ],
+  "thumb": "studio/thumb/food-tax.jpg",
+  "short": {
+   "file": "short.mp4",
+   "title": "「値下げに反映する」は英語で? 食料品の消費税が1%に #ビジネス英語 #shorts",
+   "ig_caption": "「浮いた分は、お客様への値下げに反映します」、英語で何と言う?\n\n✅ pass on\n(コストや値下げ分を)価格に反映する\n\n例文:We'll pass on the savings to our customers.\n(浮いた分は、お客様への値下げに反映します。)\n\n食料品の消費税が2027年4月から2年間、8%→1%に。でも、減税分がそのまま値下げになるかはお店しだいです。\n📌 保存して、次の会議前に見返そう\n▼ くわしい解説はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #消費税 #食料品 #経済ニュース #英日字幕"
+  },
+  "carousel_caption": "食料品の消費税が、2027年4月から2年間、8%から1%に(12月14日に法律が成立)。消費税を下げるのは1989年の導入以来初めてです。税収は年に約4兆円減る見込みで、財源は来年度予算で決まります。\n\nこのニュースから、会議で使える英語を3つ。\n\n1️⃣ pass on\n価格に反映する・転嫁する\n\n2️⃣ cushion the impact\n影響を和らげる\n\n3️⃣ shortfall\n不足分・不足額\n\n📌 保存して、次の会議の前に見返そう\n▼ 英語ナレーションの解説動画はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #消費税 #物価 #経済ニュース #英語フレーズ"
+ },
+ "carousel": {
+  "cover": "食料品の消費税が<br><span style='color:#DE4A28'>8%→1%</span>に",
+  "num": "¥4T",
+  "numSub": "減る税収(1年あたり約4兆円)",
+  "src": "Source: Reuters, Kyodo (Dec 14, 2026)",
+  "phrases": [
+   {
+    "en": "pass on",
+    "jp": "価格に反映する・転嫁する",
+    "key": "pass on",
+    "ex": "We'll pass on the savings to our customers.",
+    "ex_jp": "浮いた分は、お客様への値下げに反映します。"
+   },
+   {
+    "en": "cushion the impact",
+    "jp": "影響を和らげる",
+    "key": "cushion the impact",
+    "ex": "This discount will cushion the impact on customers.",
+    "ex_jp": "この割引で、お客様への影響を和らげられます。"
+   },
+   {
+    "en": "shortfall",
+    "jp": "不足分・不足額",
+    "key": "shortfall",
+    "ex": "How will we cover the budget shortfall?",
+    "ex_jp": "予算の不足分は、どうやって埋めますか?"
+   }
+  ]
+ }
+}
