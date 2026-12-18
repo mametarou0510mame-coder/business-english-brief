@@ -1,0 +1,126 @@
+{
+ "title": "Japan Sells Chips, Buys Energy (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'>コスト高が利益の<br>「<b>重荷になる</b>」英語で?</div><div class='e'>weigh on</div>"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Japan's trade deficit, November 2026",
+    "value": 1.2,
+    "decimals": 1,
+    "prefix": "¥",
+    "suffix": " trillion",
+    "tag": "Imports +27.5%",
+    "sub": "11月の貿易赤字(1兆2,166億円)",
+    "src": "Source: Ministry of Finance, Japan; Reuters (Dec 16, 2026)",
+    "art": "deficit",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "Japan sold more to the world in November.",
+     "jp": "11月、日本の輸出は増えました。",
+     "hl": [
+      "sold more",
+      "輸出は増え"
+     ]
+    },
+    {
+     "en": "But it ran a trade deficit of 1.2 trillion yen.",
+     "jp": "でも、貿易赤字は1兆2,000億円。",
+     "hl": [
+      "1.2 trillion yen",
+      "1兆2,000億円"
+     ]
+    },
+    {
+     "en": "Imports jumped 27.5%.",
+     "jp": "輸入が27.5%も増えたからです。",
+     "hl": [
+      "27.5%",
+      "27.5%"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buys",
+   "chapter": "",
+   "vis": {
+    "type": "versus",
+    "title": "Crude oil imports, November 2026 (vs a year earlier)",
+    "title_jp": "原油の輸入(前年同月比)",
+    "left": {
+     "title": "How much oil",
+     "jp": "量",
+     "value": "+1%",
+     "color": "muted"
+    },
+    "right": {
+     "title": "How much it cost",
+     "jp": "金額",
+     "value": "+84%",
+     "color": "red"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "Japan bought 1% more oil, but paid 84% more.",
+     "jp": "原油の量は1%増なのに、支払いは84%増。",
+     "hl": [
+      "84% more",
+      "84%増"
+     ]
+    },
+    {
+     "en": "Energy costs are weighing on the trade balance.",
+     "jp": "エネルギー代が、貿易収支の重荷になっています。",
+     "hl": [
+      "weighing on",
+      "重荷"
+     ]
+    },
+    {
+     "en": "At work: Higher energy costs weigh on our profits.",
+     "jp": "仕事なら「エネルギー費の上昇が、利益の重荷になります」。",
+     "hl": [
+      "weigh on",
+      "重荷"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "Japan sells chips, buys energy.",
+    "jp": "輸出は増えたのに貿易赤字",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Why did the bill grow? Watch the full video.",
+     "jp": "なぜ支払いが増えた? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}

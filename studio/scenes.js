@@ -501,6 +501,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "fab") extra = fabArt(svg, 1400, 560);
   if (v.art === "ship") extra = shipArt(svg, 1400, 540);
   if (v.art === "scale") extra = scaleArt(svg, 1470, 560);
+  if (v.art === "deficit") extra = scaleArt(svg, 1470, 560, true);
   if (v.art === "pump") extra = pumpArt(svg, 1420, 560, v.art_from, v.art_to);
   if (v.art === "barrels") extra = barrelsArt(svg, 1420, 600);
   if (v.art === "work") extra = workArt(svg, 1400, 560);
@@ -1184,7 +1185,7 @@ SCENES.route = (root, v) => {
 
 // ---------------------------------------------------------------- added 2026-12-09 (china-surplus): scaleArt
 // scaleArt: a trade balance scale. Left pan (EXPORTS, red crates) sinks, right pan (IMPORTS, navy) rises.
-function scaleArt(svg, ox, oy) {
+function scaleArt(svg, ox, oy, deficit) {
   const g = E.el("g", {}, svg);
   E.el("ellipse", { cx: ox, cy: oy + 250, rx: 300, ry: 46, fill: "#000", opacity: .07 }, g);
   E.el("polygon", { points: `${ox - 110},${oy + 250} ${ox + 110},${oy + 250} ${ox + 60},${oy + 220} ${ox - 60},${oy + 220}`, fill: "#1A365D" }, g);
@@ -1204,10 +1205,10 @@ function scaleArt(svg, ox, oy) {
     t.textContent = label;
     return { pg, boxes, side };
   };
-  const A = pan(-1, "#DE4A28", "EXPORTS", 6), B = pan(1, "#1A365D", "IMPORTS", 2);
+  const A = pan(-1, "#DE4A28", "EXPORTS", deficit ? 3 : 6), B = pan(1, "#1A365D", "IMPORTS", deficit ? 6 : 2);
   return { update(ts) {
     g.setAttribute("opacity", E.ease(ts / 0.5));
-    const tilt = 13 * E.easeIO((ts - 1.4) / 1.4) + Math.sin(ts * 1.6) * 0.6, r = tilt * Math.PI / 180;
+    const tilt = (deficit ? -1 : 1) * 13 * E.easeIO((ts - 1.4) / 1.4) + Math.sin(ts * 1.6) * 0.6, r = tilt * Math.PI / 180;
     beam.setAttribute("transform", `translate(${ox},${oy - 160}) rotate(${-tilt})`);
     [A, B].forEach(P_ => { const x = ox + P_.side * 240 * Math.cos(r), y = oy - 160 - P_.side * 240 * Math.sin(r) * -1 * -1;
       P_.pg.setAttribute("transform", `translate(${x},${oy - 160 + (P_.side < 0 ? 1 : -1) * 240 * Math.sin(r)})`);
