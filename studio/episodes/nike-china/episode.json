@@ -1,0 +1,967 @@
+{
+ "title": "Nike Loses Ground in China",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Nike's sales in Greater China, Sep–Nov 2026",
+    "value": 32,
+    "decimals": 0,
+    "prefix": "−",
+    "suffix": "%",
+    "tag": "10 quarters of decline",
+    "sub": "中華圏の売上(前年比・為替の影響除く)",
+    "src": "Source: Nike results via Reuters (Dec 17, 2026)",
+    "art": "sneaker",
+    "art_label": "CHINA",
+    "num_at": 1,
+    "tag_at": 3
+   },
+   "beats": [
+    {
+     "en": "Nike is one of the most famous brands in the world.",
+     "jp": "ナイキは、世界で最も有名なブランドの1つです。",
+     "hl": [
+      "famous brands",
+      "有名なブランド"
+     ]
+    },
+    {
+     "en": "But in its latest quarter, its sales in China fell 32%.",
+     "jp": "でも最新の四半期、中国での売上は32%減りました。",
+     "hl": [
+      "fell 32%",
+      "32%減り"
+     ]
+    },
+    {
+     "en": "That is the steepest drop since Nike began reporting the region, Reuters says.",
+     "jp": "ロイターによると、地域別の開示を始めて以来、最大の落ち込みです。",
+     "hl": [
+      "steepest drop",
+      "最大の落ち込み"
+     ]
+    },
+    {
+     "en": "China sales have now fallen for ten quarters in a row.",
+     "jp": "中国の売上は、これで10四半期連続の減少です。",
+     "hl": [
+      "ten quarters in a row",
+      "10四半期連続"
+     ]
+    },
+    {
+     "en": "Today: why a giant brand is losing ground, and who is winning.",
+     "jp": "今日は、巨大ブランドがなぜ押されているのか、誰が勝っているのかの話です。",
+     "hl": [
+      "losing ground",
+      "押されている"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drop",
+   "chapter": "WHAT HAPPENED",
+   "vis": {
+    "type": "bars",
+    "title": "How much Nike's sales fell, Sep–Nov 2026 (%)",
+    "title_jp": "ナイキの売上の減少幅(前年同期比・%)",
+    "items": [
+     {
+      "label": "Total",
+      "value": 11,
+      "display": "−11%",
+      "color": "navy"
+     },
+     {
+      "label": "North America",
+      "value": 8,
+      "display": "−8%",
+      "color": "navy"
+     },
+     {
+      "label": "Greater China",
+      "value": 32,
+      "display": "−32%",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's look at the whole company first.",
+     "jp": "まず、会社全体を見てみましょう。",
+     "hl": [
+      "whole company",
+      "会社全体"
+     ]
+    },
+    {
+     "en": "Total revenue fell 11%, to about 11 billion dollars.",
+     "jp": "売上高は11%減って、約110億ドルでした。",
+     "hl": [
+      "11%",
+      "11%"
+     ]
+    },
+    {
+     "en": "In North America, its biggest market, sales fell 8%.",
+     "jp": "最大の市場の北米でも、売上は8%減りました。",
+     "hl": [
+      "North America",
+      "北米"
+     ]
+    },
+    {
+     "en": "In Greater China, the drop was four times bigger.",
+     "jp": "中華圏の落ち込みは、その4倍です。",
+     "hl": [
+      "four times bigger",
+      "4倍"
+     ]
+    },
+    {
+     "en": "Revenue also missed analysts' forecasts.",
+     "jp": "売上高は、アナリストの予想にも届きませんでした。",
+     "hl": [
+      "missed",
+      "届きません"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "chapter": "WHAT PEOPLE STOPPED BUYING",
+   "vis": {
+    "type": "cards",
+    "title": "Sales by product line, Sep–Nov 2026",
+    "title_jp": "商品別の売上(前年同期比・為替の影響を除く)",
+    "items": [
+     {
+      "title": "Sportswear",
+      "jp": "スポーツウェア(普段着)",
+      "value": "−16%",
+      "note": "lifestyle shoes & clothes",
+      "color": "red"
+     },
+     {
+      "title": "Jordan",
+      "jp": "ジョーダン",
+      "value": "−13%",
+      "note": "basketball brand",
+      "color": "red"
+     },
+     {
+      "title": "Performance",
+      "jp": "競技用",
+      "value": "±0%",
+      "note": "running, football…",
+      "color": "navy"
+     },
+     {
+      "title": "Gross margin",
+      "jp": "粗利率",
+      "value": "+0.2pt",
+      "note": "20 basis points",
+      "color": "green"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "What did people stop buying?",
+     "jp": "何が売れなくなったのでしょう?",
+     "hl": [
+      "stop buying",
+      "売れなくなった"
+     ]
+    },
+    {
+     "en": "Sportswear, the shoes and clothes for everyday life, fell 16%.",
+     "jp": "普段着のスポーツウェアは16%減りました。",
+     "hl": [
+      "16%",
+      "16%"
+     ]
+    },
+    {
+     "en": "The Jordan brand fell 13%.",
+     "jp": "ジョーダン・ブランドは13%減。",
+     "hl": [
+      "13%",
+      "13%"
+     ]
+    },
+    {
+     "en": "But shoes and gear for real sports held flat.",
+     "jp": "でも、競技用の商品は横ばいを保ちました。",
+     "hl": [
+      "held flat",
+      "横ばい"
+     ]
+    },
+    {
+     "en": "And the gross margin rose slightly, by 0.2 points.",
+     "jp": "そして粗利率は、0.2ポイントだけ改善しました。",
+     "hl": [
+      "gross margin",
+      "粗利率"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "chapter": "WHY CHINA",
+   "vis": {
+    "type": "flow",
+    "title": "Why Nike is losing ground in China",
+    "title_jp": "中国でナイキが押される流れ",
+    "items": [
+     {
+      "title": "Local brands rise",
+      "jp": "地元ブランドの台頭",
+      "color": "navy"
+     },
+     {
+      "title": "Rivals take share",
+      "jp": "競合がシェアを奪う",
+      "color": "navy"
+     },
+     {
+      "title": "Sales fall 10 quarters",
+      "jp": "10四半期連続の減収",
+      "color": "red"
+     },
+     {
+      "title": "Nike's fix: go local",
+      "jp": "対策:現地化と価格管理",
+      "color": "green"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "So why is China so hard for Nike?",
+     "jp": "なぜ中国は、ナイキにとってこれほど難しいのでしょう?",
+     "hl": [
+      "so hard",
+      "難しい"
+     ]
+    },
+    {
+     "en": "Chinese brands like Anta have grown strong.",
+     "jp": "アンタのような中国ブランドが強くなりました。",
+     "hl": [
+      "Anta",
+      "アンタ"
+     ]
+    },
+    {
+     "en": "Over five years, local and foreign rivals took market share, Reuters says.",
+     "jp": "ロイターによると、5年間で国内外の競合がシェアを奪いました。",
+     "hl": [
+      "market share",
+      "シェア"
+     ]
+    },
+    {
+     "en": "Analysts warn sales may slow further before they improve.",
+     "jp": "アナリストは、回復の前にさらに減速するかもしれないと警告します。",
+     "hl": [
+      "slow further",
+      "さらに減速"
+     ]
+    },
+    {
+     "en": "Nike now designs more products in China and controls prices more tightly.",
+     "jp": "ナイキは今、中国での商品開発を増やし、価格の管理を強めています。",
+     "hl": [
+      "controls prices",
+      "価格の管理"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "map",
+   "chapter": "WHO IS WINNING",
+   "vis": {
+    "type": "map",
+    "title": "Sportswear makers: who is growing?",
+    "title_jp": "スポーツ用品メーカー:伸びているのは?",
+    "markers": [
+     {
+      "label": "Nike −11%",
+      "jp": "米国",
+      "lat": 45.5,
+      "lon": -122.8,
+      "color": "navy"
+     },
+     {
+      "label": "China: Nike −32%",
+      "jp": "中国",
+      "lat": 31.2,
+      "lon": 121.5,
+      "color": "red",
+      "dx": -420,
+      "dy": -10
+     },
+     {
+      "label": "Anta",
+      "jp": "中国ブランド",
+      "lat": 24.8,
+      "lon": 118.6,
+      "color": "green",
+      "dx": -260,
+      "dy": 70
+     },
+     {
+      "label": "Asics +28.8%",
+      "jp": "日本",
+      "lat": 34.7,
+      "lon": 135.2,
+      "color": "green",
+      "dx": 10,
+      "dy": -30
+     }
+    ],
+    "arcs": [
+     [
+      0,
+      1
+     ]
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "arc_at": [
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's look at the map.",
+     "jp": "地図で見てみましょう。",
+     "hl": [
+      "map",
+      "地図"
+     ]
+    },
+    {
+     "en": "Nike is based in Oregon, in the United States.",
+     "jp": "ナイキの本社は、米国オレゴン州にあります。",
+     "hl": [
+      "Oregon",
+      "オレゴン州"
+     ]
+    },
+    {
+     "en": "In China, its sales are falling fast.",
+     "jp": "中国では、売上が急に減っています。",
+     "hl": [
+      "falling fast",
+      "急に減って"
+     ]
+    },
+    {
+     "en": "Local brands like Anta have taken a bigger share.",
+     "jp": "アンタのような地元ブランドが、シェアを広げています。",
+     "hl": [
+      "bigger share",
+      "シェアを広げ"
+     ]
+    },
+    {
+     "en": "And Japan's Asics grew sales 28.8% in the first nine months of 2026.",
+     "jp": "日本のアシックスは、2026年1〜9月に売上を28.8%伸ばしました。",
+     "hl": [
+      "Asics",
+      "アシックス"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "asics",
+   "chapter": "A JAPANESE WINNER",
+   "vis": {
+    "type": "cards",
+    "title": "Asics, January–September 2026 (vs a year earlier)",
+    "title_jp": "アシックス 2026年1〜9月(前年同期比)",
+    "items": [
+     {
+      "title": "Total sales",
+      "jp": "売上高",
+      "value": "+28.8%",
+      "note": "¥805.1B / 8,051億円",
+      "color": "green"
+     },
+     {
+      "title": "In China",
+      "jp": "中国",
+      "value": "+28.2%",
+      "note": "¥119.1B / 1,191億円",
+      "color": "green"
+     },
+     {
+      "title": "Onitsuka Tiger",
+      "jp": "オニツカタイガー",
+      "value": "+34.6%",
+      "note": "¥134.4B / 1,344億円",
+      "color": "red"
+     },
+     {
+      "title": "Operating profit",
+      "jp": "営業利益",
+      "value": "+37.5%",
+      "note": "¥175.5B / 1,755億円",
+      "color": "navy"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's look closer at Asics.",
+     "jp": "アシックスを、もう少し詳しく見てみましょう。",
+     "hl": [
+      "Asics",
+      "アシックス"
+     ]
+    },
+    {
+     "en": "Its sales rose almost 29% from January to September.",
+     "jp": "1〜9月の売上高は、約29%増えました。",
+     "hl": [
+      "almost 29%",
+      "約29%"
+     ]
+    },
+    {
+     "en": "In China, where Nike is struggling, Asics grew 28%.",
+     "jp": "ナイキが苦戦する中国で、アシックスは28%伸びました。",
+     "hl": [
+      "struggling",
+      "苦戦"
+     ]
+    },
+    {
+     "en": "Its fashion brand, Onitsuka Tiger, grew about 35%.",
+     "jp": "ファッション・ブランドのオニツカタイガーは、約35%伸びました。",
+     "hl": [
+      "Onitsuka Tiger",
+      "オニツカタイガー"
+     ]
+    },
+    {
+     "en": "These are different periods and currencies, but the gap is clear.",
+     "jp": "期間も通貨も違いますが、差ははっきりしています。",
+     "hl": [
+      "the gap",
+      "差"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "Lessons for Japanese companies in China",
+    "title_jp": "中国で売る日本企業への教訓",
+    "items": [
+     {
+      "title": "A big name is not enough",
+      "jp": "名前だけでは不十分",
+      "color": "navy"
+     },
+     {
+      "title": "Design for local tastes",
+      "jp": "現地の好みに合わせる",
+      "color": "navy"
+     },
+     {
+      "title": "Protect your price",
+      "jp": "値崩れを防ぐ",
+      "color": "amber"
+     },
+     {
+      "title": "Plan for a long fix",
+      "jp": "立て直しは長期戦",
+      "color": "red"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for your work?",
+     "jp": "あなたの仕事には、どんな意味があるでしょう?",
+     "hl": [
+      "your work",
+      "あなたの仕事"
+     ]
+    },
+    {
+     "en": "First, a famous name alone does not win customers anymore.",
+     "jp": "まず、有名な名前だけでは、もうお客さんは取れません。",
+     "hl": [
+      "famous name",
+      "有名な名前"
+     ]
+    },
+    {
+     "en": "Many Japanese companies also sell in China and face strong local rivals.",
+     "jp": "中国で売る多くの日本企業も、強い地元の競合と戦っています。",
+     "hl": [
+      "local rivals",
+      "地元の競合"
+     ]
+    },
+    {
+     "en": "Products made for local tastes and careful pricing matter more.",
+     "jp": "現地の好みに合う商品と、慎重な価格管理がより大切です。",
+     "hl": [
+      "local tastes",
+      "現地の好み"
+     ]
+    },
+    {
+     "en": "And when sales slip, fixing them can take years, not months.",
+     "jp": "そして売上が落ちると、立て直しには数か月ではなく数年かかることがあります。",
+     "hl": [
+      "take years",
+      "数年かかる"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quote",
+   "chapter": "THE OTHER VIEW",
+   "vis": {
+    "type": "quote",
+    "text": "We're prioritizing quality of revenue over volume.",
+    "jp": "「売上の量よりも、質を優先しています」",
+    "by": "Elliott Hill, Nike CEO (via Reuters)"
+   },
+   "beats": [
+    {
+     "en": "Nike's leaders see it differently.",
+     "jp": "ナイキの経営陣は、違う見方をしています。",
+     "hl": [
+      "differently",
+      "違う見方"
+     ]
+    },
+    {
+     "en": "The CEO says Nike is choosing quality of sales over volume.",
+     "jp": "CEOは、売上の量より質を選んでいると言います。",
+     "hl": [
+      "quality",
+      "質"
+     ]
+    },
+    {
+     "en": "In other words, Nike accepts lower sales now to build healthier sales later.",
+     "jp": "つまり、今の売上が減っても、先の健全な売上を優先するということです。",
+     "hl": [
+      "healthier sales",
+      "健全な売上"
+     ]
+    },
+    {
+     "en": "Nike aims to return to sales growth in fiscal 2029.",
+     "jp": "ナイキは、2029年度に売上を再び伸ばすことを目指しています。",
+     "hl": [
+      "return to sales growth",
+      "売上を再び伸ばす"
+     ]
+    },
+    {
+     "en": "He also admitted the work is far from finished.",
+     "jp": "ただし、「仕事はまだ道半ば」とも認めました。",
+     "hl": [
+      "far from finished",
+      "まだ道半ば"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "views",
+   "chapter": "TWO VIEWS",
+   "vis": {
+    "type": "versus",
+    "title": "Two ways to see it",
+    "title_jp": "2つの見方",
+    "left": {
+     "title": "Patient view",
+     "jp": "長い目で見る見方",
+     "value": "Reset",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Worried view",
+     "jp": "心配する見方",
+     "value": "Share loss",
+     "color": "red"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "The patient view: Nike is cleaning up, and margins are already improving.",
+     "jp": "長い目で見る見方:ナイキは立て直し中で、利益率はすでに改善しています。",
+     "hl": [
+      "cleaning up",
+      "立て直し中"
+     ]
+    },
+    {
+     "en": "The worried view: rivals keep taking share, especially in China.",
+     "jp": "心配する見方:特に中国で、競合がシェアを奪い続けています。",
+     "hl": [
+      "taking share",
+      "シェアを奪い"
+     ]
+    },
+    {
+     "en": "Nike still expects full-year sales to fall by a high single digit.",
+     "jp": "ナイキは今年度の売上が、1桁台後半の減少になると見込んでいます。",
+     "hl": [
+      "high single digit",
+      "1桁台後半"
+     ]
+    },
+    {
+     "en": "Watch China in the next report in March.",
+     "jp": "3月の次の決算で、中国の数字に注目です。",
+     "hl": [
+      "next report",
+      "次の決算"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "lose ground to",
+      "jp": "〜に押される・後れをとる",
+      "key": "losing ground to",
+      "ex": "We are losing ground to cheaper local rivals.",
+      "ex_jp": "安い地元の競合に、押されています。"
+     },
+     {
+      "en": "turn around",
+      "jp": "(業績などを)立て直す",
+      "key": "turn around",
+      "ex": "We need a clear plan to turn around this store.",
+      "ex_jp": "この店舗を立て直す、はっきりした計画が必要です。"
+     },
+     {
+      "en": "take time",
+      "jp": "時間がかかる",
+      "key": "take time",
+      "ex": "Fixing our sales channels will take time.",
+      "ex_jp": "販売チャネルの立て直しには、時間がかかります。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1
+    },
+    {
+     "en": "lose ground to.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "lose ground to",
+      ""
+     ],
+     "step": "say",
+     "ph": 0
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5
+    },
+    {
+     "en": "We are losing ground to cheaper local rivals.",
+     "jp": "安い地元の競合に、押されています。",
+     "hl": [
+      "losing ground to",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0
+    },
+    {
+     "en": "We are losing ground to cheaper local rivals.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "losing ground to",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0
+    },
+    {
+     "en": "turn around.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "turn around",
+      ""
+     ],
+     "step": "say",
+     "ph": 1
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5
+    },
+    {
+     "en": "We need a clear plan to turn around this store.",
+     "jp": "この店舗を立て直す、はっきりした計画が必要です。",
+     "hl": [
+      "turn around",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1
+    },
+    {
+     "en": "We need a clear plan to turn around this store.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "turn around",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0
+    },
+    {
+     "en": "take time.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "take time",
+      ""
+     ],
+     "step": "say",
+     "ph": 2
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5
+    },
+    {
+     "en": "Fixing our sales channels will take time.",
+     "jp": "販売チャネルの立て直しには、時間がかかります。",
+     "hl": [
+      "take time",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2
+    },
+    {
+     "en": "Fixing our sales channels will take time.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "take time",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "lose ground to",
+     "turn around",
+     "take time"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "title": "Nike Loses Ground in China|ナイキの中国売上32%減。アシックスは伸びる理由【英語で学ぶ世界経済】",
+  "summary": "ナイキが12月17日に発表した2027年度第2四半期(2026年9〜11月)決算で、売上高は前年同期比11%減の約110億ドルとなり、市場予想に届きませんでした(ロイター、Quartz)。中華圏の売上は為替の影響を除いて32%減と、地域別の開示を始めて以来最大の落ち込みで、10四半期連続の減少です。北米も8%減、スポーツウェアは16%減、ジョーダンは13%減の一方、競技用は横ばい、粗利率は0.2ポイント改善しました。ロイターは、アンタなど国内外の競合が過去5年でシェアを奪ったと伝えています。一方、日本のアシックスは2026年1〜9月の売上高が28.8%増、中国で28.2%増、オニツカタイガーは34.6%増でした(期間・通貨は異なります)。ナイキのエリオット・ヒルCEOの「売上の量より質を優先している」という見方、2029年度の成長回帰目標、日本企業への教訓まで、英語ナレーションと英日字幕で解説します。投資を勧めるものではありません。",
+  "phrases": [
+   [
+    "lose ground to",
+    "〜に押される・後れをとる"
+   ],
+   [
+    "turn around",
+    "(業績などを)立て直す"
+   ],
+   [
+    "take time",
+    "時間がかかる"
+   ]
+  ],
+  "sources": [
+   [
+    "Reuters via Euronext (2026-12-17): Nike misses sales estimates as record China slump clouds Hill's turnaround",
+    "https://live.euronext.com/en/financial-news/nike-misses-sales-estimates-record-china-slump-clouds-hills-turnaround"
+   ],
+   [
+    "Reuters via KFGO (2026-12-17): Nike misses quarterly revenue estimates as China weakness drags turnaround",
+    "https://kfgo.com/2026/12/17/nike-misses-quarterly-revenue-estimates-as-china-weakness-drags-turnaround/"
+   ],
+   [
+    "Reuters via FashionNetwork (2026-12-17): Nike misses quarterly revenue estimates as China slump clouds turnaround",
+    "https://us.fashionnetwork.com/news/Nike-misses-quarterly-revenue-estimates-as-china-slump-clouds-turnaround,1894396.html"
+   ],
+   [
+    "Quartz (2026-12-17): Nike fiscal Q2 2027 earnings miss estimates as revenue falls 11%",
+    "https://qz.com/nike-revenue-falls-11-misses-estimates-china-sales-121726"
+   ],
+   [
+    "Modaes: Asics profits soar through September 2026",
+    "https://www.modaes.com/global/companies/asics-profits-soar-329-through-september-despite-a-slowdown-in-the-third-quarter"
+   ],
+   [
+    "SGI Europe: Asics raises full-year guidance as SportStyle boom accelerates",
+    "https://www.sgieurope.com/financial-results/asics-raises-full-year-guidance-as-sportstyle-boom-accelerates/122676.article"
+   ]
+  ],
+  "tags": [
+   "ナイキ",
+   "Nike",
+   "アシックス",
+   "オニツカタイガー",
+   "中国市場",
+   "決算",
+   "スポーツ用品",
+   "世界経済",
+   "経済ニュース",
+   "ビジネス英語",
+   "英語学習",
+   "英語リスニング",
+   "Nike earnings",
+   "Asics"
+  ],
+  "thumb": "studio/thumb/nike-china.jpg",
+  "short": {
+   "file": "short.mp4",
+   "title": "「〜に押される」は英語で? ナイキの中国売上32%減 #ビジネス英語 #shorts",
+   "ig_caption": "「安い地元の競合に、押されています」、英語で何と言う?\n\n✅ lose ground to\n〜に押される・後れをとる\n\n例文:We are losing ground to cheaper local rivals.\n(安い地元の競合に、押されています。)\n\nナイキの中国での売上は9〜11月に32%減(為替の影響除く)、10四半期連続のマイナス。アンタなど地元ブランドにシェアを奪われています。\n📌 保存して、次の会議前に見返そう\n▼ くわしい解説はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #ナイキ #アシックス #経済ニュース #英日字幕"
+  },
+  "carousel_caption": "ナイキの9〜11月期の売上は11%減、中国では32%減(為替の影響除く)で10四半期連続のマイナス。一方、アシックスは1〜9月に売上28.8%増でした。\n\nこのニュースから、会議で使える英語を3つ。\n\n1️⃣ lose ground to\n〜に押される・後れをとる\n\n2️⃣ turn around\n(業績などを)立て直す\n\n3️⃣ take time\n時間がかかる\n\n📌 保存して、次の会議の前に見返そう\n▼ 英語ナレーションの解説動画はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #ナイキ #中国市場 #経済ニュース #英語フレーズ"
+ },
+ "carousel": {
+  "cover": "ナイキが中国で<br><span style='color:#DE4A28'>押されている</span>",
+  "num": "−32%",
+  "numSub": "ナイキの中華圏売上(9〜11月期・為替の影響除く)",
+  "src": "Source: Nike results via Reuters (Dec 17, 2026)",
+  "phrases": [
+   {
+    "en": "lose ground to",
+    "jp": "〜に押される・後れをとる",
+    "key": "losing ground to",
+    "ex": "We are losing ground to cheaper local rivals.",
+    "ex_jp": "安い地元の競合に、押されています。"
+   },
+   {
+    "en": "turn around",
+    "jp": "(業績などを)立て直す",
+    "key": "turn around",
+    "ex": "We need a clear plan to turn around this store.",
+    "ex_jp": "この店舗を立て直す、はっきりした計画が必要です。"
+   },
+   {
+    "en": "take time",
+    "jp": "時間がかかる",
+    "key": "take time",
+    "ex": "Fixing our sales channels will take time.",
+    "ex_jp": "販売チャネルの立て直しには、時間がかかります。"
+   }
+  ]
+ }
+}

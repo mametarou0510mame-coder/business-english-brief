@@ -512,6 +512,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "factory") extra = factoryArt(svg, 1400, 560);
   if (v.art === "receipt") extra = receiptArt(svg, 1400, 520, v);
   if (v.art === "coins") extra = coinsArt(svg, 1400, 560);
+  if (v.art === "sneaker") extra = sneakerArt(svg, 1420, 520, v.art_label);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1507,5 +1508,38 @@ function coinsArt(svg, ox, oy) {
     for (let k = 10; k < 13; k++) { const c = last[k]; c.setAttribute("transform", `translate(${ox + 200 + p * 120},${oy + 180 - k * 30 - p * 40})`); c.setAttribute("opacity", Math.min(+c.getAttribute("opacity"), 1 - p)); }
     yen.setAttribute("y", oy + 180 - (13 - 3 * p) * 30 - 30);
     const q = E.back((ts - 2.8) / 0.5); tag.setAttribute("opacity", E.clamp(q * 2)); tag.setAttribute("transform", `translate(${ox + 330},${oy - 120}) scale(${0.6 + 0.4 * E.clamp(q)})`);
+  } };
+}
+
+// sneaker: a running shoe on a box, with a falling red arrow and a label (art_label, e.g. "CHINA −32%")
+function sneakerArt(svg, ox, oy, label) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 230, rx: 320, ry: 32, fill: "#000", opacity: .07 }, g);
+  const box = E.el("g", {}, g);
+  E.el("rect", { x: ox - 230, y: oy + 90, width: 460, height: 140, rx: 10, fill: "#E9E4DA", stroke: "#1A365D", "stroke-width": 5 }, box);
+  E.el("rect", { x: ox - 245, y: oy + 70, width: 490, height: 36, rx: 8, fill: "#D6CFC2", stroke: "#1A365D", "stroke-width": 5 }, box);
+  const shoe = E.el("g", {}, g);
+  // sole
+  E.el("path", { d: `M${ox - 220},${oy + 40} L${ox + 200},${oy + 40} Q${ox + 245},${oy + 40} ${ox + 240},${oy + 10} L${ox - 225},${oy + 10} Z`, fill: "#fff", stroke: "#1C1C1E", "stroke-width": 5, "stroke-linejoin": "round" }, shoe);
+  // upper
+  E.el("path", { d: `M${ox - 225},${oy + 10} L${ox - 215},${oy - 120} Q${ox - 150},${oy - 140} ${ox - 90},${oy - 110} Q${ox - 40},${oy - 60} ${ox + 60},${oy - 40} Q${ox + 200},${oy - 20} ${ox + 240},${oy + 10} Z`, fill: "#1A365D", stroke: "#1C1C1E", "stroke-width": 5, "stroke-linejoin": "round" }, shoe);
+  // swoosh-free side stripe (generic) + laces
+  E.el("path", { d: `M${ox - 170},${oy - 10} Q${ox - 20},${oy - 20} ${ox + 150},${oy - 30}`, fill: "none", stroke: "#DE4A28", "stroke-width": 16, "stroke-linecap": "round" }, shoe);
+  for (let k = 0; k < 4; k++) E.el("line", { x1: ox - 120 + k * 36, y1: oy - 104 + k * 14, x2: ox - 90 + k * 36, y2: oy - 80 + k * 14, stroke: "#fff", "stroke-width": 7, "stroke-linecap": "round" }, shoe);
+  const arrow = E.el("g", {}, g);
+  E.el("path", { d: `M0,0 L120,90 L150,60 L180,170 L70,140 L100,115 L-20,25 Z`, fill: "#DE4A28" }, arrow);
+  const tag = E.el("g", {}, g);
+  const tw = Math.max(200, (label || "").length * 26 + 60);
+  E.el("rect", { x: -tw / 2, y: -36, width: tw, height: 72, rx: 36, fill: "#DE4A28" }, tag);
+  E.el("text", { x: 0, y: 14, "text-anchor": "middle", "font-size": 40, "font-weight": 900, fill: "#fff", "font-family": "Inter" }, tag).textContent = label || "";
+  if (!label) tag.style.display = "none";
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.4));
+    const s = E.back((ts - 0.2) / 0.6), b = Math.sin(ts * 2.2) * 6 * E.clamp((ts - 0.8) / 0.5);
+    shoe.setAttribute("transform", `translate(0,${-40 * (1 - E.clamp(s)) + b - 8}) `);
+    shoe.setAttribute("opacity", E.clamp(s * 2));
+    const p = E.easeIO((ts - 1.6) / 0.9);
+    arrow.setAttribute("opacity", E.clamp(p * 3)); arrow.setAttribute("transform", `translate(${ox + 120 + p * 40},${oy - 300 + p * 60}) scale(${0.6 + 0.4 * p})`);
+    const q = E.back((ts - 2.4) / 0.5); tag.setAttribute("opacity", E.clamp(q * 2)); tag.setAttribute("transform", `translate(${ox - 60},${oy - 250}) scale(${0.6 + 0.4 * E.clamp(q)})`);
   } };
 }
