@@ -1,0 +1,1190 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Global debt, end of September 2026",
+    "value": 372,
+    "prefix": "$",
+    "suffix": "tn",
+    "tag": "+$16tn in nine months",
+    "sub": "世界の債務残高(2026年9月末)",
+    "src": "Source: IIF Global Debt Monitor, via Reuters (Dec 8, 2026)",
+    "art": "debt",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "Governments, companies and households all borrow money.",
+     "jp": "政府も企業も家計も、お金を借りています。",
+     "hl": [
+      "borrow",
+      "借りて"
+     ],
+     "start": 0.6,
+     "end": 3.58,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "Add it all up, and the world owes $372 trillion.",
+     "jp": "全部合わせると、世界の借金は372兆ドルです。",
+     "hl": [
+      "$372 trillion",
+      "372兆ドル"
+     ],
+     "start": 4.23,
+     "end": 8.287,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "That's up more than $16 trillion in just nine months.",
+     "jp": "わずか9か月で、16兆ドル以上増えました。",
+     "hl": [
+      "$16 trillion",
+      "16兆ドル"
+     ],
+     "start": 8.937,
+     "end": 12.476,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "It's a record, says the Institute of International Finance, or IIF.",
+     "jp": "国際金融協会(IIF)によると、過去最高です。",
+     "hl": [
+      "a record",
+      "過去最高"
+     ],
+     "start": 13.126,
+     "end": 17.617,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "Today: the world's debt mountain. Who is borrowing, and why does it matter?",
+     "jp": "今日のテーマは「世界の借金の山」。誰が借りていて、なぜ大事なのか。",
+     "hl": [
+      "debt mountain",
+      "借金の山"
+     ],
+     "start": 18.268,
+     "end": 22.197,
+     "audio": "00_04.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 23.197
+  },
+  {
+   "id": "what",
+   "chapter": "WHO OWES WHAT",
+   "vis": {
+    "type": "cards",
+    "title": "The world's debt, end of Q3 2026",
+    "title_jp": "世界の債務(2026年9月末)",
+    "items": [
+     {
+      "title": "Governments",
+      "jp": "政府の債務",
+      "value": "$112.9tn",
+      "note": "IIF (via Hürriyet)",
+      "color": "navy"
+     },
+     {
+      "title": "Companies",
+      "jp": "企業(金融以外)の債務",
+      "value": "$106.9tn",
+      "note": "IIF (via Hürriyet)",
+      "color": "amber"
+     },
+     {
+      "title": "Debt vs GDP",
+      "jp": "世界のGDP比",
+      "value": "311%",
+      "note": "309% at end-2025",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's break it down.",
+     "jp": "中身を分けてみましょう。",
+     "hl": [
+      "break it down",
+      "分けて"
+     ],
+     "start": 23.797,
+     "end": 24.919,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "Governments owe about $113 trillion.",
+     "jp": "政府の借金は約113兆ドル。",
+     "hl": [
+      "Governments",
+      "政府"
+     ],
+     "start": 25.569,
+     "end": 28.915,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "Non-financial companies owe about $107 trillion.",
+     "jp": "金融以外の企業は約107兆ドルです。",
+     "hl": [
+      "companies",
+      "企業"
+     ],
+     "start": 29.565,
+     "end": 33.631,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "All debt together is now nearly 311 percent of world GDP.",
+     "jp": "債務の合計は、世界のGDPの約311%になりました。",
+     "hl": [
+      "311 percent",
+      "311%"
+     ],
+     "start": 34.281,
+     "end": 39.079,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "In other words, it's about three years of the world's total output.",
+     "jp": "つまり、世界の生産の約3年分にあたります。",
+     "hl": [
+      "three years",
+      "約3年分"
+     ],
+     "start": 39.729,
+     "end": 43.398,
+     "audio": "01_04.wav"
+    }
+   ],
+   "start": 23.197,
+   "end": 44.398
+  },
+  {
+   "id": "why",
+   "chapter": "WHY IT GROWS",
+   "vis": {
+    "type": "flow",
+    "title": "Why debt keeps growing",
+    "title_jp": "借金が増え続ける理由",
+    "items": [
+     {
+      "title": "Defense & health",
+      "jp": "防衛・医療",
+      "color": "navy"
+     },
+     {
+      "title": "Energy security",
+      "jp": "エネルギー安全保障",
+      "color": "navy"
+     },
+     {
+      "title": "AI spending",
+      "jp": "AIへの投資",
+      "color": "amber"
+     },
+     {
+      "title": "More borrowing",
+      "jp": "借り入れが増える",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why is debt growing so fast?",
+     "jp": "なぜ借金はこんなに速く増えているのでしょうか。",
+     "hl": [
+      "so fast",
+      "速く"
+     ],
+     "start": 44.998,
+     "end": 46.68,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "Governments are spending more on defense and healthcare.",
+     "jp": "各国政府は、防衛や医療への支出を増やしています。",
+     "hl": [
+      "defense and healthcare",
+      "防衛や医療"
+     ],
+     "start": 47.33,
+     "end": 50.071,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "They're also paying for energy security.",
+     "jp": "エネルギー安全保障にもお金をかけています。",
+     "hl": [
+      "energy security",
+      "エネルギー安全保障"
+     ],
+     "start": 50.721,
+     "end": 52.826,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "And companies are pouring money into AI.",
+     "jp": "そして企業は、AIに巨額の資金をつぎ込んでいます。",
+     "hl": [
+      "pouring money",
+      "つぎ込んで"
+     ],
+     "start": 53.476,
+     "end": 55.707,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "Much of this is paid for with borrowed money.",
+     "jp": "その多くが、借りたお金でまかなわれています。",
+     "hl": [
+      "borrowed money",
+      "借りたお金"
+     ],
+     "start": 56.357,
+     "end": 58.588,
+     "audio": "02_04.wav"
+    },
+    {
+     "en": "Governments, led by China and the US, added over a third of the rise.",
+     "jp": "中国と米国を中心に、政府の借り入れが増加分の3分の1超を占めました。",
+     "hl": [
+      "over a third",
+      "3分の1超"
+     ],
+     "start": 59.238,
+     "end": 63.512,
+     "audio": "02_05.wav"
+    }
+   ],
+   "start": 44.398,
+   "end": 64.512
+  },
+  {
+   "id": "compete",
+   "chapter": "THE SAME POOL OF MONEY",
+   "vis": {
+    "type": "versus",
+    "title": "Share of global savings absorbed by government deficits",
+    "title_jp": "世界の貯蓄のうち、政府の赤字に回る割合",
+    "left": {
+     "title": "2003–07 average",
+     "jp": "2003〜07年の平均",
+     "value": "8%",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Now",
+     "jp": "現在",
+     "value": "~20%",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Here's the problem: there's only so much money to lend.",
+     "jp": "問題は、貸せるお金には限りがあることです。",
+     "hl": [
+      "only so much",
+      "限り"
+     ],
+     "start": 65.112,
+     "end": 68.08,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "From 2003 to 2007, government deficits used about 8 percent of global savings.",
+     "jp": "2003〜07年、政府の赤字は世界の貯蓄の約8%を使っていました。",
+     "hl": [
+      "8 percent",
+      "8%"
+     ],
+     "start": 68.73,
+     "end": 75.412,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "Now they use about a fifth.",
+     "jp": "今は、約5分の1です。",
+     "hl": [
+      "a fifth",
+      "5分の1"
+     ],
+     "start": 76.062,
+     "end": 77.411,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "And AI-related bond sales have more than doubled this year, to over $540 billion.",
+     "jp": "さらにAI関連の債券の発行は今年2倍以上に増え、5,400億ドルを超えました。",
+     "hl": [
+      "more than doubled",
+      "2倍以上"
+     ],
+     "start": 78.061,
+     "end": 84.627,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "So governments and AI companies are competing for the same money.",
+     "jp": "つまり、政府とAI企業が同じお金を奪い合っているのです。",
+     "hl": [
+      "competing for",
+      "奪い合って"
+     ],
+     "start": 85.277,
+     "end": 89.308,
+     "audio": "03_04.wav"
+    }
+   ],
+   "start": 64.512,
+   "end": 90.308
+  },
+  {
+   "id": "quote",
+   "chapter": "THE IIF'S WARNING",
+   "vis": {
+    "type": "quote",
+    "text": "Competition for capital is intensifying just as funding becomes more expensive.",
+    "jp": "資金の奪い合いは、調達コストが上がるのと同時に激しくなっている",
+    "by": "Institute of International Finance (Dec 8, 2026)"
+   },
+   "beats": [
+    {
+     "en": "The IIF put it this way.",
+     "jp": "IIFはこう表現しています。",
+     "hl": [
+      "put it this way",
+      "こう表現"
+     ],
+     "start": 90.908,
+     "end": 92.418,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Competition for money is growing, just as borrowing gets more expensive.",
+     "jp": "資金の奪い合いが、借り入れコストの上昇と同時に強まっている。",
+     "hl": [
+      "more expensive",
+      "コストの上昇"
+     ],
+     "start": 93.068,
+     "end": 97.403,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "In early December, the US 10-year bond yield was near 5 percent.",
+     "jp": "12月上旬、米国の10年国債の利回りは5%近くでした。",
+     "hl": [
+      "near 5 percent",
+      "5%近く"
+     ],
+     "start": 98.053,
+     "end": 102.462,
+     "audio": "04_02.wav"
+    }
+   ],
+   "start": 90.308,
+   "end": 103.462
+  },
+  {
+   "id": "where",
+   "chapter": "WHERE IT'S GROWING",
+   "vis": {
+    "type": "map",
+    "title": "Government debt vs GDP: who moved in 2026?",
+    "title_jp": "政府債務のGDP比:2026年に動いたのは?",
+    "markers": [
+     {
+      "label": "China 105% (+6pt)",
+      "jp": "中国",
+      "lat": 35,
+      "lon": 105,
+      "color": "red",
+      "dx": -400,
+      "dy": 60
+     },
+     {
+      "label": "US: big borrower",
+      "jp": "米国",
+      "lat": 39,
+      "lon": -98,
+      "color": "navy"
+     },
+     {
+      "label": "France ↑",
+      "jp": "フランス",
+      "lat": 47,
+      "lon": 2,
+      "color": "amber"
+     },
+     {
+      "label": "Japan <185% (−9pt)",
+      "jp": "日本",
+      "lat": 36,
+      "lon": 138,
+      "color": "green",
+      "dx": -200,
+      "dy": -70
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Where is the debt growing?",
+     "jp": "借金はどこで増えているのでしょうか。",
+     "hl": [
+      "growing",
+      "増えて"
+     ],
+     "start": 104.062,
+     "end": 105.278,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "China's government debt rose nearly 6 points this year, to 105 percent of GDP.",
+     "jp": "中国の政府債務はGDP比105%に。今年6ポイント近く上がりました。",
+     "hl": [
+      "105 percent",
+      "105%"
+     ],
+     "start": 105.928,
+     "end": 111.781,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "The US is also a major borrower.",
+     "jp": "米国も、大きな借り手です。",
+     "hl": [
+      "major borrower",
+      "大きな借り手"
+     ],
+     "start": 112.431,
+     "end": 114.511,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "In Europe, the ratio rose in France, Belgium, Finland and Norway.",
+     "jp": "欧州では、フランス、ベルギー、フィンランド、ノルウェーで上がりました。",
+     "hl": [
+      "France",
+      "フランス"
+     ],
+     "start": 115.161,
+     "end": 119.331,
+     "audio": "05_03.wav"
+    },
+    {
+     "en": "But Japan's ratio fell by more than 9 points, to below 185 percent.",
+     "jp": "でも日本は9ポイント超下がり、185%を下回りました。",
+     "hl": [
+      "fell",
+      "下がり"
+     ],
+     "start": 119.981,
+     "end": 125.575,
+     "audio": "05_04.wav"
+    },
+    {
+     "en": "Inflation and higher incomes made Japan's economy bigger on paper.",
+     "jp": "物価と所得が上がり、名目のGDPが大きくなったためです。",
+     "hl": [
+      "on paper",
+      "名目"
+     ],
+     "start": 126.225,
+     "end": 130.641,
+     "audio": "05_05.wav"
+    }
+   ],
+   "start": 103.462,
+   "end": 131.641
+  },
+  {
+   "id": "wall",
+   "chapter": "A WALL OF REPAYMENTS",
+   "vis": {
+    "type": "bars",
+    "title": "Long-term government debt due in 2027 (US$ trillion)",
+    "title_jp": "2027年に返済期限が来る政府の長期債務(兆ドル)",
+    "items": [
+     {
+      "label": "Developed",
+      "value": 7,
+      "display": "$7tn+",
+      "color": "navy"
+     },
+     {
+      "label": "Emerging",
+      "value": 3,
+      "display": "~$3tn",
+      "color": "amber"
+     },
+     {
+      "label": "Total",
+      "value": 10,
+      "display": "$10tn+",
+      "color": "red"
+     }
+    ],
+    "note": "Source: IIF, via Reuters (Dec 8, 2026) — excludes short-term debt",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Next comes a wall of repayments.",
+     "jp": "次に待っているのは、返済の壁です。",
+     "hl": [
+      "wall of repayments",
+      "返済の壁"
+     ],
+     "start": 132.241,
+     "end": 133.968,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "In 2027, rich countries must repay over $7 trillion of long-term government debt.",
+     "jp": "2027年、先進国は7兆ドル超の長期の政府債務を返済します。",
+     "hl": [
+      "$7 trillion",
+      "7兆ドル"
+     ],
+     "start": 134.618,
+     "end": 141.225,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "Emerging markets, about $3 trillion.",
+     "jp": "新興国は約3兆ドルです。",
+     "hl": [
+      "$3 trillion",
+      "3兆ドル"
+     ],
+     "start": 141.875,
+     "end": 144.566,
+     "audio": "06_02.wav"
+    },
+    {
+     "en": "That's over $10 trillion in total.",
+     "jp": "合計で10兆ドルを超えます。",
+     "hl": [
+      "$10 trillion",
+      "10兆ドル"
+     ],
+     "start": 145.216,
+     "end": 147.444,
+     "audio": "06_03.wav"
+    },
+    {
+     "en": "Governments usually refinance by selling new bonds, and borrowing now costs more.",
+     "jp": "政府はふつう新しい国債で借り換えますが、今は借り入れコストが高いのです。",
+     "hl": [
+      "refinance",
+      "借り換え"
+     ],
+     "start": 148.094,
+     "end": 152.822,
+     "audio": "06_04.wav"
+    },
+    {
+     "en": "The IIF says the weakest borrowers would feel the squeeze first.",
+     "jp": "IIFは、最も弱い借り手から苦しくなると指摘しています。",
+     "hl": [
+      "weakest borrowers",
+      "最も弱い借り手"
+     ],
+     "start": 153.472,
+     "end": 157.095,
+     "audio": "06_05.wav"
+    }
+   ],
+   "start": 131.641,
+   "end": 158.095
+  },
+  {
+   "id": "japan",
+   "chapter": "AND JAPAN?",
+   "vis": {
+    "type": "bars",
+    "title": "Japan's debt-service budget (yen trillion)",
+    "title_jp": "日本の国債費(国の借金の返済と利払い、兆円)",
+    "items": [
+     {
+      "label": "FY2026 budget",
+      "value": 31.3,
+      "display": "¥31.3tn",
+      "color": "navy"
+     },
+     {
+      "label": "FY2027 request",
+      "value": 36.6,
+      "display": "¥36.6tn",
+      "color": "red"
+     }
+    ],
+    "note": "Sources: nippon.com (Dec 26, 2025); Kyodo (Aug 25 & 31, 2026)",
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for Japan?",
+     "jp": "日本にとっては、どんな意味があるでしょうか。",
+     "hl": [
+      "Japan",
+      "日本"
+     ],
+     "start": 158.695,
+     "end": 160.161,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "This fiscal year, Japan's budget for debt costs passed 30 trillion yen for the first time.",
+     "jp": "今年度、国の国債費は初めて30兆円を超えました。",
+     "hl": [
+      "30 trillion yen",
+      "30兆円"
+     ],
+     "start": 160.811,
+     "end": 166.45,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "For next year, the Finance Ministry asked for a record 36.6 trillion yen.",
+     "jp": "来年度について、財務省は過去最高の36.6兆円を要求しています。",
+     "hl": [
+      "36.6 trillion yen",
+      "36.6兆円"
+     ],
+     "start": 167.1,
+     "end": 172.535,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "It assumes an interest rate of 3.8 percent, up from 3 percent.",
+     "jp": "想定金利は、3.0%から3.8%に引き上げられました。",
+     "hl": [
+      "3.8 percent",
+      "3.8%"
+     ],
+     "start": 173.185,
+     "end": 177.466,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "In September, Japan's 10-year yield touched 3.035 percent, a 30-year high.",
+     "jp": "9月、日本の10年国債の利回りは一時3.035%と、30年ぶりの高さに。",
+     "hl": [
+      "30-year high",
+      "30年ぶり"
+     ],
+     "start": 178.116,
+     "end": 184.283,
+     "audio": "07_04.wav"
+    },
+    {
+     "en": "Higher rates mean more tax money goes to interest.",
+     "jp": "金利が上がると、より多くの税金が利払いに回ります。",
+     "hl": [
+      "interest",
+      "利払い"
+     ],
+     "start": 184.933,
+     "end": 187.684,
+     "audio": "07_05.wav"
+    }
+   ],
+   "start": 158.095,
+   "end": 188.684
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Check due dates",
+      "jp": "借入の返済期限を確認",
+      "color": "navy"
+     },
+     {
+      "title": "Fixed or floating?",
+      "jp": "固定か変動か",
+      "color": "amber"
+     },
+     {
+      "title": "Refinance early",
+      "jp": "借り換えは早めに",
+      "color": "navy"
+     },
+     {
+      "title": "Watch partners",
+      "jp": "取引先の資金繰り",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ],
+     "start": 189.284,
+     "end": 191.622,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "First, check when your company's loans come due.",
+     "jp": "まず、自社の借入の返済期限を確認しましょう。",
+     "hl": [
+      "come due",
+      "返済期限"
+     ],
+     "start": 192.272,
+     "end": 194.74,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "Find out how much of your debt has fixed or floating rates.",
+     "jp": "固定金利と変動金利の割合も確かめましょう。",
+     "hl": [
+      "fixed or floating",
+      "固定金利と変動金利"
+     ],
+     "start": 195.39,
+     "end": 198.324,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "If you need to refinance, plan early and compare lenders.",
+     "jp": "借り換えが必要なら、早めに計画し、金融機関を比べましょう。",
+     "hl": [
+      "plan early",
+      "早めに計画"
+     ],
+     "start": 198.974,
+     "end": 202.192,
+     "audio": "08_03.wav"
+    },
+    {
+     "en": "And watch customers and suppliers who rely heavily on borrowing.",
+     "jp": "借り入れに大きく頼る取引先の資金繰りにも注意しましょう。",
+     "hl": [
+      "rely heavily on borrowing",
+      "借り入れに大きく頼る"
+     ],
+     "start": 202.842,
+     "end": 206.607,
+     "audio": "08_04.wav"
+    }
+   ],
+   "start": 188.684,
+   "end": 207.607
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Debt vs GDP",
+      "jp": "世界の債務のGDP比",
+      "value": "~311%",
+      "note": "narrow range since mid-2023",
+      "color": "navy"
+     },
+     {
+      "title": "Japan's ratio",
+      "jp": "日本の政府債務比率",
+      "value": "−9pt",
+      "note": "thanks to nominal growth",
+      "color": "green"
+     },
+     {
+      "title": "Global savings",
+      "jp": "世界の貯蓄(GDP比)",
+      "value": "27%",
+      "note": "vs 24–25% before 2008",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "But there's another side to the story.",
+     "jp": "でも、別の見方もあります。",
+     "hl": [
+      "another side",
+      "別の見方"
+     ],
+     "start": 208.207,
+     "end": 209.924,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "Debt to GDP has stayed in a narrow range since mid-2023.",
+     "jp": "債務のGDP比は、2023年半ばから狭い範囲にとどまっています。",
+     "hl": [
+      "narrow range",
+      "狭い範囲"
+     ],
+     "start": 210.574,
+     "end": 215.204,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "Japan shows how growth and inflation can shrink the ratio.",
+     "jp": "日本の例は、成長と物価上昇で比率が下がりうることを示しています。",
+     "hl": [
+      "shrink the ratio",
+      "比率が下がり"
+     ],
+     "start": 215.854,
+     "end": 219.363,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "And global savings have risen to about 27 percent of GDP.",
+     "jp": "世界の貯蓄も、GDPの約27%に増えています。",
+     "hl": [
+      "27 percent",
+      "27%"
+     ],
+     "start": 220.013,
+     "end": 224.483,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "Still, the IIF warns that losses could grow if AI investments disappoint.",
+     "jp": "それでもIIFは、AI投資の収益が期待に届かなければ損失が膨らみうると警告しています。",
+     "hl": [
+      "disappoint",
+      "期待に届かなければ"
+     ],
+     "start": 225.133,
+     "end": 230.155,
+     "audio": "09_04.wav"
+    }
+   ],
+   "start": 207.607,
+   "end": 231.155
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "take on debt",
+      "jp": "借金を抱える・借り入れを増やす",
+      "key": "take on",
+      "ex": "We shouldn't take on more debt until sales recover.",
+      "ex_jp": "売上回復までは、借り入れを増やすべきではありません。"
+     },
+     {
+      "en": "compete for",
+      "jp": "〜を奪い合う・〜を求めて競う",
+      "key": "competing for",
+      "ex": "We're competing for the same engineers as big tech.",
+      "ex_jp": "大手IT企業と同じエンジニアを奪い合っています。"
+     },
+     {
+      "en": "refinance",
+      "jp": "(借入を)借り換える",
+      "key": "refinance",
+      "ex": "Let's refinance the loan before it comes due.",
+      "ex_jp": "返済期限が来る前に、借り換えましょう。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 231.755,
+     "end": 233.5,
+     "audio": "10_00.wav"
+    },
+    {
+     "en": "take on debt.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "take on debt",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 234.15,
+     "end": 234.949,
+     "audio": "10_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 235.599,
+     "end": 238.099,
+     "audio": "10_02.wav"
+    },
+    {
+     "en": "We shouldn't take on more debt until sales recover.",
+     "jp": "売上回復までは、借り入れを増やすべきではありません。",
+     "hl": [
+      "take on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 238.749,
+     "end": 241.521,
+     "audio": "10_03.wav"
+    },
+    {
+     "en": "We shouldn't take on more debt until sales recover.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "take on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 242.171,
+     "end": 244.943,
+     "audio": "10_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 245.593,
+     "end": 248.593,
+     "audio": "10_05.wav"
+    },
+    {
+     "en": "compete for.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "compete for",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 249.243,
+     "end": 249.949,
+     "audio": "10_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 250.599,
+     "end": 253.099,
+     "audio": "10_07.wav"
+    },
+    {
+     "en": "We're competing for the same engineers as big tech.",
+     "jp": "大手IT企業と同じエンジニアを奪い合っています。",
+     "hl": [
+      "competing for",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 253.749,
+     "end": 256.537,
+     "audio": "10_08.wav"
+    },
+    {
+     "en": "We're competing for the same engineers as big tech.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "competing for",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 257.187,
+     "end": 259.974,
+     "audio": "10_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 260.624,
+     "end": 263.624,
+     "audio": "10_10.wav"
+    },
+    {
+     "en": "refinance.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "refinance",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 264.274,
+     "end": 265.116,
+     "audio": "10_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 265.766,
+     "end": 268.266,
+     "audio": "10_12.wav"
+    },
+    {
+     "en": "Let's refinance the loan before it comes due.",
+     "jp": "返済期限が来る前に、借り換えましょう。",
+     "hl": [
+      "refinance",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 268.916,
+     "end": 271.236,
+     "audio": "10_13.wav"
+    },
+    {
+     "en": "Let's refinance the loan before it comes due.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "refinance",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 271.886,
+     "end": 274.205,
+     "audio": "10_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 274.855,
+     "end": 277.855,
+     "audio": "10_15.wav"
+    }
+   ],
+   "start": 231.155,
+   "end": 278.855
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "take on debt",
+     "compete for",
+     "refinance"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 279.455,
+     "end": 282.428,
+     "audio": "11_00.wav"
+    }
+   ],
+   "start": 278.855,
+   "end": 283.428
+  }
+ ],
+ "total": 283.428,
+ "portrait": null
+}

@@ -1,0 +1,1106 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Honda's next president, from April 2027",
+    "value": 49,
+    "suffix": " years old",
+    "tag": "Youngest in 50+ years",
+    "sub": "ホンダの次期社長・四竈真人氏の年齢",
+    "src": "Source: Kyodo, Jiji, Reuters via electrive (Dec 10, 2026)",
+    "art": "ev",
+    "num_at": 2,
+    "tag_at": 3
+   },
+   "beats": [
+    {
+     "en": "Honda is changing its boss.",
+     "jp": "ホンダが、社長を交代します。",
+     "hl": [
+      "changing its boss",
+      "社長を交代"
+     ],
+     "start": 0.6,
+     "end": 2.125,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "The new president is Mahito Shikama, an engineer.",
+     "jp": "新しい社長は、技術者の四竈真人氏です。",
+     "hl": [
+      "an engineer",
+      "技術者"
+     ],
+     "start": 2.775,
+     "end": 5.707,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "He's 49 years old.",
+     "jp": "年齢は49歳です。",
+     "hl": [
+      "49",
+      "49歳"
+     ],
+     "start": 6.357,
+     "end": 7.853,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "That makes him Honda's youngest leader in more than 50 years.",
+     "jp": "ホンダでは、50年以上ぶりの若いトップになります。",
+     "hl": [
+      "youngest",
+      "若い"
+     ],
+     "start": 8.503,
+     "end": 12.116,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "He takes over in April 2027.",
+     "jp": "就任は2027年4月です。",
+     "hl": [
+      "April 2027",
+      "2027年4月"
+     ],
+     "start": 12.766,
+     "end": 15.085,
+     "audio": "00_04.wav"
+    },
+    {
+     "en": "Today: why a giant carmaker decided to change course.",
+     "jp": "今日は、巨大自動車メーカーが方針を変えた理由を見ていきます。",
+     "hl": [
+      "change course",
+      "方針を変えた"
+     ],
+     "start": 15.735,
+     "end": 18.959,
+     "audio": "00_05.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 19.959
+  },
+  {
+   "id": "road",
+   "chapter": "HOW WE GOT HERE",
+   "vis": {
+    "type": "flow",
+    "title": "Honda's road to a new leader",
+    "title_jp": "社長交代までの流れ",
+    "items": [
+     {
+      "title": "2021: Big EV goal",
+      "jp": "EVへ大きく舵",
+      "color": "navy"
+     },
+     {
+      "title": "Feb 2025: Nissan talks end",
+      "jp": "日産と統合破談",
+      "color": "muted"
+     },
+     {
+      "title": "Mar 2026: EV pullback",
+      "jp": "EV目標を撤回",
+      "color": "amber"
+     },
+     {
+      "title": "Dec 2026: New president",
+      "jp": "新社長を発表",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "How did Honda get here?",
+     "jp": "ホンダは、どうしてここに至ったのでしょうか。",
+     "hl": [
+      "get here",
+      "至った"
+     ],
+     "start": 20.559,
+     "end": 21.768,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "Toshihiro Mibe became president in 2021 and bet big on electric cars.",
+     "jp": "三部敏宏氏は2021年に社長になり、EVに大きく賭けました。",
+     "hl": [
+      "bet big",
+      "大きく賭け"
+     ],
+     "start": 22.418,
+     "end": 28.019,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "In February 2025, merger talks with Nissan fell apart.",
+     "jp": "2025年2月、日産との経営統合の協議が破談になりました。",
+     "hl": [
+      "fell apart",
+      "破談"
+     ],
+     "start": 28.669,
+     "end": 32.822,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "In March 2026, Honda dropped its goal of selling only EVs and fuel-cell cars by 2040.",
+     "jp": "2026年3月、2040年に新車をすべてEVと燃料電池車にする目標を撤回しました。",
+     "hl": [
+      "dropped its goal",
+      "目標を撤回"
+     ],
+     "start": 33.472,
+     "end": 40.448,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "And in December, it named a new president.",
+     "jp": "そして12月、新しい社長を発表しました。",
+     "hl": [
+      "new president",
+      "新しい社長"
+     ],
+     "start": 41.098,
+     "end": 43.568,
+     "audio": "01_04.wav"
+    },
+    {
+     "en": "Mibe will become chairman, without running the business.",
+     "jp": "三部氏は会長になり、業務の執行には関わりません。",
+     "hl": [
+      "chairman",
+      "会長"
+     ],
+     "start": 44.218,
+     "end": 46.998,
+     "audio": "01_05.wav"
+    }
+   ],
+   "start": 19.959,
+   "end": 47.998
+  },
+  {
+   "id": "loss",
+   "chapter": "THE COST OF THE EV BET",
+   "vis": {
+    "type": "versus",
+    "title": "Honda's operating profit",
+    "title_jp": "ホンダの営業損益",
+    "left": {
+     "title": "Year to Mar 2026",
+     "jp": "2026年3月期(実績)",
+     "value": "−¥414B",
+     "color": "red"
+    },
+    "right": {
+     "title": "Year to Mar 2027",
+     "jp": "2027年3月期(見通し)",
+     "value": "+¥780B",
+     "color": "navy"
+    },
+    "at": [
+     1,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "The EV bet was expensive.",
+     "jp": "EVへの賭けは、高くつきました。",
+     "hl": [
+      "expensive",
+      "高くつき"
+     ],
+     "start": 48.598,
+     "end": 50.244,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "In the year to March 2026, Honda had an operating loss of 414 billion yen.",
+     "jp": "2026年3月期、ホンダは4,140億円の営業赤字でした。",
+     "hl": [
+      "414 billion yen",
+      "4,140億円"
+     ],
+     "start": 50.894,
+     "end": 57.199,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "It was Honda's first net loss since it listed its shares, Jiji reports.",
+     "jp": "上場以来初めての最終赤字だったと、時事通信は伝えています。",
+     "hl": [
+      "first net loss",
+      "初めての最終赤字"
+     ],
+     "start": 57.849,
+     "end": 61.942,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "Reuters says EV writedowns and impairments totaled more than 12 billion dollars.",
+     "jp": "ロイターによると、EV関連の減損などは120億ドルを超えました。",
+     "hl": [
+      "12 billion dollars",
+      "120億ドル"
+     ],
+     "start": 62.592,
+     "end": 67.671,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "This year, Honda expects to swing back to a 780-billion-yen profit.",
+     "jp": "今期は、7,800億円の営業黒字に戻る見通しです。",
+     "hl": [
+      "780-billion-yen",
+      "7,800億円"
+     ],
+     "start": 68.321,
+     "end": 73.275,
+     "audio": "02_04.wav"
+    },
+    {
+     "en": "It raised that forecast from 650 billion in November.",
+     "jp": "11月に、6,500億円から見通しを引き上げました。",
+     "hl": [
+      "raised",
+      "引き上げ"
+     ],
+     "start": 73.925,
+     "end": 77.809,
+     "audio": "02_05.wav"
+    }
+   ],
+   "start": 47.998,
+   "end": 78.809
+  },
+  {
+   "id": "why",
+   "chapter": "WHY EVS HURT",
+   "vis": {
+    "type": "cards",
+    "title": "Why the EV plan stalled",
+    "title_jp": "EV計画がつまずいた理由",
+    "items": [
+     {
+      "title": "US demand",
+      "jp": "米国のEV需要",
+      "value": "Down",
+      "note": "subsidies removed (Handelsblatt, via electrive)",
+      "color": "navy"
+     },
+     {
+      "title": "New EVs",
+      "jp": "新型EVの開発",
+      "value": "Halted",
+      "note": "announced March 2026 (Kyodo)",
+      "color": "amber"
+     },
+     {
+      "title": "Writedowns",
+      "jp": "減損など",
+      "value": "$12B+",
+      "note": "EV realignment (Reuters)",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why did the EV plan stall?",
+     "jp": "なぜEVの計画はつまずいたのでしょうか。",
+     "hl": [
+      "stall",
+      "つまずいた"
+     ],
+     "start": 79.409,
+     "end": 80.91,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "In the US, EV demand slowed after government support was cut.",
+     "jp": "米国では、政府の支援が打ち切られたあと、EV需要が鈍りました。",
+     "hl": [
+      "EV demand slowed",
+      "EV需要が鈍り"
+     ],
+     "start": 81.56,
+     "end": 85.609,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "Honda had planned new EV factories and models there.",
+     "jp": "ホンダは米国で、EVの新工場や新車種を計画していました。",
+     "hl": [
+      "new EV factories",
+      "新工場"
+     ],
+     "start": 86.259,
+     "end": 89.352,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "So in March 2026, Honda stopped developing new EVs.",
+     "jp": "そこで2026年3月、ホンダは新しいEVの開発を止めました。",
+     "hl": [
+      "stopped developing",
+      "開発を止め"
+     ],
+     "start": 90.002,
+     "end": 94.15,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "Plans it had already paid for turned into costly losses.",
+     "jp": "すでにお金をかけた計画が、大きな損失に変わりました。",
+     "hl": [
+      "costly losses",
+      "大きな損失"
+     ],
+     "start": 94.8,
+     "end": 98.054,
+     "audio": "03_04.wav"
+    }
+   ],
+   "start": 78.809,
+   "end": 99.054
+  },
+  {
+   "id": "who",
+   "chapter": "WHO IS SHIKAMA?",
+   "vis": {
+    "type": "flow",
+    "title": "Mahito Shikama's career",
+    "title_jp": "四竈真人氏の経歴",
+    "items": [
+     {
+      "title": "2002: Joins Honda",
+      "jp": "入社・エンジン開発",
+      "color": "navy"
+     },
+     {
+      "title": "2021: Level 3 car",
+      "jp": "自動運転レベル3",
+      "color": "green"
+     },
+     {
+      "title": "2022: Software-defined cars",
+      "jp": "SDV開発を統括",
+      "color": "amber"
+     },
+     {
+      "title": "2027: President",
+      "jp": "社長に",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "So who is the new leader?",
+     "jp": "では、新しいリーダーはどんな人でしょうか。",
+     "hl": [
+      "new leader",
+      "新しいリーダー"
+     ],
+     "start": 99.654,
+     "end": 100.945,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "He joined Honda in 2002 and started in engine development.",
+     "jp": "2002年に入社し、エンジン開発からスタートしました。",
+     "hl": [
+      "engine development",
+      "エンジン開発"
+     ],
+     "start": 101.595,
+     "end": 105.692,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "He led the world's first Level 3 self-driving car for sale, in 2021.",
+     "jp": "2021年、世界初の市販レベル3自動運転車の開発を率いました。",
+     "hl": [
+      "Level 3",
+      "レベル3"
+     ],
+     "start": 106.342,
+     "end": 111.311,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "From 2022, he headed software-defined vehicles, cars run by software.",
+     "jp": "2022年からは、ソフトウェアで動く車「SDV」の開発を率いています。",
+     "hl": [
+      "software-defined",
+      "SDV"
+     ],
+     "start": 111.961,
+     "end": 117.185,
+     "audio": "04_03.wav"
+    },
+    {
+     "en": "Some call him “Mr SDV”.",
+     "jp": "「ミスターSDV」と呼ぶメディアもあります。",
+     "hl": [
+      "Mr SDV",
+      "ミスターSDV"
+     ],
+     "start": 117.835,
+     "end": 119.707,
+     "audio": "04_04.wav"
+    }
+   ],
+   "start": 99.054,
+   "end": 120.707
+  },
+  {
+   "id": "speed",
+   "chapter": "HIS MESSAGE",
+   "vis": {
+    "type": "quote",
+    "text": "At the same speed as before, we can't keep up with the world.",
+    "jp": "これまでと同じスピードでは世界の変化に追い付くことはできない",
+    "by": "Mahito Shikama, Dec 10, 2026 (Kyodo)"
+   },
+   "beats": [
+    {
+     "en": "His main message is about speed.",
+     "jp": "彼のメッセージの中心は、スピードです。",
+     "hl": [
+      "speed",
+      "スピード"
+     ],
+     "start": 121.307,
+     "end": 123.04,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "He says Honda can't keep up if it moves at the same speed as before.",
+     "jp": "これまでと同じスピードでは、変化に追い付けないと言います。",
+     "hl": [
+      "same speed",
+      "同じスピード"
+     ],
+     "start": 123.69,
+     "end": 127.514,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "He wants faster decisions and faster action.",
+     "jp": "意思決定と行動を、もっと速くしたいと考えています。",
+     "hl": [
+      "faster decisions",
+      "意思決定"
+     ],
+     "start": 128.164,
+     "end": 130.772,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "And his goal is simple: to hear people say the fun Honda is back.",
+     "jp": "目標は「面白いホンダが帰ってきた」と言われることです。",
+     "hl": [
+      "the fun Honda",
+      "面白いホンダ"
+     ],
+     "start": 131.422,
+     "end": 135.285,
+     "audio": "05_03.wav"
+    }
+   ],
+   "start": 120.707,
+   "end": 136.285
+  },
+  {
+   "id": "rivals",
+   "chapter": "THE BIGGER PICTURE",
+   "vis": {
+    "type": "map",
+    "title": "Where Honda's challenges are",
+    "title_jp": "ホンダの課題はどこに",
+    "markers": [
+     {
+      "label": "US: EV demand slowed",
+      "jp": "",
+      "lat": 38,
+      "lon": -97,
+      "color": "navy",
+      "dx": -200,
+      "dy": 0
+     },
+     {
+      "label": "China: fast EV rivals",
+      "jp": "中国勢",
+      "lat": 32,
+      "lon": 110,
+      "color": "red",
+      "dx": -330,
+      "dy": -10
+     },
+     {
+      "label": "Japan: Nissan, SDV tie-up",
+      "jp": "日産と協業",
+      "lat": 36,
+      "lon": 139,
+      "color": "amber",
+      "dx": -230,
+      "dy": 90
+     }
+    ],
+    "at": [
+     1,
+     2,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's zoom out.",
+     "jp": "視野を広げてみましょう。",
+     "hl": [
+      "zoom out",
+      "視野を広げ"
+     ],
+     "start": 136.885,
+     "end": 137.802,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "In the US, EV sales cooled, so Honda shifted toward hybrids.",
+     "jp": "米国ではEVの販売が冷え、ホンダはハイブリッドへ軸足を移しました。",
+     "hl": [
+      "hybrids",
+      "ハイブリッド"
+     ],
+     "start": 138.452,
+     "end": 142.609,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "In China, local carmakers develop EVs and software very fast.",
+     "jp": "中国では、地元メーカーがEVとソフトを非常に速く開発しています。",
+     "hl": [
+      "very fast",
+      "非常に速く"
+     ],
+     "start": 143.259,
+     "end": 147.575,
+     "audio": "06_02.wav"
+    },
+    {
+     "en": "Analyst Takaki Nakanishi says Honda should work with partners more and learn from China.",
+     "jp": "アナリストの中西孝樹氏は、協業を増やし、中国から学ぶべきだと言います。",
+     "hl": [
+      "learn from China",
+      "中国から学ぶ"
+     ],
+     "start": 148.225,
+     "end": 153.771,
+     "audio": "06_03.wav"
+    },
+    {
+     "en": "And in August 2026, Honda and Nissan agreed to share core software parts.",
+     "jp": "2026年8月、ホンダと日産はソフトの中核部品の共通化で合意しました。",
+     "hl": [
+      "share",
+      "共通化"
+     ],
+     "start": 154.421,
+     "end": 159.588,
+     "audio": "06_04.wav"
+    }
+   ],
+   "start": 136.285,
+   "end": 160.588
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Big bets need exits",
+      "jp": "撤退の基準を決める",
+      "color": "navy"
+     },
+     {
+      "title": "Speed up decisions",
+      "jp": "決定を速く",
+      "color": "amber"
+     },
+     {
+      "title": "Partner, don't do it all",
+      "jp": "自前主義を見直す",
+      "color": "green"
+     },
+     {
+      "title": "Suppliers: plan for change",
+      "jp": "取引先は変化に備える",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ],
+     "start": 161.188,
+     "end": 163.526,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "Big bets are fine, but decide early when you'll change course.",
+     "jp": "大きな賭けはいい。でも、いつ方針を変えるかを先に決めておきましょう。",
+     "hl": [
+      "decide early",
+      "先に決めて"
+     ],
+     "start": 164.176,
+     "end": 167.494,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "Slow approvals can cost more than a wrong first step.",
+     "jp": "承認の遅さは、最初の一歩の失敗より高くつくことがあります。",
+     "hl": [
+      "Slow approvals",
+      "承認の遅さ"
+     ],
+     "start": 168.144,
+     "end": 170.973,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "Don't build everything yourself; good partners save time.",
+     "jp": "すべてを自前でつくる必要はありません。良い協業相手は時間を節約します。",
+     "hl": [
+      "good partners",
+      "良い協業相手"
+     ],
+     "start": 171.623,
+     "end": 174.916,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "If you supply carmakers, expect more hybrids and software work, and fewer EV orders for now.",
+     "jp": "自動車部品の会社なら、当面はハイブリッドとソフトの仕事が増え、EVの注文は減ると見込みましょう。",
+     "hl": [
+      "more hybrids",
+      "ハイブリッド"
+     ],
+     "start": 175.566,
+     "end": 181.472,
+     "audio": "07_04.wav"
+    }
+   ],
+   "start": 160.588,
+   "end": 182.472
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Not about EVs",
+      "jp": "EVが理由ではない",
+      "value": "Mibe",
+      "note": "“not because of the writedowns” (Jiji)",
+      "color": "navy"
+     },
+     {
+      "title": "Profits",
+      "jp": "利益",
+      "value": "Up",
+      "note": "forecast raised to ¥780B",
+      "color": "green"
+     },
+     {
+      "title": "Motorcycles",
+      "jp": "二輪事業",
+      "value": "Strong",
+      "note": "supported results (Reuters)",
+      "color": "amber"
+     },
+     {
+      "title": "EVs later",
+      "jp": "EVはこの先も",
+      "value": "Ready",
+      "note": "launch when demand returns (Shikama)",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "But there's another side to the story.",
+     "jp": "でも、別の見方もあります。",
+     "hl": [
+      "another side",
+      "別の見方"
+     ],
+     "start": 183.072,
+     "end": 184.789,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "Mibe says the change is not because of the EV writedowns.",
+     "jp": "三部氏は、交代はEVの減損が理由ではないと話しています。",
+     "hl": [
+      "not because",
+      "理由ではない"
+     ],
+     "start": 185.439,
+     "end": 188.654,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "Honda's profits are recovering, and it raised its forecast.",
+     "jp": "ホンダの利益は回復しており、見通しも引き上げました。",
+     "hl": [
+      "recovering",
+      "回復"
+     ],
+     "start": 189.304,
+     "end": 192.676,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "Its profitable motorcycle business helped support the results, Reuters says.",
+     "jp": "利益率の高い二輪事業が業績を支えたと、ロイターは伝えています。",
+     "hl": [
+      "motorcycle",
+      "二輪"
+     ],
+     "start": 193.326,
+     "end": 197.778,
+     "audio": "08_03.wav"
+    },
+    {
+     "en": "And Shikama says Honda will be ready to launch EVs when demand returns.",
+     "jp": "四竈氏は、需要が戻ればEVを出せるよう準備すると言います。",
+     "hl": [
+      "when demand returns",
+      "需要が戻れば"
+     ],
+     "start": 198.428,
+     "end": 202.969,
+     "audio": "08_04.wav"
+    }
+   ],
+   "start": 182.472,
+   "end": 203.969
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "change course",
+      "jp": "方針を転換する・路線を変える",
+      "key": "change course",
+      "ex": "We may need to change course on this project.",
+      "ex_jp": "このプロジェクトは、方針を転換する必要があるかもしれません。"
+     },
+     {
+      "en": "bet on",
+      "jp": "〜に賭ける・〜に力を注ぐ",
+      "key": "bet on",
+      "ex": "We decided to bet on hybrids, not just EVs.",
+      "ex_jp": "EVだけでなく、ハイブリッドにも力を注ぐことにしました。"
+     },
+     {
+      "en": "agile",
+      "jp": "機敏な・素早く動ける",
+      "key": "agile",
+      "ex": "We need a more agile team to respond to customers.",
+      "ex_jp": "顧客に対応するには、もっと機敏なチームが必要です。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 204.569,
+     "end": 206.315,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "change course.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "change course",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 206.965,
+     "end": 207.776,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 208.426,
+     "end": 210.926,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "We may need to change course on this project.",
+     "jp": "このプロジェクトは、方針を転換する必要があるかもしれません。",
+     "hl": [
+      "change course",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 211.576,
+     "end": 213.77,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "We may need to change course on this project.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "change course",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 214.42,
+     "end": 216.614,
+     "audio": "09_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 217.264,
+     "end": 220.264,
+     "audio": "09_05.wav"
+    },
+    {
+     "en": "bet on.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "bet on",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 220.914,
+     "end": 221.521,
+     "audio": "09_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 222.171,
+     "end": 224.671,
+     "audio": "09_07.wav"
+    },
+    {
+     "en": "We decided to bet on hybrids, not just EVs.",
+     "jp": "EVだけでなく、ハイブリッドにも力を注ぐことにしました。",
+     "hl": [
+      "bet on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 225.321,
+     "end": 228.16,
+     "audio": "09_08.wav"
+    },
+    {
+     "en": "We decided to bet on hybrids, not just EVs.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "bet on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 228.81,
+     "end": 231.649,
+     "audio": "09_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 232.299,
+     "end": 235.299,
+     "audio": "09_10.wav"
+    },
+    {
+     "en": "agile.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "agile",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 235.949,
+     "end": 236.436,
+     "audio": "09_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 237.086,
+     "end": 239.586,
+     "audio": "09_12.wav"
+    },
+    {
+     "en": "We need a more agile team to respond to customers.",
+     "jp": "顧客に対応するには、もっと機敏なチームが必要です。",
+     "hl": [
+      "agile",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 240.236,
+     "end": 243.083,
+     "audio": "09_13.wav"
+    },
+    {
+     "en": "We need a more agile team to respond to customers.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "agile",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 243.733,
+     "end": 246.578,
+     "audio": "09_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 247.228,
+     "end": 250.228,
+     "audio": "09_15.wav"
+    }
+   ],
+   "start": 203.969,
+   "end": 251.228
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "change course",
+     "bet on",
+     "agile"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 251.828,
+     "end": 254.802,
+     "audio": "10_00.wav"
+    }
+   ],
+   "start": 251.228,
+   "end": 255.802
+  }
+ ],
+ "total": 255.802,
+ "portrait": null
+}

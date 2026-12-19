@@ -1,0 +1,1089 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Japan's trade deficit, November 2026",
+    "value": 1.2,
+    "decimals": 1,
+    "prefix": "¥",
+    "suffix": " trillion",
+    "tag": "About 2× the forecast",
+    "sub": "11月の貿易赤字(1兆2,166億円)",
+    "src": "Source: Ministry of Finance, Japan; Reuters (Dec 16, 2026)",
+    "art": "deficit",
+    "num_at": 1,
+    "tag_at": 3
+   },
+   "beats": [
+    {
+     "en": "Japan sold more to the world in November.",
+     "jp": "11月、日本の輸出は増えました。",
+     "hl": [
+      "sold more",
+      "輸出は増え"
+     ],
+     "start": 0.6,
+     "end": 2.866,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "But it still ran a trade deficit of about 1.2 trillion yen.",
+     "jp": "それでも、貿易赤字は約1兆2,000億円でした。",
+     "hl": [
+      "1.2 trillion yen",
+      "約1兆2,000億円"
+     ],
+     "start": 3.516,
+     "end": 7.36,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "A year earlier, Japan had a small surplus.",
+     "jp": "1年前は、小さな黒字でした。",
+     "hl": [
+      "surplus",
+      "黒字"
+     ],
+     "start": 8.01,
+     "end": 10.678,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "The deficit was about twice what economists expected, Reuters says.",
+     "jp": "ロイターによると、赤字は予想の約2倍でした。",
+     "hl": [
+      "twice",
+      "約2倍"
+     ],
+     "start": 11.328,
+     "end": 15.684,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "Today: Japan sells more chips, but pays far more for energy.",
+     "jp": "今日は、半導体は売れているのに、エネルギー代が膨らむ話です。",
+     "hl": [
+      "energy",
+      "エネルギー代"
+     ],
+     "start": 16.334,
+     "end": 20.145,
+     "audio": "00_04.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 21.145
+  },
+  {
+   "id": "growth",
+   "chapter": "WHAT HAPPENED",
+   "vis": {
+    "type": "bars",
+    "title": "Exports and imports vs a year earlier (%)",
+    "title_jp": "輸出と輸入の伸び(前年同月比・%)",
+    "items": [
+     {
+      "label": "Exports Oct",
+      "value": 20.5,
+      "display": "+20.5%",
+      "color": "muted"
+     },
+     {
+      "label": "Imports Oct",
+      "value": 21.6,
+      "display": "+21.6%",
+      "color": "muted"
+     },
+     {
+      "label": "Exports Nov",
+      "value": 11.5,
+      "display": "+11.5%",
+      "color": "navy"
+     },
+     {
+      "label": "Imports Nov",
+      "value": 27.5,
+      "display": "+27.5%",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     1,
+     2,
+     3
+    ],
+    "note": "Source: Ministry of Finance, Japan; Reuters (Nov 18 & Dec 16, 2026)"
+   },
+   "beats": [
+    {
+     "en": "Let's compare exports and imports with a year earlier.",
+     "jp": "輸出と輸入を、1年前と比べてみましょう。",
+     "hl": [
+      "compare",
+      "比べて"
+     ],
+     "start": 21.745,
+     "end": 24.774,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "In October, both grew by about 21%, and exports hit a monthly record.",
+     "jp": "10月はどちらも約21%増え、輸出は月間で過去最高でした。",
+     "hl": [
+      "monthly record",
+      "過去最高"
+     ],
+     "start": 25.424,
+     "end": 30.618,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "In November, exports grew 11.5%, slower than forecast.",
+     "jp": "11月の輸出は11.5%増で、予想を下回りました。",
+     "hl": [
+      "11.5%",
+      "11.5%"
+     ],
+     "start": 31.268,
+     "end": 36.011,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "But imports jumped 27.5%.",
+     "jp": "ところが、輸入は27.5%も増えました。",
+     "hl": [
+      "27.5%",
+      "27.5%"
+     ],
+     "start": 36.661,
+     "end": 39.284,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "When imports grow faster, the balance falls into the red.",
+     "jp": "輸入の伸びが大きいと、収支は赤字になります。",
+     "hl": [
+      "into the red",
+      "赤字"
+     ],
+     "start": 39.934,
+     "end": 43.206,
+     "audio": "01_04.wav"
+    }
+   ],
+   "start": 21.145,
+   "end": 44.206
+  },
+  {
+   "id": "sells",
+   "chapter": "WHAT JAPAN SELLS",
+   "vis": {
+    "type": "cards",
+    "title": "November exports vs a year earlier",
+    "title_jp": "11月の輸出(前年同月比)",
+    "items": [
+     {
+      "title": "Chips & parts",
+      "jp": "半導体等電子部品",
+      "value": "+47%",
+      "note": "¥849B / 8,490億円",
+      "color": "red"
+     },
+     {
+      "title": "Chip-making tools",
+      "jp": "半導体製造装置",
+      "value": "+30%",
+      "note": "¥493B / 4,926億円",
+      "color": "red"
+     },
+     {
+      "title": "Cars",
+      "jp": "自動車",
+      "value": "+7%",
+      "note": "units −0.6% / 台数は減少",
+      "color": "navy"
+     },
+     {
+      "title": "To the U.S.",
+      "jp": "米国向け",
+      "value": "+6.6%",
+      "note": "Oct: +23.9% / 10月から鈍化",
+      "color": "muted"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "What is Japan selling more of? Chips.",
+     "jp": "何がよく売れているのでしょう? 半導体です。",
+     "hl": [
+      "Chips",
+      "半導体"
+     ],
+     "start": 44.806,
+     "end": 47.028,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "Exports of chips and electronic parts rose 47%.",
+     "jp": "半導体などの電子部品の輸出は47%増えました。",
+     "hl": [
+      "47%",
+      "47%"
+     ],
+     "start": 47.678,
+     "end": 51.656,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "Machines that make chips rose about 30%, thanks to AI demand.",
+     "jp": "AI需要で、半導体製造装置も約30%増えました。",
+     "hl": [
+      "AI demand",
+      "AI需要"
+     ],
+     "start": 52.306,
+     "end": 56.565,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "Car exports rose 7% in value, but fewer cars were shipped.",
+     "jp": "自動車は金額で7%増えましたが、台数は減りました。",
+     "hl": [
+      "fewer cars",
+      "台数は減り"
+     ],
+     "start": 57.215,
+     "end": 61.32,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "Overall export volume fell 1.3%, the first drop in nine months.",
+     "jp": "輸出全体の数量は1.3%減り、9か月ぶりのマイナスでした。",
+     "hl": [
+      "first drop",
+      "9か月ぶりのマイナス"
+     ],
+     "start": 61.97,
+     "end": 66.913,
+     "audio": "02_04.wav"
+    }
+   ],
+   "start": 44.206,
+   "end": 67.913
+  },
+  {
+   "id": "buys",
+   "chapter": "WHAT JAPAN BUYS",
+   "vis": {
+    "type": "versus",
+    "title": "Crude oil imports, November 2026 (vs a year earlier)",
+    "title_jp": "原油の輸入(前年同月比)",
+    "left": {
+     "title": "How much oil",
+     "jp": "量",
+     "value": "+1%",
+     "color": "muted"
+    },
+    "right": {
+     "title": "How much it cost",
+     "jp": "金額",
+     "value": "+84%",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Now the other side: what Japan buys.",
+     "jp": "次は反対側。日本が買っているものです。",
+     "hl": [
+      "what Japan buys",
+      "買っているもの"
+     ],
+     "start": 68.513,
+     "end": 70.842,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "Japan bought only 1% more crude oil than a year ago.",
+     "jp": "原油の輸入量は、1年前より1%増えただけです。",
+     "hl": [
+      "only 1% more",
+      "1%増えただけ"
+     ],
+     "start": 71.492,
+     "end": 74.836,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "But the bill for that oil rose 84%.",
+     "jp": "ところが、その支払額は84%も増えました。",
+     "hl": [
+      "84%",
+      "84%"
+     ],
+     "start": 75.486,
+     "end": 78.042,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "The bill for liquefied natural gas rose about 70%.",
+     "jp": "液化天然ガスの支払いも約70%増えました。",
+     "hl": [
+      "natural gas",
+      "液化天然ガス"
+     ],
+     "start": 78.692,
+     "end": 82.546,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "Fuels now make up almost a quarter of all imports.",
+     "jp": "燃料は、輸入全体の約4分の1を占めます。",
+     "hl": [
+      "a quarter",
+      "4分の1"
+     ],
+     "start": 83.196,
+     "end": 86.042,
+     "audio": "03_04.wav"
+    }
+   ],
+   "start": 67.913,
+   "end": 87.042
+  },
+  {
+   "id": "why",
+   "chapter": "WHY THE BILL GREW",
+   "vis": {
+    "type": "flow",
+    "title": "How the energy bill grows",
+    "title_jp": "エネルギーの請求額がふくらむ仕組み",
+    "items": [
+     {
+      "title": "Higher oil prices",
+      "jp": "原油価格の上昇",
+      "color": "navy"
+     },
+     {
+      "title": "Higher shipping & insurance",
+      "jp": "運賃・保険料の上昇",
+      "color": "navy"
+     },
+     {
+      "title": "Weak yen",
+      "jp": "円安",
+      "color": "amber"
+     },
+     {
+      "title": "Bigger bill in yen",
+      "jp": "円での支払いが増える",
+      "color": "red"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "So why did the bill grow so much?",
+     "jp": "なぜ、支払いがこんなに増えたのでしょう?",
+     "hl": [
+      "why",
+      "なぜ"
+     ],
+     "start": 87.642,
+     "end": 89.361,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Oil prices are higher because of tension in the Middle East.",
+     "jp": "中東の緊張で、原油価格が上がっています。",
+     "hl": [
+      "Oil prices",
+      "原油価格"
+     ],
+     "start": 90.011,
+     "end": 93.425,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "Shipping and insurance for tankers also cost more.",
+     "jp": "タンカーの運賃や保険料も高くなっています。",
+     "hl": [
+      "insurance",
+      "保険料"
+     ],
+     "start": 94.075,
+     "end": 96.969,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "And a weak yen makes every dollar of oil cost more yen.",
+     "jp": "さらに円安で、同じ1ドル分の原油に、より多くの円が必要です。",
+     "hl": [
+      "weak yen",
+      "円安"
+     ],
+     "start": 97.619,
+     "end": 100.841,
+     "audio": "04_03.wav"
+    },
+    {
+     "en": "Reuters says Japan's crude import price hit a record in yen.",
+     "jp": "ロイターによると、円建ての原油輸入価格は過去最高になりました。",
+     "hl": [
+      "a record",
+      "過去最高"
+     ],
+     "start": 101.491,
+     "end": 105.222,
+     "audio": "04_04.wav"
+    }
+   ],
+   "start": 87.042,
+   "end": 106.222
+  },
+  {
+   "id": "map",
+   "chapter": "WHERE IT GOES",
+   "vis": {
+    "type": "map",
+    "title": "Japan's trade in November 2026",
+    "title_jp": "11月の日本の貿易",
+    "markers": [
+     {
+      "label": "Japan",
+      "jp": "日本",
+      "lat": 35.7,
+      "lon": 139.7,
+      "color": "red",
+      "dx": -60,
+      "dy": 80
+     },
+     {
+      "label": "Middle East: oil & gas",
+      "jp": "中東",
+      "lat": 25.2,
+      "lon": 55.3,
+      "color": "red",
+      "dx": -140,
+      "dy": 70
+     },
+     {
+      "label": "China +8.8%",
+      "jp": "中国",
+      "lat": 39.9,
+      "lon": 116.4,
+      "color": "navy",
+      "dx": -260,
+      "dy": -30
+     },
+     {
+      "label": "U.S. +6.6%",
+      "jp": "米国",
+      "lat": 38.9,
+      "lon": -77.0,
+      "color": "navy"
+     },
+     {
+      "label": "EU +8.9%",
+      "jp": "EU",
+      "lat": 50.8,
+      "lon": 4.4,
+      "color": "navy",
+      "dx": -120,
+      "dy": -20
+     }
+    ],
+    "arcs": [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "at": [
+     0,
+     1,
+     2,
+     3,
+     3
+    ],
+    "arc_at": [
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's look at the map.",
+     "jp": "地図で見てみましょう。",
+     "hl": [
+      "map",
+      "地図"
+     ],
+     "start": 106.822,
+     "end": 107.882,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "Japan buys much of its oil from the Middle East.",
+     "jp": "日本は原油の多くを中東から買っています。",
+     "hl": [
+      "Middle East",
+      "中東"
+     ],
+     "start": 108.532,
+     "end": 111.123,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "Exports to Asia rose 15.5%, and to China 8.8%.",
+     "jp": "アジア向け輸出は15.5%、中国向けは8.8%増えました。",
+     "hl": [
+      "Asia",
+      "アジア"
+     ],
+     "start": 111.773,
+     "end": 117.056,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "Exports to the U.S. rose 6.6%, and to the EU 8.9%.",
+     "jp": "米国向けは6.6%、EU向けは8.9%増えました。",
+     "hl": [
+      "the U.S.",
+      "米国"
+     ],
+     "start": 117.706,
+     "end": 123.156,
+     "audio": "05_03.wav"
+    },
+    {
+     "en": "Sales grew everywhere, but not fast enough to cover the energy bill.",
+     "jp": "どこでも売上は増えましたが、エネルギー代を埋めるほどではありません。",
+     "hl": [
+      "not fast enough",
+      "埋めるほどではない"
+     ],
+     "start": 123.806,
+     "end": 127.635,
+     "audio": "05_04.wav"
+    }
+   ],
+   "start": 106.222,
+   "end": 128.635
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "cards",
+    "title": "What it means at work",
+    "title_jp": "仕事への意味",
+    "items": [
+     {
+      "title": "Energy users",
+      "jp": "エネルギー多消費",
+      "value": "+84%",
+      "note": "oil bill / 原油代",
+      "color": "red"
+     },
+     {
+      "title": "Chip suppliers",
+      "jp": "半導体関連",
+      "value": "+47%",
+      "note": "AI demand / AI需要",
+      "color": "navy"
+     },
+     {
+      "title": "Carmakers",
+      "jp": "自動車",
+      "value": "−0.6%",
+      "note": "units shipped / 輸出台数",
+      "color": "amber"
+     },
+     {
+      "title": "Pricing",
+      "jp": "価格の見直し",
+      "value": "Watch",
+      "note": "cost pass-through / 価格転嫁",
+      "color": "navy"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for your work?",
+     "jp": "あなたの仕事には、どんな意味があるでしょう?",
+     "hl": [
+      "your work",
+      "あなたの仕事"
+     ],
+     "start": 129.235,
+     "end": 130.682,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "If your company uses a lot of energy, costs are rising fast.",
+     "jp": "エネルギーを多く使う会社なら、コストが上がっています。",
+     "hl": [
+      "costs are rising",
+      "コストが上がって"
+     ],
+     "start": 131.332,
+     "end": 135.053,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "If you supply chips or chip tools, demand is strong.",
+     "jp": "半導体や製造装置の会社なら、需要は強いです。",
+     "hl": [
+      "demand is strong",
+      "需要は強い"
+     ],
+     "start": 135.703,
+     "end": 138.707,
+     "audio": "06_02.wav"
+    },
+    {
+     "en": "Carmakers are earning more per car but shipping fewer.",
+     "jp": "自動車は1台あたりの売上は増えても、台数は減っています。",
+     "hl": [
+      "shipping fewer",
+      "台数は減って"
+     ],
+     "start": 139.357,
+     "end": 142.259,
+     "audio": "06_03.wav"
+    },
+    {
+     "en": "Expect more talks about prices with customers and suppliers.",
+     "jp": "取引先との価格交渉が増えると考えておきましょう。",
+     "hl": [
+      "talks about prices",
+      "価格交渉"
+     ],
+     "start": 142.909,
+     "end": 146.702,
+     "audio": "06_04.wav"
+    }
+   ],
+   "start": 128.635,
+   "end": 147.702
+  },
+  {
+   "id": "quote",
+   "chapter": "THE OTHER VIEW",
+   "vis": {
+    "type": "quote",
+    "text": "Looking at October and November together, exports remain on a gradual recovery trend.",
+    "jp": "「10月と11月を合わせて見れば、輸出は緩やかな回復基調にある」",
+    "by": "Takeshi Minami, Norinchukin Research Institute (via Reuters)"
+   },
+   "beats": [
+    {
+     "en": "Not everyone sees bad news here.",
+     "jp": "これを悪いニュースと見ない人もいます。",
+     "hl": [
+      "bad news",
+      "悪いニュース"
+     ],
+     "start": 148.302,
+     "end": 150.122,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "One economist says exports are still on a slow recovery path.",
+     "jp": "あるエコノミストは、輸出はまだ緩やかに回復していると言います。",
+     "hl": [
+      "slow recovery",
+      "緩やかに回復"
+     ],
+     "start": 150.772,
+     "end": 154.451,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "October exports were a record, so November grew from a high base.",
+     "jp": "10月の輸出は過去最高で、11月は高い水準からの伸びでした。",
+     "hl": [
+      "high base",
+      "高い水準"
+     ],
+     "start": 155.101,
+     "end": 159.186,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "But he also warns that high oil costs keep pushing up prices.",
+     "jp": "ただし、原油高で物価への圧力は続くとも警告しています。",
+     "hl": [
+      "pushing up prices",
+      "物価への圧力"
+     ],
+     "start": 159.836,
+     "end": 163.466,
+     "audio": "07_03.wav"
+    }
+   ],
+   "start": 147.702,
+   "end": 164.466
+  },
+  {
+   "id": "views",
+   "chapter": "TWO VIEWS",
+   "vis": {
+    "type": "versus",
+    "title": "Two ways to see it",
+    "title_jp": "2つの見方",
+    "left": {
+     "title": "Calm view",
+     "jp": "落ち着いた見方",
+     "value": "Chips",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Worried view",
+     "jp": "心配する見方",
+     "value": "Energy",
+     "color": "red"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "The calm view: chip exports are strong, and the deficit is about prices.",
+     "jp": "落ち着いた見方:半導体輸出は強く、赤字は価格のせいだ。",
+     "hl": [
+      "about prices",
+      "価格のせい"
+     ],
+     "start": 165.066,
+     "end": 169.633,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "The worried view: Japan depends on imported energy, and that costs more.",
+     "jp": "心配する見方:日本は輸入エネルギーに頼り、それが高くなっている。",
+     "hl": [
+      "depends on",
+      "頼り"
+     ],
+     "start": 170.283,
+     "end": 174.71,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "If oil prices fall or the yen gets stronger, the gap could shrink.",
+     "jp": "原油が下がるか円高になれば、赤字は縮むかもしれません。",
+     "hl": [
+      "shrink",
+      "縮む"
+     ],
+     "start": 175.36,
+     "end": 179.075,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "Watch the next trade data in January.",
+     "jp": "1月に出る次の貿易統計に注目です。",
+     "hl": [
+      "next trade data",
+      "次の貿易統計"
+     ],
+     "start": 179.725,
+     "end": 181.793,
+     "audio": "08_03.wav"
+    }
+   ],
+   "start": 164.466,
+   "end": 182.793
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "weigh on",
+      "jp": "〜の重荷になる・〜を押し下げる",
+      "key": "weigh on",
+      "ex": "Higher energy costs weigh on our profits.",
+      "ex_jp": "エネルギー費の上昇が、利益の重荷になります。"
+     },
+     {
+      "en": "in the red",
+      "jp": "赤字で",
+      "key": "in the red",
+      "ex": "This project is still in the red this quarter.",
+      "ex_jp": "このプロジェクトは、今期もまだ赤字です。"
+     },
+     {
+      "en": "fall short of",
+      "jp": "〜に届かない・〜を下回る",
+      "key": "fall short of",
+      "ex": "Our sales may fall short of the forecast.",
+      "ex_jp": "売上は予想に届かないかもしれません。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 183.393,
+     "end": 185.139,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "weigh on.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "weigh on",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 185.789,
+     "end": 186.382,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 187.032,
+     "end": 189.532,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "Higher energy costs weigh on our profits.",
+     "jp": "エネルギー費の上昇が、利益の重荷になります。",
+     "hl": [
+      "weigh on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 190.182,
+     "end": 192.485,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "Higher energy costs weigh on our profits.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "weigh on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 193.135,
+     "end": 195.44,
+     "audio": "09_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 196.09,
+     "end": 199.09,
+     "audio": "09_05.wav"
+    },
+    {
+     "en": "in the red.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "in the red",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 199.74,
+     "end": 200.427,
+     "audio": "09_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 201.077,
+     "end": 203.577,
+     "audio": "09_07.wav"
+    },
+    {
+     "en": "This project is still in the red this quarter.",
+     "jp": "このプロジェクトは、今期もまだ赤字です。",
+     "hl": [
+      "in the red",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 204.227,
+     "end": 206.518,
+     "audio": "09_08.wav"
+    },
+    {
+     "en": "This project is still in the red this quarter.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "in the red",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 207.168,
+     "end": 209.459,
+     "audio": "09_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 210.109,
+     "end": 213.109,
+     "audio": "09_10.wav"
+    },
+    {
+     "en": "fall short of.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "fall short of",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 213.759,
+     "end": 214.59,
+     "audio": "09_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 215.24,
+     "end": 217.74,
+     "audio": "09_12.wav"
+    },
+    {
+     "en": "Our sales may fall short of the forecast.",
+     "jp": "売上は予想に届かないかもしれません。",
+     "hl": [
+      "fall short of",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 218.39,
+     "end": 220.502,
+     "audio": "09_13.wav"
+    },
+    {
+     "en": "Our sales may fall short of the forecast.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "fall short of",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 221.152,
+     "end": 223.263,
+     "audio": "09_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 223.913,
+     "end": 226.913,
+     "audio": "09_15.wav"
+    }
+   ],
+   "start": 182.793,
+   "end": 227.913
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "weigh on",
+     "in the red",
+     "fall short of"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 228.513,
+     "end": 231.487,
+     "audio": "10_00.wav"
+    }
+   ],
+   "start": 227.913,
+   "end": 232.487
+  }
+ ],
+ "total": 232.487,
+ "portrait": null
+}

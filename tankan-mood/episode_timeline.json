@@ -1,0 +1,1257 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Japan's big manufacturers: business mood, Dec 2026",
+    "value": 27,
+    "prefix": "+",
+    "tag": "Highest since 1991",
+    "sub": "日銀短観・大企業製造業の業況判断DI",
+    "src": "Source: Bank of Japan Tankan (Dec 14, 2026), via OANDA Lab",
+    "art": "factory",
+    "num_at": 4,
+    "tag_at": 5
+   },
+   "beats": [
+    {
+     "en": "Japan's big factories are in a good mood.",
+     "jp": "日本の大手メーカーの景況感が、いま良くなっています。",
+     "hl": [
+      "good mood",
+      "景況感"
+     ],
+     "start": 0.6,
+     "end": 2.965,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "Every three months, the Bank of Japan asks companies one simple question.",
+     "jp": "日銀は3か月ごとに、企業にシンプルな質問をします。",
+     "hl": [
+      "one simple question",
+      "シンプルな質問"
+     ],
+     "start": 3.615,
+     "end": 8.068,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "Are business conditions good or bad?",
+     "jp": "「景気は良いですか、悪いですか」。",
+     "hl": [
+      "good or bad",
+      "良い・悪い"
+     ],
+     "start": 8.718,
+     "end": 10.721,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "This survey is called the Tankan.",
+     "jp": "この調査は「短観」と呼ばれます。",
+     "hl": [
+      "Tankan",
+      "短観"
+     ],
+     "start": 11.371,
+     "end": 13.122,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "In December, the score for large manufacturers rose to plus 27.",
+     "jp": "12月、大企業製造業の指数はプラス27に上がりました。",
+     "hl": [
+      "plus 27",
+      "プラス27"
+     ],
+     "start": 13.772,
+     "end": 18.227,
+     "audio": "00_04.wav"
+    },
+    {
+     "en": "That's the highest since 1991, more than 35 years ago.",
+     "jp": "1991年以来、35年ぶりの高い水準です。",
+     "hl": [
+      "since 1991",
+      "35年ぶり"
+     ],
+     "start": 18.877,
+     "end": 23.039,
+     "audio": "00_05.wav"
+    },
+    {
+     "en": "Today: why firms feel good, and why they're careful about next year.",
+     "jp": "今日は、企業が好調な理由と、来年に慎重な理由を見ていきます。",
+     "hl": [
+      "careful",
+      "慎重"
+     ],
+     "start": 23.689,
+     "end": 27.492,
+     "audio": "00_06.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 28.492
+  },
+  {
+   "id": "how",
+   "chapter": "HOW IT WORKS",
+   "vis": {
+    "type": "flow",
+    "title": "How the Tankan score works",
+    "title_jp": "短観の指数のしくみ",
+    "items": [
+     {
+      "title": "About 9,000 firms",
+      "jp": "約9,000社に聞く",
+      "color": "navy"
+     },
+     {
+      "title": "% “good”",
+      "jp": "「良い」の割合",
+      "color": "green"
+     },
+     {
+      "title": "minus % “bad”",
+      "jp": "「悪い」の割合を引く",
+      "color": "muted"
+     },
+     {
+      "title": "= the score (DI)",
+      "jp": "= 業況判断DI",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "How does the score work?",
+     "jp": "この指数は、どう計算するのでしょうか。",
+     "hl": [
+      "How",
+      "どう計算"
+     ],
+     "start": 29.092,
+     "end": 30.231,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "The survey asks about nine thousand companies across Japan.",
+     "jp": "調査では、全国の約9,000社に質問します。",
+     "hl": [
+      "nine thousand",
+      "約9,000社"
+     ],
+     "start": 30.881,
+     "end": 34.668,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "Take the share of firms that say “good”.",
+     "jp": "「良い」と答えた企業の割合から、",
+     "hl": [
+      "good",
+      "良い"
+     ],
+     "start": 35.318,
+     "end": 37.167,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "Then subtract the share that say “bad”.",
+     "jp": "「悪い」と答えた割合を引きます。",
+     "hl": [
+      "subtract",
+      "引き"
+     ],
+     "start": 37.817,
+     "end": 39.734,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "Plus 27 means many more firms feel good than bad.",
+     "jp": "プラス27は、「良い」が「悪い」をかなり上回っているという意味です。",
+     "hl": [
+      "many more",
+      "かなり上回って"
+     ],
+     "start": 40.384,
+     "end": 43.671,
+     "audio": "01_04.wav"
+    }
+   ],
+   "start": 28.492,
+   "end": 44.671
+  },
+  {
+   "id": "record",
+   "chapter": "A 35-YEAR HIGH",
+   "vis": {
+    "type": "bars",
+    "title": "Large manufacturers' business mood (DI)",
+    "title_jp": "大企業製造業の業況判断DI",
+    "items": [
+     {
+      "label": "May 1991",
+      "value": 33,
+      "display": "+33",
+      "color": "muted"
+     },
+     {
+      "label": "Jun 2026",
+      "value": 22,
+      "display": "+22",
+      "color": "navy"
+     },
+     {
+      "label": "Sep 2026",
+      "value": 24,
+      "display": "+24",
+      "color": "navy"
+     },
+     {
+      "label": "Dec 2026",
+      "value": 27,
+      "display": "+27",
+      "color": "red"
+     }
+    ],
+    "note": "Source: Bank of Japan Tankan (Sep & Dec 2026 surveys); May 1991 via OANDA Lab",
+    "at": [
+     1,
+     2,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's put that in context.",
+     "jp": "ほかの数字と比べてみましょう。",
+     "hl": [
+      "in context",
+      "比べて"
+     ],
+     "start": 45.271,
+     "end": 46.766,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "In May 1991, at the end of Japan's bubble era, it was plus 33.",
+     "jp": "バブル期の終わり、1991年5月はプラス33でした。",
+     "hl": [
+      "bubble era",
+      "バブル期"
+     ],
+     "start": 47.416,
+     "end": 52.557,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "This year, it climbed from plus 22 in June to plus 24 in September.",
+     "jp": "今年は、6月のプラス22から9月のプラス24へ上がりました。",
+     "hl": [
+      "climbed",
+      "上がり"
+     ],
+     "start": 53.207,
+     "end": 58.111,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "Now it's plus 27, beating forecasts of plus 26.",
+     "jp": "そしていまはプラス27。予想のプラス26を上回りました。",
+     "hl": [
+      "beating forecasts",
+      "予想を上回り"
+     ],
+     "start": 58.761,
+     "end": 62.651,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "It's the seventh improvement in a row.",
+     "jp": "7期連続の改善です。",
+     "hl": [
+      "in a row",
+      "連続"
+     ],
+     "start": 63.301,
+     "end": 65.219,
+     "audio": "02_04.wav"
+    }
+   ],
+   "start": 44.671,
+   "end": 66.219
+  },
+  {
+   "id": "who",
+   "chapter": "WHO FEELS GOOD?",
+   "vis": {
+    "type": "cards",
+    "title": "Which industries feel best? (large firms, DI)",
+    "title_jp": "どの業種が好調?(大企業のDI)",
+    "items": [
+     {
+      "title": "Machinery",
+      "jp": "はん用機械",
+      "value": "+56",
+      "note": "up 18 from Sep",
+      "color": "red"
+     },
+     {
+      "title": "Oil & coal products",
+      "jp": "石油・石炭製品",
+      "value": "+55",
+      "note": "up 19 from Sep",
+      "color": "amber"
+     },
+     {
+      "title": "Shipbuilding & heavy machinery",
+      "jp": "造船・重機",
+      "value": "+48",
+      "note": "up 12 from Sep",
+      "color": "navy"
+     },
+     {
+      "title": "Power & gas",
+      "jp": "電気・ガス",
+      "value": "−4",
+      "note": "down 10 from Sep",
+      "color": "muted"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "So who feels best?",
+     "jp": "では、どの業種が好調なのでしょうか。",
+     "hl": [
+      "who",
+      "どの業種"
+     ],
+     "start": 66.819,
+     "end": 67.904,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "General machinery makers jumped to plus 56.",
+     "jp": "はん用機械は、プラス56に跳ね上がりました。",
+     "hl": [
+      "plus 56",
+      "プラス56"
+     ],
+     "start": 68.554,
+     "end": 71.78,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "Oil and coal product makers rose to plus 55.",
+     "jp": "石油・石炭製品は、プラス55に上がりました。",
+     "hl": [
+      "plus 55",
+      "プラス55"
+     ],
+     "start": 72.43,
+     "end": 75.644,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "Shipbuilding and heavy machinery reached plus 48.",
+     "jp": "造船・重機は、プラス48に達しました。",
+     "hl": [
+      "plus 48",
+      "プラス48"
+     ],
+     "start": 76.294,
+     "end": 79.36,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "But power and gas companies fell to minus 4, the only negative score.",
+     "jp": "一方、電気・ガスはマイナス4。唯一のマイナスです。",
+     "hl": [
+      "minus 4",
+      "マイナス4"
+     ],
+     "start": 80.01,
+     "end": 84.275,
+     "audio": "03_04.wav"
+    },
+    {
+     "en": "Eleven of sixteen large manufacturing industries improved.",
+     "jp": "大企業製造業の16業種のうち、11業種が改善しました。",
+     "hl": [
+      "Eleven of sixteen",
+      "11業種"
+     ],
+     "start": 84.925,
+     "end": 88.594,
+     "audio": "03_05.wav"
+    }
+   ],
+   "start": 66.219,
+   "end": 89.594
+  },
+  {
+   "id": "wide",
+   "chapter": "NOT JUST FACTORIES",
+   "vis": {
+    "type": "bars",
+    "title": "Business mood by firm size, Dec 2026 (DI)",
+    "title_jp": "規模別の業況判断DI(2026年12月)",
+    "items": [
+     {
+      "label": "Large mfg",
+      "value": 27,
+      "display": "+27",
+      "color": "red"
+     },
+     {
+      "label": "Large non-mfg",
+      "value": 36,
+      "display": "+36",
+      "color": "navy"
+     },
+     {
+      "label": "Small mfg",
+      "value": 18,
+      "display": "+18",
+      "color": "amber"
+     },
+     {
+      "label": "Small non-mfg",
+      "value": 17,
+      "display": "+17",
+      "color": "amber"
+     }
+    ],
+    "note": "Source: Bank of Japan Tankan (Dec 14, 2026), via OANDA Lab and The Boston Report",
+    "at": [
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "And it's not just big factories.",
+     "jp": "好調なのは、大手メーカーだけではありません。",
+     "hl": [
+      "not just",
+      "だけではありません"
+     ],
+     "start": 90.194,
+     "end": 91.93,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Large service companies, like builders and retailers, scored plus 36.",
+     "jp": "建設や小売など大企業の非製造業は、プラス36でした。",
+     "hl": [
+      "plus 36",
+      "プラス36"
+     ],
+     "start": 92.58,
+     "end": 97.176,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "Small manufacturers rose from plus 14 to plus 18.",
+     "jp": "中小企業の製造業は、プラス14からプラス18に上がりました。",
+     "hl": [
+      "plus 18",
+      "プラス18"
+     ],
+     "start": 97.826,
+     "end": 101.506,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "Small firms' mood is the best since 1991, too.",
+     "jp": "中小企業の景況感も、1991年以来の高さです。",
+     "hl": [
+      "since 1991",
+      "1991年以来"
+     ],
+     "start": 102.156,
+     "end": 105.429,
+     "audio": "04_03.wav"
+    },
+    {
+     "en": "Big companies also plan to raise investment 11.4 percent this fiscal year.",
+     "jp": "大企業は、今年度の設備投資を11.4%増やす計画です。",
+     "hl": [
+      "11.4 percent",
+      "11.4%"
+     ],
+     "start": 106.079,
+     "end": 111.636,
+     "audio": "04_04.wav"
+    }
+   ],
+   "start": 89.594,
+   "end": 112.636
+  },
+  {
+   "id": "catch",
+   "chapter": "THE CATCH",
+   "vis": {
+    "type": "versus",
+    "title": "Large manufacturers: now vs. three months ahead",
+    "title_jp": "大企業製造業:いまと3か月後の見通し",
+    "left": {
+     "title": "Now",
+     "jp": "現在",
+     "value": "+27",
+     "color": "red"
+    },
+    "right": {
+     "title": "3 months ahead",
+     "jp": "先行き",
+     "value": "+23",
+     "color": "navy"
+    },
+    "at": [
+     0,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "But there's a catch.",
+     "jp": "ただし、注意点があります。",
+     "hl": [
+      "a catch",
+      "注意点"
+     ],
+     "start": 113.236,
+     "end": 114.265,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "Firms feel good today.",
+     "jp": "企業は、いまは好調だと感じています。",
+     "hl": [
+      "today",
+      "いま"
+     ],
+     "start": 114.915,
+     "end": 116.141,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "But they expect the score to drop to plus 23 in three months.",
+     "jp": "しかし3か月後には、プラス23に下がると見ています。",
+     "hl": [
+      "drop",
+      "下がる"
+     ],
+     "start": 116.791,
+     "end": 120.188,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "Large service firms expect a drop too, from plus 36 to plus 31.",
+     "jp": "大企業の非製造業も、プラス36からプラス31への低下を見込みます。",
+     "hl": [
+      "plus 31",
+      "プラス31"
+     ],
+     "start": 120.838,
+     "end": 125.733,
+     "audio": "05_03.wav"
+    },
+    {
+     "en": "In other words, today is good, but tomorrow looks less certain.",
+     "jp": "つまり、いまは良いが、この先は見通しにくいということです。",
+     "hl": [
+      "less certain",
+      "見通しにくい"
+     ],
+     "start": 126.383,
+     "end": 129.667,
+     "audio": "05_04.wav"
+    }
+   ],
+   "start": 112.636,
+   "end": 130.667
+  },
+  {
+   "id": "pressure",
+   "chapter": "WHAT'S BEHIND IT",
+   "vis": {
+    "type": "cards",
+    "title": "Pressures under the good mood",
+    "title_jp": "好調の裏にある圧力",
+    "items": [
+     {
+      "title": "Yen",
+      "jp": "想定為替レート",
+      "value": "¥155",
+      "note": "firms' FY2026 plan; market about ¥161 (Dec 14)",
+      "color": "navy"
+     },
+     {
+      "title": "Staff shortage",
+      "jp": "雇用人員判断DI",
+      "value": "−38",
+      "note": "minus = not enough workers",
+      "color": "red"
+     },
+     {
+      "title": "Inflation view",
+      "jp": "企業の物価見通し(1年後)",
+      "value": "2.5%",
+      "note": "above the BOJ's 2% goal",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What else does the survey show?",
+     "jp": "短観からは、ほかに何が見えるでしょうか。",
+     "hl": [
+      "What else",
+      "ほかに"
+     ],
+     "start": 131.267,
+     "end": 132.721,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "Firms planned this year at about 155 yen to the dollar.",
+     "jp": "企業は、今年度の計画を1ドル約155円で立てています。",
+     "hl": [
+      "155 yen",
+      "155円"
+     ],
+     "start": 133.371,
+     "end": 137.364,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "But the market rate was near 161, a weaker yen that helps exporters.",
+     "jp": "でも市場は約161円。輸出企業に有利な円安です。",
+     "hl": [
+      "weaker yen",
+      "円安"
+     ],
+     "start": 138.014,
+     "end": 143.023,
+     "audio": "06_02.wav"
+    },
+    {
+     "en": "Hiring is hard: the staff shortage score stays at minus 38.",
+     "jp": "採用も大変で、人手不足を示す指数はマイナス38のままです。",
+     "hl": [
+      "minus 38",
+      "マイナス38"
+     ],
+     "start": 143.673,
+     "end": 147.674,
+     "audio": "06_03.wav"
+    },
+    {
+     "en": "And firms expect prices to rise 2.5 percent a year from now.",
+     "jp": "企業は、1年後の物価上昇率を2.5%と見ています。",
+     "hl": [
+      "2.5 percent",
+      "2.5%"
+     ],
+     "start": 148.324,
+     "end": 152.315,
+     "audio": "06_04.wav"
+    },
+    {
+     "en": "That's above the Bank of Japan's 2 percent goal.",
+     "jp": "これは日銀の目標である2%を上回ります。",
+     "hl": [
+      "2 percent goal",
+      "目標の2%"
+     ],
+     "start": 152.965,
+     "end": 155.492,
+     "audio": "06_05.wav"
+    }
+   ],
+   "start": 130.667,
+   "end": 156.492
+  },
+  {
+   "id": "rates",
+   "chapter": "AND INTEREST RATES?",
+   "vis": {
+    "type": "flow",
+    "title": "Why the Bank of Japan cares",
+    "title_jp": "日銀が短観を重視する理由",
+    "items": [
+     {
+      "title": "Firms feel good",
+      "jp": "企業が好調",
+      "color": "green"
+     },
+     {
+      "title": "Wages & prices rise",
+      "jp": "賃金と物価が上がる",
+      "color": "amber"
+     },
+     {
+      "title": "Room to raise rates",
+      "jp": "利上げの余地",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why does the Bank of Japan care so much?",
+     "jp": "なぜ日銀は、これほど短観を重視するのでしょうか。",
+     "hl": [
+      "care so much",
+      "重視"
+     ],
+     "start": 157.092,
+     "end": 159.16,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "When firms feel good, they can pay more and charge more.",
+     "jp": "企業が好調なら、賃金も価格も上げやすくなります。",
+     "hl": [
+      "pay more",
+      "賃金"
+     ],
+     "start": 159.81,
+     "end": 162.746,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "That keeps inflation near the bank's target.",
+     "jp": "それが、物価を日銀の目標近くに保ちます。",
+     "hl": [
+      "near the bank's target",
+      "目標近く"
+     ],
+     "start": 163.396,
+     "end": 165.693,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "Dai-ichi Life's research institute says solid data supports room for more rate hikes.",
+     "jp": "第一生命経済研究所は、堅調なデータが追加利上げの余地を支えると見ています。",
+     "hl": [
+      "more rate hikes",
+      "追加利上げ"
+     ],
+     "start": 166.343,
+     "end": 171.562,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "The policy rate was 1.25 percent before the December meeting.",
+     "jp": "12月の会合の前、政策金利は1.25%でした。",
+     "hl": [
+      "1.25 percent",
+      "1.25%"
+     ],
+     "start": 172.212,
+     "end": 176.499,
+     "audio": "07_04.wav"
+    }
+   ],
+   "start": 156.492,
+   "end": 177.499
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Talk to clients",
+      "jp": "取引先と話す",
+      "color": "navy"
+     },
+     {
+      "title": "Plan for higher rates",
+      "jp": "金利上昇を見込む",
+      "color": "amber"
+     },
+     {
+      "title": "Secure people",
+      "jp": "人材を確保",
+      "color": "green"
+     },
+     {
+      "title": "Watch the outlook",
+      "jp": "先行きを見る",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ],
+     "start": 178.099,
+     "end": 180.437,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "If you sell to manufacturers, now is a good time to talk about investment.",
+     "jp": "メーカーに売る立場なら、いまは投資の話をしやすい時期です。",
+     "hl": [
+      "good time",
+      "しやすい時期"
+     ],
+     "start": 181.087,
+     "end": 185.486,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "If your company borrows, plan for higher interest costs.",
+     "jp": "会社が借り入れをしているなら、利払いの増加を見込みましょう。",
+     "hl": [
+      "higher interest costs",
+      "利払いの増加"
+     ],
+     "start": 186.136,
+     "end": 189.289,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "Good people will stay hard to find, so plan hiring early.",
+     "jp": "人材は見つけにくいままなので、採用は早めに計画しましょう。",
+     "hl": [
+      "plan hiring early",
+      "早めに計画"
+     ],
+     "start": 189.939,
+     "end": 193.28,
+     "audio": "08_03.wav"
+    },
+    {
+     "en": "And watch the outlook score, not just today's number.",
+     "jp": "そして、いまの数字だけでなく先行きの指数も見ておきましょう。",
+     "hl": [
+      "outlook score",
+      "先行きの指数"
+     ],
+     "start": 193.93,
+     "end": 196.701,
+     "audio": "08_04.wav"
+    }
+   ],
+   "start": 177.499,
+   "end": 197.701
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Outlook",
+      "jp": "先行き",
+      "value": "Weaker",
+      "note": "all sizes expect a drop (BOJ Tankan)",
+      "color": "navy"
+     },
+     {
+      "title": "AI demand",
+      "jp": "AI需要",
+      "value": "Risk",
+      "note": "AI stocks under pressure (NRI)",
+      "color": "red"
+     },
+     {
+      "title": "Households",
+      "jp": "家計の消費",
+      "value": "Weak",
+      "note": "real spending fell two quarters (NRI)",
+      "color": "amber"
+     },
+     {
+      "title": "Small firms",
+      "jp": "中小企業",
+      "value": "Costs",
+      "note": "higher rates and wages (Dai-ichi Life)",
+      "color": "muted"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "But there's another side to the story.",
+     "jp": "でも、別の見方もあります。",
+     "hl": [
+      "another side",
+      "別の見方"
+     ],
+     "start": 198.301,
+     "end": 200.019,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "Firms of every size expect their mood to get worse in three months.",
+     "jp": "どの規模の企業も、3か月後には景況感が悪化すると見ています。",
+     "hl": [
+      "get worse",
+      "悪化"
+     ],
+     "start": 200.669,
+     "end": 204.672,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "Nomura Research Institute warns that pressure on AI stocks could slow AI investment.",
+     "jp": "野村総合研究所は、AI関連株の下落がAI投資を鈍らせるおそれを指摘します。",
+     "hl": [
+      "slow AI investment",
+      "AI投資を鈍らせる"
+     ],
+     "start": 205.322,
+     "end": 211.005,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "Real household spending also fell for two quarters in a row, NRI notes.",
+     "jp": "家計の実質消費も2四半期続けて減ったと、NRIは指摘します。",
+     "hl": [
+      "Household spending",
+      "家計の消費"
+     ],
+     "start": 211.655,
+     "end": 216.084,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "And higher rates and wages may squeeze small firms, says Dai-ichi Life's institute.",
+     "jp": "金利と賃金の上昇は中小企業を圧迫しうると、第一生命経済研究所は見ています。",
+     "hl": [
+      "small firms",
+      "中小企業"
+     ],
+     "start": 216.734,
+     "end": 221.567,
+     "audio": "09_04.wav"
+    }
+   ],
+   "start": 197.701,
+   "end": 222.567
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "upbeat",
+      "jp": "楽観的・前向きな",
+      "key": "upbeat",
+      "ex": "Our clients are more upbeat than last year.",
+      "ex_jp": "取引先は、昨年より前向きになっています。"
+     },
+     {
+      "en": "on the back of",
+      "jp": "〜を追い風に・〜を背景に",
+      "key": "on the back of",
+      "ex": "Sales grew on the back of strong export demand.",
+      "ex_jp": "輸出需要の強さを追い風に、売上が伸びました。"
+     },
+     {
+      "en": "cautiously optimistic",
+      "jp": "慎重ながらも楽観的",
+      "key": "cautiously optimistic",
+      "ex": "We're cautiously optimistic about next quarter.",
+      "ex_jp": "来期については、慎重ながらも楽観的に見ています。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 223.167,
+     "end": 224.913,
+     "audio": "10_00.wav"
+    },
+    {
+     "en": "upbeat.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "upbeat",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 225.563,
+     "end": 226.177,
+     "audio": "10_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 226.827,
+     "end": 229.327,
+     "audio": "10_02.wav"
+    },
+    {
+     "en": "Our clients are more upbeat than last year.",
+     "jp": "取引先は、昨年より前向きになっています。",
+     "hl": [
+      "upbeat",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 229.977,
+     "end": 232.143,
+     "audio": "10_03.wav"
+    },
+    {
+     "en": "Our clients are more upbeat than last year.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "upbeat",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 232.793,
+     "end": 234.957,
+     "audio": "10_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 235.607,
+     "end": 238.607,
+     "audio": "10_05.wav"
+    },
+    {
+     "en": "on the back of.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "on the back of",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 239.257,
+     "end": 240.121,
+     "audio": "10_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 240.771,
+     "end": 243.271,
+     "audio": "10_07.wav"
+    },
+    {
+     "en": "Sales grew on the back of strong export demand.",
+     "jp": "輸出需要の強さを追い風に、売上が伸びました。",
+     "hl": [
+      "on the back of",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 243.921,
+     "end": 246.499,
+     "audio": "10_08.wav"
+    },
+    {
+     "en": "Sales grew on the back of strong export demand.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "on the back of",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 247.149,
+     "end": 249.726,
+     "audio": "10_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 250.376,
+     "end": 253.376,
+     "audio": "10_10.wav"
+    },
+    {
+     "en": "cautiously optimistic.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "cautiously optimistic",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 254.026,
+     "end": 255.366,
+     "audio": "10_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 256.016,
+     "end": 258.516,
+     "audio": "10_12.wav"
+    },
+    {
+     "en": "We're cautiously optimistic about next quarter.",
+     "jp": "来期については、慎重ながらも楽観的に見ています。",
+     "hl": [
+      "cautiously optimistic",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 259.166,
+     "end": 261.663,
+     "audio": "10_13.wav"
+    },
+    {
+     "en": "We're cautiously optimistic about next quarter.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "cautiously optimistic",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 262.313,
+     "end": 264.81,
+     "audio": "10_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 265.46,
+     "end": 268.46,
+     "audio": "10_15.wav"
+    }
+   ],
+   "start": 222.567,
+   "end": 269.46
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "upbeat",
+     "on the back of",
+     "cautiously optimistic"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 270.06,
+     "end": 273.035,
+     "audio": "11_00.wav"
+    }
+   ],
+   "start": 269.46,
+   "end": 274.035
+  }
+ ],
+ "total": 274.035,
+ "portrait": null
+}

@@ -1,0 +1,117 @@
+{
+ "scenes": [
+  {
+   "id": "how",
+   "chapter": "",
+   "vis": {
+    "type": "versus",
+    "title": "A $10,000 sale, in yen",
+    "title_jp": "1万ドルの売上を円にすると",
+    "left": {
+     "title": "At ¥146",
+     "jp": "1ドル=146円",
+     "value": "¥1.46M",
+     "color": "navy"
+    },
+    "right": {
+     "title": "At ¥159",
+     "jp": "1ドル=159円",
+     "value": "¥1.59M",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "The yen just hit 160 per dollar again.",
+     "jp": "円がまた1ドル=160円をつけました。",
+     "hl": [
+      "160 per dollar",
+      "160円"
+     ],
+     "start": 0.6,
+     "end": 3.438,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "A 10,000-dollar sale was 1.46 million yen at 146 yen per dollar.",
+     "jp": "1万ドルの売上は、146円なら146万円。",
+     "hl": [
+      "1.46 million yen",
+      "146万円"
+     ],
+     "start": 4.088,
+     "end": 10.558,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "At 159, it's 1.59 million. More yen for exporters.",
+     "jp": "159円なら159万円。輸出企業の円が増えます。",
+     "hl": [
+      "More yen",
+      "円が増え"
+     ],
+     "start": 11.208,
+     "end": 16.281,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "In English, the weak yen is a tailwind.",
+     "jp": "英語では、円安は「tailwind」、追い風です。",
+     "hl": [
+      "a tailwind",
+      "追い風"
+     ],
+     "start": 16.931,
+     "end": 19.058,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "At work: The weak yen was a tailwind for our exports this year.",
+     "jp": "仕事なら「今年は円安が輸出の追い風になりました」。",
+     "hl": [
+      "a tailwind",
+      "追い風"
+     ],
+     "start": 19.708,
+     "end": 23.176,
+     "audio": "00_04.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 24.176
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "The weak yen is a tailwind.",
+    "jp": "円安は追い風",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "But who loses from a weak yen? Watch the full video.",
+     "jp": "でも、円安で損をするのは誰? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ],
+     "start": 24.776,
+     "end": 27.648,
+     "audio": "01_00.wav"
+    }
+   ],
+   "start": 24.176,
+   "end": 28.648
+  }
+ ],
+ "total": 28.648,
+ "portrait": {
+  "head": "<div class='q'>円安が<b>追い風</b>に。<br>英語で?</div><div class='e'>tailwind</div>"
+ }
+}

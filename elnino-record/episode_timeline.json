@@ -1,0 +1,1107 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "East Pacific sea temperature vs normal, Nov 2026",
+    "value": 4.6,
+    "decimals": 1,
+    "prefix": "+",
+    "suffix": "°C",
+    "tag": "Highest since 1949",
+    "sub": "監視海域(NINO.3)の海面水温の平年差",
+    "src": "Source: Japan Meteorological Agency (Dec 10, 2026)",
+    "art": "ocean",
+    "num_at": 4,
+    "tag_at": 5
+   },
+   "beats": [
+    {
+     "en": "Part of the Pacific Ocean is unusually hot right now.",
+     "jp": "太平洋の一部が、いま異常に熱くなっています。",
+     "hl": [
+      "unusually hot",
+      "異常に熱く"
+     ],
+     "start": 0.6,
+     "end": 3.897,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "This pattern is called El Niño.",
+     "jp": "この現象は「エルニーニョ」と呼ばれます。",
+     "hl": [
+      "El Niño",
+      "エルニーニョ"
+     ],
+     "start": 4.547,
+     "end": 6.187,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "Warm water in the eastern Pacific changes weather around the world.",
+     "jp": "太平洋東部の暖かい海水が、世界中の天気を変えます。",
+     "hl": [
+      "around the world",
+      "世界中"
+     ],
+     "start": 6.837,
+     "end": 10.838,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "Japan's weather agency compares the sea temperature with normal.",
+     "jp": "気象庁は、海面水温を平年と比べています。",
+     "hl": [
+      "with normal",
+      "平年"
+     ],
+     "start": 11.488,
+     "end": 15.18,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "In November, it was 4.6 degrees above normal.",
+     "jp": "11月は、平年より4.6度も高くなりました。",
+     "hl": [
+      "4.6 degrees",
+      "4.6度"
+     ],
+     "start": 15.83,
+     "end": 18.914,
+     "audio": "00_04.wav"
+    },
+    {
+     "en": "That's the highest since records began in 1949.",
+     "jp": "1949年に統計が始まって以来、最も高い値です。",
+     "hl": [
+      "the highest",
+      "最も高い"
+     ],
+     "start": 19.564,
+     "end": 22.901,
+     "audio": "00_05.wav"
+    },
+    {
+     "en": "Today: what a record El Niño means for business.",
+     "jp": "今日のテーマは、記録的なエルニーニョがビジネスに与える影響です。",
+     "hl": [
+      "for business",
+      "ビジネス"
+     ],
+     "start": 23.551,
+     "end": 26.421,
+     "audio": "00_06.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 27.421
+  },
+  {
+   "id": "record",
+   "chapter": "A NEW RECORD",
+   "vis": {
+    "type": "bars",
+    "title": "Sea temperature vs normal, NINO.3 area (°C)",
+    "title_jp": "NINO.3海域の海面水温の平年差(℃)",
+    "items": [
+     {
+      "label": "Dec 1997",
+      "value": 3.6,
+      "display": "+3.6",
+      "color": "muted"
+     },
+     {
+      "label": "Sep 2026",
+      "value": 4.0,
+      "display": "+4.0",
+      "color": "navy"
+     },
+     {
+      "label": "Oct 2026",
+      "value": 4.4,
+      "display": "+4.4",
+      "color": "navy"
+     },
+     {
+      "label": "Nov 2026",
+      "value": 4.6,
+      "display": "+4.6",
+      "color": "red"
+     }
+    ],
+    "note": "Source: JMA (Dec 10, 2026); 1997 record via Kyodo News",
+    "at": [
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "How big is this El Niño?",
+     "jp": "今回のエルニーニョは、どれくらい大きいのでしょうか。",
+     "hl": [
+      "How big",
+      "どれくらい大きい"
+     ],
+     "start": 28.021,
+     "end": 29.482,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "The old record was 3.6 degrees, in December 1997.",
+     "jp": "これまでの最高は、1997年12月の3.6度でした。",
+     "hl": [
+      "3.6 degrees",
+      "3.6度"
+     ],
+     "start": 30.132,
+     "end": 34.684,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "This September, the gap reached 4.0 degrees.",
+     "jp": "今年9月、その差は4.0度に達しました。",
+     "hl": [
+      "4.0 degrees",
+      "4.0度"
+     ],
+     "start": 35.334,
+     "end": 37.705,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "Then 4.4 in October, and 4.6 in November.",
+     "jp": "10月は4.4度、11月は4.6度です。",
+     "hl": [
+      "4.6",
+      "4.6度"
+     ],
+     "start": 38.355,
+     "end": 41.954,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "That's three new records in three months, Kyodo News reports.",
+     "jp": "3か月連続で記録を更新したと、共同通信は伝えています。",
+     "hl": [
+      "three new records",
+      "3か月連続"
+     ],
+     "start": 42.604,
+     "end": 46.207,
+     "audio": "01_04.wav"
+    }
+   ],
+   "start": 27.421,
+   "end": 47.207
+  },
+  {
+   "id": "how",
+   "chapter": "HOW IT WORKS",
+   "vis": {
+    "type": "flow",
+    "title": "How El Niño spreads to the economy",
+    "title_jp": "エルニーニョが経済に広がるしくみ",
+    "items": [
+     {
+      "title": "Winds weaken",
+      "jp": "貿易風が弱まる",
+      "color": "navy"
+     },
+     {
+      "title": "Warm water moves east",
+      "jp": "暖かい海水が東へ",
+      "color": "navy"
+     },
+     {
+      "title": "Rain shifts",
+      "jp": "雨の降る場所が変わる",
+      "color": "amber"
+     },
+     {
+      "title": "Crops & prices",
+      "jp": "作物と価格へ",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     3,
+     4,
+     5
+    ]
+   },
+   "beats": [
+    {
+     "en": "How does it work?",
+     "jp": "どんなしくみなのでしょうか。",
+     "hl": [
+      "How",
+      "しくみ"
+     ],
+     "start": 47.807,
+     "end": 48.7,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "Normally, strong winds push warm water west, toward Asia.",
+     "jp": "ふだんは強い風が、暖かい海水を西のアジア側へ押しやります。",
+     "hl": [
+      "toward Asia",
+      "アジア側"
+     ],
+     "start": 49.35,
+     "end": 52.888,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "In El Niño years, those winds get weaker.",
+     "jp": "エルニーニョの年には、その風が弱まります。",
+     "hl": [
+      "get weaker",
+      "弱まり"
+     ],
+     "start": 53.538,
+     "end": 55.912,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "So warm water spreads east, toward South America.",
+     "jp": "すると暖かい海水が、東の南米側へ広がります。",
+     "hl": [
+      "spreads east",
+      "南米側へ広がり"
+     ],
+     "start": 56.562,
+     "end": 59.574,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "Rain moves with it, bringing drought to some places and floods to others.",
+     "jp": "雨の場所も動き、干ばつになる所もあれば、大雨になる所もあります。",
+     "hl": [
+      "drought",
+      "干ばつ"
+     ],
+     "start": 60.224,
+     "end": 64.159,
+     "audio": "02_04.wav"
+    },
+    {
+     "en": "That hits farms first, and prices later.",
+     "jp": "まず農業が打撃を受け、あとから価格に表れます。",
+     "hl": [
+      "prices later",
+      "あとから価格"
+     ],
+     "start": 64.809,
+     "end": 67.198,
+     "audio": "02_05.wav"
+    }
+   ],
+   "start": 47.207,
+   "end": 68.198
+  },
+  {
+   "id": "who",
+   "chapter": "WHO GETS HIT?",
+   "vis": {
+    "type": "map",
+    "title": "Markets most exposed to El Niño",
+    "title_jp": "エルニーニョの影響を受けやすいもの",
+    "markers": [
+     {
+      "label": "Cocoa",
+      "jp": "カカオ",
+      "lat": 7,
+      "lon": -5,
+      "color": "amber"
+     },
+     {
+      "label": "Palm oil: drier",
+      "jp": "パーム油",
+      "lat": 3,
+      "lon": 108,
+      "color": "red",
+      "dx": -60,
+      "dy": 110
+     },
+     {
+      "label": "Wheat",
+      "jp": "小麦",
+      "lat": -31,
+      "lon": 145,
+      "color": "red",
+      "dx": -220,
+      "dy": 20
+     },
+     {
+      "label": "Peru: growth 3.4%→3.1%",
+      "jp": "",
+      "lat": -10,
+      "lon": -76,
+      "color": "navy",
+      "dx": -420,
+      "dy": 40
+     }
+    ],
+    "at": [
+     1,
+     3,
+     4,
+     5
+    ]
+   },
+   "beats": [
+    {
+     "en": "So who gets hit?",
+     "jp": "では、どこが影響を受けるのでしょうか。",
+     "hl": [
+      "who gets hit",
+      "影響"
+     ],
+     "start": 68.798,
+     "end": 69.732,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "Rabobank names cocoa, palm oil, sugar, robusta coffee and Australian grains.",
+     "jp": "ラボバンクは、カカオ、パーム油、砂糖、ロブスタ種コーヒー、豪州の穀物を挙げます。",
+     "hl": [
+      "Rabobank",
+      "ラボバンク"
+     ],
+     "start": 70.382,
+     "end": 75.601,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "These are among the markets most exposed to bad weather.",
+     "jp": "いずれも、悪天候の影響を最も受けやすい市場です。",
+     "hl": [
+      "most exposed",
+      "受けやすい"
+     ],
+     "start": 76.251,
+     "end": 79.31,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "Southeast Asia may turn drier, says AccuWeather, and that's where palm oil grows.",
+     "jp": "東南アジアは乾燥しやすいとアキュウェザーは見ており、そこはパーム油の産地です。",
+     "hl": [
+      "palm oil",
+      "パーム油"
+     ],
+     "start": 79.96,
+     "end": 84.958,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "In Australia, strong El Niños have cut wheat yields by 20 to 40 percent in some regions.",
+     "jp": "オーストラリアでは、強いエルニーニョで小麦の収量が一部地域で2〜4割減ったことがあります。",
+     "hl": [
+      "20 to 40 percent",
+      "2〜4割"
+     ],
+     "start": 85.608,
+     "end": 91.628,
+     "audio": "03_04.wav"
+    },
+    {
+     "en": "And Peru cut its growth forecast to 3.1 percent, citing El Niño.",
+     "jp": "ペルーは、エルニーニョを理由に成長見通しを3.1%に下げました。",
+     "hl": [
+      "3.1 percent",
+      "3.1%"
+     ],
+     "start": 92.278,
+     "end": 96.587,
+     "audio": "03_05.wav"
+    }
+   ],
+   "start": 68.198,
+   "end": 97.587
+  },
+  {
+   "id": "lag",
+   "chapter": "THE TIME LAG",
+   "vis": {
+    "type": "versus",
+    "title": "Palm oil: when does the damage show?",
+    "title_jp": "パーム油:被害はいつ表れる?",
+    "left": {
+     "title": "Dry weather",
+     "jp": "乾燥・高温",
+     "value": "Now",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Lower yields",
+     "jp": "収量が落ちる",
+     "value": "6–24 mo.",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "There's a catch: the damage often shows up later.",
+     "jp": "注意点があります。被害は、あとから表れることが多いのです。",
+     "hl": [
+      "shows up later",
+      "あとから表れる"
+     ],
+     "start": 98.187,
+     "end": 100.984,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Palm trees feel the dry weather now.",
+     "jp": "パームの木は、いま乾燥にさらされます。",
+     "hl": [
+      "now",
+      "いま"
+     ],
+     "start": 101.634,
+     "end": 103.612,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "But Purdue University researchers say the yield hit builds over 6 to 24 months.",
+     "jp": "しかし米パデュー大学の研究者によると、収量への影響は6〜24か月かけて表れます。",
+     "hl": [
+      "6 to 24 months",
+      "6〜24か月"
+     ],
+     "start": 104.262,
+     "end": 109.583,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "Indonesia and Malaysia supply about 90 percent of the world's palm oil, they add.",
+     "jp": "インドネシアとマレーシアで、世界のパーム油の約9割を供給しているといいます。",
+     "hl": [
+      "90 percent",
+      "約9割"
+     ],
+     "start": 110.233,
+     "end": 115.405,
+     "audio": "04_03.wav"
+    },
+    {
+     "en": "Palm oil goes into instant noodles, snacks, soap and more.",
+     "jp": "パーム油は、即席めん、スナック菓子、せっけんなどに使われます。",
+     "hl": [
+      "instant noodles",
+      "即席めん"
+     ],
+     "start": 116.055,
+     "end": 119.824,
+     "audio": "04_04.wav"
+    },
+    {
+     "en": "So the effects can last long after the ocean cools.",
+     "jp": "海が冷めたあとも、影響が長く続くことがあるのです。",
+     "hl": [
+      "long after",
+      "長く続く"
+     ],
+     "start": 120.474,
+     "end": 123.235,
+     "audio": "04_05.wav"
+    }
+   ],
+   "start": 97.587,
+   "end": 124.235
+  },
+  {
+   "id": "japan",
+   "chapter": "AND JAPAN?",
+   "vis": {
+    "type": "cards",
+    "title": "Japan: a warm winter?",
+    "title_jp": "日本:暖冬になると?",
+    "items": [
+     {
+      "title": "Winter forecast",
+      "jp": "冬の見通し",
+      "value": "Warm",
+      "note": "above normal, Tohoku–Kyushu (Weathernews)",
+      "color": "amber"
+     },
+     {
+      "title": "Coats & heaters",
+      "jp": "冬物衣料・暖房器具",
+      "value": "Slower",
+      "note": "also hot-pot foods",
+      "color": "navy"
+     },
+     {
+      "title": "Real GDP",
+      "jp": "実質GDP",
+      "value": "−0.6%",
+      "note": "per +1°C in Jan–Mar (Dai-ichi Life estimate)",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What about Japan?",
+     "jp": "では、日本はどうでしょうか。",
+     "hl": [
+      "Japan",
+      "日本"
+     ],
+     "start": 124.835,
+     "end": 125.839,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "El Niño tends to bring Japan a warm winter, Kyodo reports, citing the weather agency.",
+     "jp": "エルニーニョは日本に暖冬をもたらしやすいと、共同通信が気象庁の見方を伝えています。",
+     "hl": [
+      "warm winter",
+      "暖冬"
+     ],
+     "start": 126.489,
+     "end": 132.357,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "Weathernews expects a warmer winter than normal from Tohoku to Kyushu.",
+     "jp": "ウェザーニューズは、東北から九州で平年より暖かい冬を予想しています。",
+     "hl": [
+      "warmer winter",
+      "暖かい冬"
+     ],
+     "start": 133.007,
+     "end": 137.703,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "That's bad news for coats, heaters and hot-pot ingredients.",
+     "jp": "冬物の服や暖房器具、鍋の食材には逆風です。",
+     "hl": [
+      "bad news",
+      "逆風"
+     ],
+     "start": 138.353,
+     "end": 141.808,
+     "audio": "05_03.wav"
+    },
+    {
+     "en": "One economist estimates a 1-degree warmer January to March cuts real GDP about 0.6 percent.",
+     "jp": "ある経済学者は、1〜3月が1度暖かいと実質GDPが約0.6%下がると試算しています。",
+     "hl": [
+      "0.6 percent",
+      "約0.6%"
+     ],
+     "start": 142.458,
+     "end": 150.339,
+     "audio": "05_04.wav"
+    },
+    {
+     "en": "Lower heating bills and more outings help, but only partly.",
+     "jp": "暖房費が下がり外出が増える効果もありますが、一部にとどまります。",
+     "hl": [
+      "only partly",
+      "一部"
+     ],
+     "start": 150.989,
+     "end": 154.348,
+     "audio": "05_05.wav"
+    }
+   ],
+   "start": 124.235,
+   "end": 155.348
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Ask suppliers",
+      "jp": "仕入れ先に確認",
+      "color": "navy"
+     },
+     {
+      "title": "Plan for the lag",
+      "jp": "時間差を見込む",
+      "color": "amber"
+     },
+     {
+      "title": "Flexible stock",
+      "jp": "在庫を柔軟に",
+      "color": "green"
+     },
+     {
+      "title": "Watch the weather",
+      "jp": "天気も指標に",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ],
+     "start": 155.948,
+     "end": 158.286,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "If you buy food ingredients, ask suppliers about weather risks now.",
+     "jp": "食品の原料を買う立場なら、いま仕入れ先に天候リスクを確認しましょう。",
+     "hl": [
+      "ask suppliers",
+      "仕入れ先"
+     ],
+     "start": 158.936,
+     "end": 162.797,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "Costs for palm oil or cocoa could move months later, so plan for the lag.",
+     "jp": "パーム油やカカオのコストは数か月後に動くかもしれません。時間差を見込みましょう。",
+     "hl": [
+      "plan for the lag",
+      "時間差を見込み"
+     ],
+     "start": 163.447,
+     "end": 167.876,
+     "audio": "06_02.wav"
+    },
+    {
+     "en": "In retail, keep winter stock flexible and be ready for spring goods early.",
+     "jp": "小売なら、冬物の在庫を柔軟にし、春物を早めに準備しましょう。",
+     "hl": [
+      "flexible",
+      "柔軟"
+     ],
+     "start": 168.526,
+     "end": 172.997,
+     "audio": "06_03.wav"
+    },
+    {
+     "en": "And watch weather forecasts the way you watch exchange rates.",
+     "jp": "そして為替を見るように、天気予報も見ておきましょう。",
+     "hl": [
+      "weather forecasts",
+      "天気予報"
+     ],
+     "start": 173.647,
+     "end": 176.679,
+     "audio": "06_04.wav"
+    }
+   ],
+   "start": 155.348,
+   "end": 177.679
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Some gain",
+      "jp": "得をする所も",
+      "value": "Rain",
+      "note": "Argentina often gets more rain (Purdue)",
+      "color": "green"
+     },
+     {
+      "title": "US",
+      "jp": "米国",
+      "value": "Less heating",
+      "note": "warmer winter, lower demand (Vaisala, via Reuters)",
+      "color": "red"
+     },
+     {
+      "title": "Peak soon",
+      "jp": "もうすぐピーク",
+      "value": "1–2 mo.",
+      "note": "then weaker in spring (US forecasters, via Reuters)",
+      "color": "navy"
+     },
+     {
+      "title": "Hard to predict",
+      "jp": "予測は難しい",
+      "value": "No precedent",
+      "note": "forecasts may miss (Weathernews)",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "beats": [
+    {
+     "en": "But there's another side to the story.",
+     "jp": "でも、別の見方もあります。",
+     "hl": [
+      "another side",
+      "別の見方"
+     ],
+     "start": 178.279,
+     "end": 179.997,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "El Niño is not bad for everyone.",
+     "jp": "エルニーニョは、誰にとっても悪いわけではありません。",
+     "hl": [
+      "not bad for everyone",
+      "誰にとっても悪いわけでは"
+     ],
+     "start": 180.647,
+     "end": 182.718,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "Argentina often gets more rain, which can help its soybean farms.",
+     "jp": "アルゼンチンは雨が増えやすく、大豆の農家には助けになり得ます。",
+     "hl": [
+      "more rain",
+      "雨が増え"
+     ],
+     "start": 183.368,
+     "end": 187.18,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "In the US, a warmer winter means lower heating demand, says Vaisala.",
+     "jp": "米国では、暖かい冬で暖房の需要が減るとヴァイサラは言います。",
+     "hl": [
+      "lower heating demand",
+      "暖房の需要が減る"
+     ],
+     "start": 187.83,
+     "end": 192.224,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "US forecasters expect it to peak within a month or two, then weaken in spring.",
+     "jp": "米国の予報機関は、1〜2か月でピークを迎え、春に弱まると見ています。",
+     "hl": [
+      "peak",
+      "ピーク"
+     ],
+     "start": 192.874,
+     "end": 197.67,
+     "audio": "07_04.wav"
+    },
+    {
+     "en": "And Weathernews warns forecasts may miss, because this El Niño has no precedent.",
+     "jp": "前例のない強さなので予測が外れるかもしれない、とウェザーニューズは注意しています。",
+     "hl": [
+      "no precedent",
+      "前例のない"
+     ],
+     "start": 198.32,
+     "end": 203.16,
+     "audio": "07_05.wav"
+    }
+   ],
+   "start": 177.679,
+   "end": 204.16
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "ripple effect",
+      "jp": "波及効果・連鎖的な影響",
+      "key": "ripple effect",
+      "ex": "The drought could have a ripple effect on our costs.",
+      "ex_jp": "干ばつは、うちのコストに連鎖的な影響を及ぼすかもしれません。"
+     },
+     {
+      "en": "factor in",
+      "jp": "〜を考慮に入れる",
+      "key": "factor in",
+      "ex": "We need to factor in the weather risk for next year.",
+      "ex_jp": "来年の天候リスクを考慮に入れる必要があります。"
+     },
+     {
+      "en": "brace for",
+      "jp": "〜に備える・覚悟する",
+      "key": "brace for",
+      "ex": "We should brace for higher ingredient costs.",
+      "ex_jp": "原材料コストの上昇に備えておくべきです。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 204.76,
+     "end": 206.506,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "ripple effect.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "ripple effect",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 207.156,
+     "end": 208.075,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 208.725,
+     "end": 211.225,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "The drought could have a ripple effect on our costs.",
+     "jp": "干ばつは、うちのコストに連鎖的な影響を及ぼすかもしれません。",
+     "hl": [
+      "ripple effect",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 211.875,
+     "end": 214.211,
+     "audio": "08_03.wav"
+    },
+    {
+     "en": "The drought could have a ripple effect on our costs.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "ripple effect",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 214.861,
+     "end": 217.197,
+     "audio": "08_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 217.847,
+     "end": 220.847,
+     "audio": "08_05.wav"
+    },
+    {
+     "en": "factor in.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "factor in",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 221.497,
+     "end": 222.203,
+     "audio": "08_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 222.853,
+     "end": 225.353,
+     "audio": "08_07.wav"
+    },
+    {
+     "en": "We need to factor in the weather risk for next year.",
+     "jp": "来年の天候リスクを考慮に入れる必要があります。",
+     "hl": [
+      "factor in",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 226.003,
+     "end": 228.489,
+     "audio": "08_08.wav"
+    },
+    {
+     "en": "We need to factor in the weather risk for next year.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "factor in",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 229.139,
+     "end": 231.625,
+     "audio": "08_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 232.275,
+     "end": 235.275,
+     "audio": "08_10.wav"
+    },
+    {
+     "en": "brace for.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "brace for",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 235.925,
+     "end": 236.593,
+     "audio": "08_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 237.243,
+     "end": 239.743,
+     "audio": "08_12.wav"
+    },
+    {
+     "en": "We should brace for higher ingredient costs.",
+     "jp": "原材料コストの上昇に備えておくべきです。",
+     "hl": [
+      "brace for",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 240.393,
+     "end": 242.551,
+     "audio": "08_13.wav"
+    },
+    {
+     "en": "We should brace for higher ingredient costs.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "brace for",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 243.201,
+     "end": 245.36,
+     "audio": "08_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 246.01,
+     "end": 249.01,
+     "audio": "08_15.wav"
+    }
+   ],
+   "start": 204.16,
+   "end": 250.01
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "ripple effect",
+     "factor in",
+     "brace for"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 250.61,
+     "end": 253.583,
+     "audio": "09_00.wav"
+    }
+   ],
+   "start": 250.01,
+   "end": 254.583
+  }
+ ],
+ "total": 254.583,
+ "portrait": null
+}

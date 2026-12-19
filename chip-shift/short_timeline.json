@@ -1,0 +1,88 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "TSMC's planned investment in the US",
+    "value": 365,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "B",
+    "tag": "+$100B announced Dec 4, 2026",
+    "sub": "TSMCの米国への投資計画(累計3,650億ドル)",
+    "src": "Source: Reuters via BNN Bloomberg (Dec 4, 2026)",
+    "art": "fab",
+    "num_at": 1,
+    "tag_at": 1
+   },
+   "beats": [
+    {
+     "en": "TSMC just broke ground on another chip factory in Arizona.",
+     "jp": "TSMCが、アリゾナで新しい半導体工場を着工しました。",
+     "hl": [
+      "broke ground",
+      "着工"
+     ],
+     "start": 0.6,
+     "end": 4.808,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "Its US plans now total 365 billion dollars.",
+     "jp": "米国での計画は、合計3,650億ドルです。",
+     "hl": [
+      "365 billion",
+      "3,650億ドル"
+     ],
+     "start": 5.458,
+     "end": 9.725,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "At work: We plan to break ground on the new warehouse in April.",
+     "jp": "仕事なら「新しい倉庫は4月に着工する予定です」。",
+     "hl": [
+      "break ground",
+      "着工"
+     ],
+     "start": 10.375,
+     "end": 13.668,
+     "audio": "00_02.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 14.668
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "We broke ground today.",
+    "jp": "今日、着工しました",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Why are chip factories spreading out? Watch the full video.",
+     "jp": "なぜ半導体工場は世界に広がる? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ],
+     "start": 15.268,
+     "end": 18.447,
+     "audio": "01_00.wav"
+    }
+   ],
+   "start": 14.668,
+   "end": 19.447
+  }
+ ],
+ "total": 19.447,
+ "portrait": {
+  "head": "<div class='q'>工場を<b>着工する</b>。<br>英語で?</div><div class='e'>break ground</div>"
+ }
+}

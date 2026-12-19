@@ -1,0 +1,159 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "US fast-food spending, 6 months after a GLP-1 start",
+    "value": 8,
+    "prefix": "−",
+    "suffix": "%",
+    "tag": "Groceries −5.3%",
+    "sub": "GLP-1薬を始めた家庭のファストフード支出",
+    "src": "Source: Cornell University study (Journal of Marketing Research), Dec 2025",
+    "art": "burger",
+    "num_at": 0,
+    "tag_at": 1
+   },
+   "beats": [
+    {
+     "en": "New weight-loss drugs are changing how Americans eat.",
+     "jp": "新しい減量薬が、米国人の食べ方を変えています。",
+     "hl": [
+      "weight-loss drugs",
+      "減量薬"
+     ],
+     "start": 0.6,
+     "end": 3.285,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "Fast-food spending drops about 8 percent.",
+     "jp": "ファストフード支出は約8%減。",
+     "hl": [
+      "8 percent",
+      "約8%"
+     ],
+     "start": 3.935,
+     "end": 6.051,
+     "audio": "00_01.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 7.051
+  },
+  {
+   "id": "basket",
+   "chapter": "",
+   "vis": {
+    "type": "bars",
+    "title": "Drop in spending within 6 months of a GLP-1 start (%)",
+    "title_jp": "GLP-1薬を始めてから6か月以内の支出の減り方(%)",
+    "items": [
+     {
+      "label": "Savory snacks",
+      "value": 10,
+      "display": "−10%",
+      "color": "red"
+     },
+     {
+      "label": "Fast food",
+      "value": 8,
+      "display": "−8%",
+      "color": "red"
+     },
+     {
+      "label": "All groceries",
+      "value": 5.3,
+      "display": "−5.3%",
+      "color": "navy"
+     }
+    ],
+    "note": "Source: Cornell University (Hristakeva & Liaukonyte), ~150,000 US households, Numerator data",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "People cut back on snacks and fast food.",
+     "jp": "スナックやファストフードを控えるのです。",
+     "hl": [
+      "cut back on",
+      "控える"
+     ],
+     "start": 7.651,
+     "end": 9.86,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "Savory snacks fall about 10 percent.",
+     "jp": "スナック菓子は約10%減。",
+     "hl": [
+      "10 percent",
+      "約10%"
+     ],
+     "start": 10.51,
+     "end": 12.471,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "Fast food, about 8 percent.",
+     "jp": "ファストフードは約8%。",
+     "hl": [
+      "8 percent",
+      "約8%"
+     ],
+     "start": 13.121,
+     "end": 14.834,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "At work: Customers are cutting back on snacks and sweet drinks.",
+     "jp": "仕事なら「お客様はお菓子や甘い飲み物を控えています」。",
+     "hl": [
+      "cutting back on",
+      "控えて"
+     ],
+     "start": 15.484,
+     "end": 18.925,
+     "audio": "01_03.wav"
+    }
+   ],
+   "start": 7.051,
+   "end": 19.925
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "Smaller appetites, new menus.",
+    "jp": "減量薬で外食が変わる",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "How are chains adapting? Watch the full video.",
+     "jp": "外食チェーンはどう対応しているのか。くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ],
+     "start": 20.525,
+     "end": 23.067,
+     "audio": "02_00.wav"
+    }
+   ],
+   "start": 19.925,
+   "end": 24.067
+  }
+ ],
+ "total": 24.067,
+ "portrait": {
+  "head": "<div class='q'>お菓子を<br>「<b>控える</b>」英語で?</div><div class='e'>cut back on</div>"
+ }
+}

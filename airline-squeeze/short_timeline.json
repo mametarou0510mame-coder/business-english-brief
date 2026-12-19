@@ -1,0 +1,159 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Airline profit per passenger, 2027",
+    "value": 2.7,
+    "decimals": 2,
+    "prefix": "$",
+    "tag": "Down from $8.90 in 2025",
+    "sub": "航空会社の乗客1人あたり純利益(2027年予測)",
+    "src": "Source: IATA (Dec 8, 2026)",
+    "art": "jet",
+    "num_at": 0,
+    "tag_at": 0
+   },
+   "beats": [
+    {
+     "en": "Airlines may earn just $2.70 per passenger next year.",
+     "jp": "航空会社の利益は、来年は乗客1人あたり2.70ドルの見通し。",
+     "hl": [
+      "$2.70",
+      "2.70ドル"
+     ],
+     "start": 0.6,
+     "end": 5.032,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "Their fuel bill is hitting a record.",
+     "jp": "燃料費が過去最高に。",
+     "hl": [
+      "record",
+      "過去最高"
+     ],
+     "start": 5.682,
+     "end": 7.631,
+     "audio": "00_01.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 8.631
+  },
+  {
+   "id": "japan",
+   "chapter": "",
+   "vis": {
+    "type": "bars",
+    "title": "JAL fuel surcharge, Japan–N. America/Europe (round trip)",
+    "title_jp": "JALの燃油サーチャージ 日本〜北米・欧州 往復(発券時期別)",
+    "items": [
+     {
+      "label": "Dec 2025–Jan 2026",
+      "value": 50000,
+      "display": "¥50,000",
+      "color": "muted"
+     },
+     {
+      "label": "Sep–Oct 2026",
+      "value": 100000,
+      "display": "¥100,000",
+      "color": "navy"
+     },
+     {
+      "label": "Nov–Dec 2026",
+      "value": 124000,
+      "display": "¥124,000",
+      "color": "red"
+     }
+    ],
+    "note": "Sources: traicy (Oct 20, 2025); Aviation Wire (Oct 15, 2026) — by ticketing date",
+    "at": [
+     1,
+     2,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "So airlines pass on fuel costs to passengers.",
+     "jp": "だから燃料費を乗客に転嫁します。",
+     "hl": [
+      "pass on",
+      "転嫁"
+     ],
+     "start": 9.231,
+     "end": 11.932,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "JAL's US round-trip surcharge was 50,000 yen a year ago.",
+     "jp": "JALの北米往復は、1年前5万円。",
+     "hl": [
+      "50,000 yen",
+      "5万円"
+     ],
+     "start": 12.582,
+     "end": 16.879,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "Now it's 124,000 yen.",
+     "jp": "今は12万4,000円。",
+     "hl": [
+      "124,000 yen",
+      "12万4,000円"
+     ],
+     "start": 17.529,
+     "end": 19.863,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "At work: We may need to pass on the higher costs to customers.",
+     "jp": "仕事なら「コスト増を顧客に転嫁する必要があるかも」。",
+     "hl": [
+      "pass on",
+      "転嫁"
+     ],
+     "start": 20.513,
+     "end": 23.775,
+     "audio": "01_03.wav"
+    }
+   ],
+   "start": 8.631,
+   "end": 24.775
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "Full planes, thin profits.",
+    "jp": "満席なのに儲からない",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Why are airlines squeezed? Watch the full video.",
+     "jp": "航空会社はなぜ苦しい? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ],
+     "start": 25.375,
+     "end": 28.041,
+     "audio": "02_00.wav"
+    }
+   ],
+   "start": 24.775,
+   "end": 29.041
+  }
+ ],
+ "total": 29.041,
+ "portrait": {
+  "head": "<div class='q'>「コストを<b>転嫁する</b>」<br>英語で?</div><div class='e'>pass on A to B</div>"
+ }
+}

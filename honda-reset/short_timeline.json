@@ -1,0 +1,148 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Honda's next president, from April 2027",
+    "value": 49,
+    "suffix": " years old",
+    "tag": "Youngest in 50+ years",
+    "sub": "ホンダの次期社長・四竈真人氏の年齢",
+    "src": "Source: Kyodo, Jiji, Reuters via electrive (Dec 10, 2026)",
+    "art": "ev",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "Honda is changing its boss.",
+     "jp": "ホンダが社長を交代します。",
+     "hl": [
+      "changing its boss",
+      "社長を交代"
+     ],
+     "start": 0.6,
+     "end": 2.126,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "The new president is just 49.",
+     "jp": "新社長は49歳です。",
+     "hl": [
+      "49",
+      "49歳"
+     ],
+     "start": 2.776,
+     "end": 4.676,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "Honda's youngest leader in more than 50 years.",
+     "jp": "50年以上ぶりの若いトップです。",
+     "hl": [
+      "youngest",
+      "若い"
+     ],
+     "start": 5.326,
+     "end": 8.046,
+     "audio": "00_02.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 9.046
+  },
+  {
+   "id": "loss",
+   "chapter": "",
+   "vis": {
+    "type": "versus",
+    "title": "Honda's operating profit",
+    "title_jp": "ホンダの営業損益",
+    "left": {
+     "title": "Year to Mar 2026",
+     "jp": "2026年3月期(実績)",
+     "value": "−¥414B",
+     "color": "red"
+    },
+    "right": {
+     "title": "Year to Mar 2027",
+     "jp": "2027年3月期(見通し)",
+     "value": "+¥780B",
+     "color": "navy"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "Its big bet on EVs led to a loss.",
+     "jp": "EVへの大きな賭けは、赤字につながりました。",
+     "hl": [
+      "big bet",
+      "大きな賭け"
+     ],
+     "start": 9.646,
+     "end": 11.694,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "Now Honda wants to change course, and fast.",
+     "jp": "ホンダは素早く方針を変えようとしています。",
+     "hl": [
+      "change course",
+      "方針を変え"
+     ],
+     "start": 12.344,
+     "end": 14.663,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "At work: We may need to change course on this project.",
+     "jp": "仕事なら「このプロジェクトは方針転換が必要かも」。",
+     "hl": [
+      "change course",
+      "方針転換"
+     ],
+     "start": 15.313,
+     "end": 18.139,
+     "audio": "01_02.wav"
+    }
+   ],
+   "start": 9.046,
+   "end": 19.139
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "Honda changes course.",
+    "jp": "ホンダが49歳の新社長",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Who is the new leader? Watch the full video.",
+     "jp": "新しいリーダーはどんな人か。くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ],
+     "start": 19.739,
+     "end": 22.052,
+     "audio": "02_00.wav"
+    }
+   ],
+   "start": 19.139,
+   "end": 23.052
+  }
+ ],
+ "total": 23.052,
+ "portrait": {
+  "head": "<div class='q'>計画の<br>「<b>方針転換</b>」英語で?</div><div class='e'>change course</div>"
+ }
+}

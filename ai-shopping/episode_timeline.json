@@ -1,0 +1,1084 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "AI GOES SHOPPING",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "U.S. Black Friday online sales, 2026",
+    "value": 13.1,
+    "decimals": 1,
+    "prefix": "$",
+    "suffix": "B",
+    "tag": "+11% · a record",
+    "sub": "米ブラックフライデーのネット売上",
+    "src": "Source: Adobe Analytics, via Techstrong.ai (Nov 29, 2026)",
+    "art": "phone",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "This year's Black Friday, many Americans shopped with a new helper: AI.",
+     "jp": "今年のブラックフライデー、多くのアメリカ人は新しい助っ人と買い物をしました。AIです。",
+     "hl": [
+      "a new helper",
+      "新しい助っ人"
+     ],
+     "start": 0.6,
+     "end": 5.004,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "Online sales in the U.S. reached 13.1 billion dollars in one day.",
+     "jp": "アメリカのネット売上は、1日で131億ドルに達しました。",
+     "hl": [
+      "13.1 billion dollars",
+      "131億ドル"
+     ],
+     "start": 5.654,
+     "end": 10.472,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "That's up 11 percent from last year, and a new record.",
+     "jp": "去年より11%多く、過去最高です。",
+     "hl": [
+      "a new record",
+      "過去最高"
+     ],
+     "start": 11.122,
+     "end": 14.317,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "Today: how AI is changing the way people shop, and what it means for Japan.",
+     "jp": "今日は、AIが買い物をどう変えているか、日本にとっての意味を見ます。",
+     "hl": [
+      "changing the way people shop",
+      "買い物をどう変えて"
+     ],
+     "start": 14.967,
+     "end": 19.549,
+     "audio": "00_03.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 20.549
+  },
+  {
+   "id": "days",
+   "chapter": "WHAT HAPPENED?",
+   "vis": {
+    "type": "bars",
+    "title": "U.S. online sales, holiday weekend 2026",
+    "title_jp": "アメリカの年末商戦・ネット売上(2026年)",
+    "items": [
+     {
+      "label": "Thanksgiving",
+      "value": 7.1,
+      "display": "$7.1B",
+      "color": "navy"
+     },
+     {
+      "label": "Black Friday",
+      "value": 13.1,
+      "display": "$13.1B",
+      "color": "red"
+     },
+     {
+      "label": "Cyber Monday*",
+      "value": 15.1,
+      "display": "$15.1B*",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ],
+    "note": "*forecast · Source: Adobe Analytics (via Techstrong.ai; Adobe, Sep 28, 2026)"
+   },
+   "beats": [
+    {
+     "en": "The big shopping days start with Thanksgiving.",
+     "jp": "大きな買い物の日は、感謝祭から始まります。",
+     "hl": [
+      "Thanksgiving",
+      "感謝祭"
+     ],
+     "start": 21.149,
+     "end": 23.598,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "On Thanksgiving Day, Americans spent a record 7.1 billion dollars online.",
+     "jp": "感謝祭の当日、ネットでの支出は過去最高の71億ドル。",
+     "hl": [
+      "7.1 billion dollars",
+      "71億ドル"
+     ],
+     "start": 24.248,
+     "end": 29.414,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "The next day, Black Friday, brought in 13.1 billion.",
+     "jp": "翌日のブラックフライデーは131億ドル。",
+     "hl": [
+      "Black Friday",
+      "ブラックフライデー"
+     ],
+     "start": 30.064,
+     "end": 33.674,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "And Adobe expected Cyber Monday to reach about 15.1 billion.",
+     "jp": "そしてアドビは、サイバーマンデーを約151億ドルと予測していました。",
+     "hl": [
+      "Adobe expected",
+      "予測"
+     ],
+     "start": 34.324,
+     "end": 38.698,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "Both days beat Adobe's own forecasts.",
+     "jp": "2日とも、アドビ自身の予測を上回りました。",
+     "hl": [
+      "beat",
+      "上回り"
+     ],
+     "start": 39.348,
+     "end": 41.614,
+     "audio": "01_04.wav"
+    }
+   ],
+   "start": 20.549,
+   "end": 42.614
+  },
+  {
+   "id": "ai",
+   "chapter": "THE AI EFFECT",
+   "vis": {
+    "type": "cards",
+    "title": "Shoppers coming from AI tools, vs 2025",
+    "title_jp": "AIから来た買い物客(2025年比)",
+    "items": [
+     {
+      "title": "AI visits, Thanksgiving",
+      "jp": "AI経由の訪問・感謝祭",
+      "value": "+162%",
+      "note": "Adobe Analytics",
+      "color": "red"
+     },
+     {
+      "title": "AI visits, Black Friday",
+      "jp": "AI経由・ブラックフライデー",
+      "value": "+100%",
+      "note": "about double",
+      "color": "red"
+     },
+     {
+      "title": "Revenue per visit",
+      "jp": "1回の訪問あたりの売上",
+      "value": "+126%",
+      "note": "AI users vs others",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "So where does AI come in?",
+     "jp": "では、AIはどこで関わっているのでしょうか。",
+     "hl": [
+      "AI come in",
+      "AIはどこで"
+     ],
+     "start": 43.214,
+     "end": 44.525,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "On Thanksgiving, visits to shops from AI tools rose 162 percent from last year.",
+     "jp": "感謝祭の日、AIツールからお店のサイトへの訪問は、去年より162%増えました。",
+     "hl": [
+      "rose 162 percent",
+      "162%増え"
+     ],
+     "start": 45.175,
+     "end": 51.504,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "On Black Friday, they doubled.",
+     "jp": "ブラックフライデーには、2倍になりました。",
+     "hl": [
+      "doubled",
+      "2倍"
+     ],
+     "start": 52.154,
+     "end": 53.798,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "Shoppers using AI also spent 126 percent more per visit.",
+     "jp": "AIを使った人は、1回の訪問あたり126%多く使いました。",
+     "hl": [
+      "126 percent more",
+      "126%多く"
+     ],
+     "start": 54.448,
+     "end": 59.093,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "They come in knowing what they want.",
+     "jp": "何を買うか決めてから来るのです。",
+     "hl": [
+      "knowing what they want",
+      "決めてから"
+     ],
+     "start": 59.743,
+     "end": 61.285,
+     "audio": "02_04.wav"
+    }
+   ],
+   "start": 42.614,
+   "end": 62.285
+  },
+  {
+   "id": "how",
+   "chapter": "HOW IT WORKS",
+   "vis": {
+    "type": "flow",
+    "title": "Shopping with an AI assistant",
+    "title_jp": "AIアシスタントとの買い物",
+    "items": [
+     {
+      "title": "Ask",
+      "jp": "AIに相談する",
+      "color": "navy"
+     },
+     {
+      "title": "Compare",
+      "jp": "商品と値段を比べる",
+      "color": "navy"
+     },
+     {
+      "title": "Click",
+      "jp": "お店のサイトへ",
+      "color": "navy"
+     },
+     {
+      "title": "Buy",
+      "jp": "すぐ買う",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Here's how it works.",
+     "jp": "しくみはこうです。",
+     "hl": [
+      "how it works",
+      "しくみ"
+     ],
+     "start": 62.885,
+     "end": 63.921,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "First, you ask a chatbot, like: what's the best TV under 500 dollars?",
+     "jp": "まずチャットAIに聞きます。「500ドル以下でいちばんいいテレビは?」",
+     "hl": [
+      "ask a chatbot",
+      "チャットAIに聞き"
+     ],
+     "start": 64.571,
+     "end": 69.161,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "The AI compares products, reviews and prices for you.",
+     "jp": "AIが商品、口コミ、値段を比べてくれます。",
+     "hl": [
+      "compares",
+      "比べて"
+     ],
+     "start": 69.811,
+     "end": 73.121,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "Then you click a link and go straight to the store's page.",
+     "jp": "リンクを押して、お店のページに直接行きます。",
+     "hl": [
+      "go straight to",
+      "直接行き"
+     ],
+     "start": 73.771,
+     "end": 76.605,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "You've done your research, so you're ready to buy.",
+     "jp": "下調べは済んでいるので、すぐに買えます。",
+     "hl": [
+      "ready to buy",
+      "すぐに買え"
+     ],
+     "start": 77.255,
+     "end": 79.458,
+     "audio": "03_04.wav"
+    }
+   ],
+   "start": 62.285,
+   "end": 80.458
+  },
+  {
+   "id": "stores",
+   "chapter": "ONLINE VS STORES",
+   "vis": {
+    "type": "versus",
+    "title": "Black Friday 2026 vs 2025",
+    "title_jp": "ブラックフライデー(前年比)",
+    "left": {
+     "title": "Online sales",
+     "jp": "ネットの売上(Adobe)",
+     "value": "+11%",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Store visits",
+     "jp": "お店の来店客数(Sensormatic)",
+     "value": "−4.2%",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Meanwhile, fewer people went to physical stores.",
+     "jp": "一方で、実際のお店に行く人は減りました。",
+     "hl": [
+      "physical stores",
+      "実際のお店"
+     ],
+     "start": 81.058,
+     "end": 83.75,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Online sales grew 11 percent.",
+     "jp": "ネットの売上は11%増。",
+     "hl": [
+      "grew 11 percent",
+      "11%増"
+     ],
+     "start": 84.4,
+     "end": 86.393,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "But store visits fell 4.2 percent, says Sensormatic Solutions.",
+     "jp": "でも来店客数は4.2%減った、とセンサーマティック社は言います。",
+     "hl": [
+      "store visits fell",
+      "来店客数は4.2%減"
+     ],
+     "start": 87.043,
+     "end": 91.271,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "People are doing more of their shopping on their phones.",
+     "jp": "買い物の多くを、スマホでするようになっています。",
+     "hl": [
+      "on their phones",
+      "スマホで"
+     ],
+     "start": 91.921,
+     "end": 94.423,
+     "audio": "04_03.wav"
+    }
+   ],
+   "start": 80.458,
+   "end": 95.423
+  },
+  {
+   "id": "mobile",
+   "chapter": "ONLINE VS STORES",
+   "vis": {
+    "type": "share",
+    "title": "Thanksgiving 2026: online sales by device",
+    "title_jp": "感謝祭のネット売上、端末別",
+    "pct": 63,
+    "label": "on smartphones",
+    "jp": "スマホからの購入",
+    "note": "63% · Source: Adobe Analytics (via Techstrong.ai)",
+    "at": [
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "On Thanksgiving, 63 percent of online sales were made on smartphones.",
+     "jp": "感謝祭のネット売上の63%は、スマホからでした。",
+     "hl": [
+      "63 percent",
+      "63%"
+     ],
+     "start": 96.023,
+     "end": 100.764,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "That's almost two out of three.",
+     "jp": "ほぼ3分の2です。",
+     "hl": [
+      "two out of three",
+      "3分の2"
+     ],
+     "start": 101.414,
+     "end": 102.892,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "Shoppers ask AI on the sofa, then buy with a few taps.",
+     "jp": "ソファでAIに聞いて、数回タップして買うのです。",
+     "hl": [
+      "a few taps",
+      "数回タップ"
+     ],
+     "start": 103.542,
+     "end": 107.066,
+     "audio": "05_02.wav"
+    }
+   ],
+   "start": 95.423,
+   "end": 108.066
+  },
+  {
+   "id": "quote",
+   "chapter": "WHY NOW?",
+   "vis": {
+    "type": "quote",
+    "text": "This is really the first year where consumers are embracing AI-enabled shopping tools.",
+    "jp": "消費者がAIを使った買い物ツールを本格的に受け入れた、実質的に最初の年だ",
+    "by": "Grant Gustafson, Sensormatic Solutions (via Techstrong.ai)"
+   },
+   "beats": [
+    {
+     "en": "Experts say this year was a turning point.",
+     "jp": "専門家は、今年が転換点だったと言います。",
+     "hl": [
+      "a turning point",
+      "転換点"
+     ],
+     "start": 108.666,
+     "end": 110.721,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "Grant Gustafson of Sensormatic Solutions calls it the first year shoppers really embraced AI tools.",
+     "jp": "センサーマティック社のグスタフソン氏は、買い物客がAIツールを本格的に受け入れた最初の年だと言います。",
+     "hl": [
+      "embraced AI tools",
+      "AIツールを受け入れた"
+     ],
+     "start": 111.371,
+     "end": 118.274,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "Adobe expects AI traffic to retail sites to grow 130 percent this holiday season.",
+     "jp": "アドビは、この年末商戦でAI経由の訪問が130%増えると見込んでいます。",
+     "hl": [
+      "grow 130 percent",
+      "130%増える"
+     ],
+     "start": 118.924,
+     "end": 125.467,
+     "audio": "06_02.wav"
+    }
+   ],
+   "start": 108.066,
+   "end": 126.467
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR JAPAN",
+   "vis": {
+    "type": "cards",
+    "title": "Japan's online shopping, 2025",
+    "title_jp": "日本のネット通販(2025年)",
+    "items": [
+     {
+      "title": "Online sales to consumers",
+      "jp": "BtoC-EC市場",
+      "value": "¥27.6T",
+      "note": "+5.5% · METI",
+      "color": "navy"
+     },
+     {
+      "title": "Goods bought online",
+      "jp": "物販のEC化率",
+      "value": "9.8%",
+      "note": "about 1 in 10",
+      "color": "red"
+     },
+     {
+      "title": "Electronics online",
+      "jp": "家電・PCなどのEC化率",
+      "value": "43%",
+      "note": "highest group: books 58%",
+      "color": "amber"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "So what about Japan?",
+     "jp": "では、日本はどうでしょうか。",
+     "hl": [
+      "Japan",
+      "日本"
+     ],
+     "start": 127.067,
+     "end": 128.286,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "In 2025, online sales to consumers grew 5.5 percent to 27.6 trillion yen.",
+     "jp": "2025年、消費者向けのネット通販は5.5%増えて27.6兆円になりました。",
+     "hl": [
+      "27.6 trillion yen",
+      "27.6兆円"
+     ],
+     "start": 128.936,
+     "end": 136.55,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "But only about 10 percent of goods were bought online.",
+     "jp": "でも、ネットで買われた物は、まだ約10%だけです。",
+     "hl": [
+      "about 10 percent",
+      "約10%"
+     ],
+     "start": 137.2,
+     "end": 140.124,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "Most shopping in Japan still happens in stores.",
+     "jp": "日本の買い物の大部分は、まだお店で行われています。",
+     "hl": [
+      "still happens in stores",
+      "まだお店で"
+     ],
+     "start": 140.774,
+     "end": 143.474,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "For electronics and PCs, it's much higher: 43 percent.",
+     "jp": "家電やパソコンでは、ずっと高く43%です。",
+     "hl": [
+      "much higher",
+      "ずっと高く"
+     ],
+     "start": 144.124,
+     "end": 148.014,
+     "audio": "07_04.wav"
+    },
+    {
+     "en": "Figures from Japan's Ministry of Economy, Trade and Industry.",
+     "jp": "数字は経済産業省の調査です。",
+     "hl": [
+      "Ministry of Economy",
+      "経済産業省"
+     ],
+     "start": 148.664,
+     "end": 152.42,
+     "audio": "07_05.wav"
+    }
+   ],
+   "start": 126.467,
+   "end": 153.42
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "If customers ask AI first…",
+    "title_jp": "お客さんがまずAIに聞くなら…",
+    "items": [
+     {
+      "title": "Clear product data",
+      "jp": "わかりやすい商品情報",
+      "color": "navy"
+     },
+     {
+      "title": "Honest reviews",
+      "jp": "信頼できる口コミ",
+      "color": "navy"
+     },
+     {
+      "title": "AI picks you",
+      "jp": "AIが選んでくれる",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "If more Japanese shoppers start with AI, the rules may change.",
+     "jp": "日本の買い物客もまずAIに聞くようになれば、ルールが変わるかもしれません。",
+     "hl": [
+      "start with AI",
+      "まずAIに聞く"
+     ],
+     "start": 154.02,
+     "end": 157.837,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "Companies need clear product information that AI can read and compare.",
+     "jp": "企業には、AIが読んで比べられる、わかりやすい商品情報が必要です。",
+     "hl": [
+      "clear product information",
+      "わかりやすい商品情報"
+     ],
+     "start": 158.487,
+     "end": 162.947,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "Reviews and real prices matter, because AI looks at them.",
+     "jp": "口コミや実際の値段も大切です。AIが見ているからです。",
+     "hl": [
+      "Reviews",
+      "口コミ"
+     ],
+     "start": 163.597,
+     "end": 167.136,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "In the future, being chosen by AI could matter as much as a good ad.",
+     "jp": "これからは、AIに選ばれることが、いい広告と同じくらい大切になるかもしれません。",
+     "hl": [
+      "being chosen by AI",
+      "AIに選ばれる"
+     ],
+     "start": 167.786,
+     "end": 171.988,
+     "audio": "08_03.wav"
+    }
+   ],
+   "start": 153.42,
+   "end": 172.988
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Stores still lead",
+      "jp": "お店はまだ主役",
+      "value": "> 2/3",
+      "note": "of U.S. holiday spending",
+      "color": "navy"
+     },
+     {
+      "title": "Sales spread out",
+      "jp": "セールが長期化",
+      "value": "Oct–Nov",
+      "note": "Black Friday 'losing steam'",
+      "color": "amber"
+     },
+     {
+      "title": "Cause or not?",
+      "jp": "AIが原因とは限らない",
+      "value": "?",
+      "note": "AI users may already be keen buyers",
+      "color": "muted"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "But there's another side to this story.",
+     "jp": "でも、別の見方もあります。",
+     "hl": [
+      "another side",
+      "別の見方"
+     ],
+     "start": 173.588,
+     "end": 175.307,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "Physical stores still take more than two-thirds of U.S. holiday spending.",
+     "jp": "アメリカの年末商戦の支出の3分の2以上は、まだ実店舗です。",
+     "hl": [
+      "more than two-thirds",
+      "3分の2以上"
+     ],
+     "start": 175.957,
+     "end": 179.961,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "And sales now run through October and November, so one day matters less.",
+     "jp": "セールは10月から11月まで続くので、1日の重みは小さくなっています。",
+     "hl": [
+      "matters less",
+      "重みは小さく"
+     ],
+     "start": 180.611,
+     "end": 184.958,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "Ankura's Keith Jelinek says Black Friday is losing steam.",
+     "jp": "アンクラ社のジェリネック氏は、ブラックフライデーは勢いを失いつつあると言います。",
+     "hl": [
+      "losing steam",
+      "勢いを失い"
+     ],
+     "start": 185.608,
+     "end": 188.947,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "Also, AI users may simply be people who were ready to buy anyway.",
+     "jp": "また、AIを使う人は、もともと買う気のある人なのかもしれません。",
+     "hl": [
+      "ready to buy anyway",
+      "もともと買う気"
+     ],
+     "start": 189.597,
+     "end": 193.819,
+     "audio": "09_04.wav"
+    },
+    {
+     "en": "More AI visits do not prove that AI made people spend more.",
+     "jp": "AI経由の訪問が増えても、AIが支出を増やした証拠にはなりません。",
+     "hl": [
+      "do not prove",
+      "証拠にはなりません"
+     ],
+     "start": 194.469,
+     "end": 198.163,
+     "audio": "09_05.wav"
+    }
+   ],
+   "start": 172.988,
+   "end": 199.163
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "drive",
+      "jp": "(売上・利用を)押し上げる",
+      "key": "driving",
+      "ex": "Our new app is driving more online orders.",
+      "ex_jp": "新しいアプリが、ネット注文を押し上げています。"
+     },
+     {
+      "en": "foot traffic",
+      "jp": "来店客数",
+      "key": "Foot traffic",
+      "ex": "Foot traffic was down, but online sales were up.",
+      "ex_jp": "来店客数は減りましたが、ネットの売上は増えました。"
+     },
+     {
+      "en": "conversion rate",
+      "jp": "購入率・成約率",
+      "key": "conversion rate",
+      "ex": "Our conversion rate went up after we added reviews.",
+      "ex_jp": "口コミを載せてから、購入率が上がりました。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 199.763,
+     "end": 201.505,
+     "audio": "10_00.wav"
+    },
+    {
+     "en": "drive.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "drive",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 202.155,
+     "end": 202.745,
+     "audio": "10_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 203.395,
+     "end": 205.895,
+     "audio": "10_02.wav"
+    },
+    {
+     "en": "Our new app is driving more online orders.",
+     "jp": "新しいアプリが、ネット注文を押し上げています。",
+     "hl": [
+      "driving",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 206.545,
+     "end": 208.98,
+     "audio": "10_03.wav"
+    },
+    {
+     "en": "Our new app is driving more online orders.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "driving",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 209.63,
+     "end": 212.064,
+     "audio": "10_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 212.714,
+     "end": 215.714,
+     "audio": "10_05.wav"
+    },
+    {
+     "en": "foot traffic.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "foot traffic",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 216.364,
+     "end": 217.193,
+     "audio": "10_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 217.843,
+     "end": 220.343,
+     "audio": "10_07.wav"
+    },
+    {
+     "en": "Foot traffic was down, but online sales were up.",
+     "jp": "来店客数は減りましたが、ネットの売上は増えました。",
+     "hl": [
+      "Foot traffic",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 220.993,
+     "end": 223.847,
+     "audio": "10_08.wav"
+    },
+    {
+     "en": "Foot traffic was down, but online sales were up.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "Foot traffic",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 224.497,
+     "end": 227.347,
+     "audio": "10_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 227.997,
+     "end": 230.997,
+     "audio": "10_10.wav"
+    },
+    {
+     "en": "conversion rate.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "conversion rate",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 231.647,
+     "end": 232.628,
+     "audio": "10_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 233.278,
+     "end": 235.778,
+     "audio": "10_12.wav"
+    },
+    {
+     "en": "Our conversion rate went up after we added reviews.",
+     "jp": "口コミを載せてから、購入率が上がりました。",
+     "hl": [
+      "conversion rate",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 236.428,
+     "end": 239.39,
+     "audio": "10_13.wav"
+    },
+    {
+     "en": "Our conversion rate went up after we added reviews.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "conversion rate",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 240.04,
+     "end": 243.0,
+     "audio": "10_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 243.65,
+     "end": 246.65,
+     "audio": "10_15.wav"
+    }
+   ],
+   "start": 199.163,
+   "end": 247.65
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "drive",
+     "foot traffic",
+     "conversion rate"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 248.25,
+     "end": 251.224,
+     "audio": "11_00.wav"
+    }
+   ],
+   "start": 247.65,
+   "end": 252.224
+  }
+ ],
+ "total": 252.224,
+ "portrait": null
+}
