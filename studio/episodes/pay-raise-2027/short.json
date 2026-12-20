@@ -1,0 +1,119 @@
+{
+ "title": "Japan's Big Pay Push (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'>全社<b>一律で</b><br>給料を上げる、英語で?</div><div class='e'>across the board</div>"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Rengo's pay-raise target for 2027",
+    "value": 6,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "%",
+    "tag": "at least 5%",
+    "sub": "連合の2027年春闘の要求目安(定期昇給分を含む)",
+    "src": "Source: Rengo 2027 shunto policy (Dec 2, 2026)",
+    "art": "payslip",
+    "art_label": "2027",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "Japan's unions want a 6% pay raise in 2027.",
+     "jp": "日本の労働組合は、2027年に6%の賃上げを求めています。",
+     "hl": [
+      "6% pay raise",
+      "6%の賃上げ"
+     ]
+    },
+    {
+     "en": "They call 5% the minimum line.",
+     "jp": "5%は「最低ライン」だと言います。",
+     "hl": [
+      "minimum line",
+      "最低ライン"
+     ]
+    },
+    {
+     "en": "Raises have topped 5% for three years in a row.",
+     "jp": "賃上げは、3年連続で5%を超えています。",
+     "hl": [
+      "three years in a row",
+      "3年連続"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "share",
+   "chapter": "",
+   "vis": {
+    "type": "share",
+    "title": "Unions that won a 5% raise in 2026",
+    "title_jp": "2026年に5%以上を勝ち取った組合",
+    "n": 100,
+    "k": 43,
+    "unit": "%",
+    "label": "of unions",
+    "sub": "5%以上の賃上げに届いた組合の割合",
+    "at": [
+     0
+    ]
+   },
+   "beats": [
+    {
+     "en": "But in 2026, only 43% of unions reached 5%.",
+     "jp": "でも2026年に5%に届いた組合は、43%だけでした。",
+     "hl": [
+      "only 43%",
+      "43%だけ"
+     ]
+    },
+    {
+     "en": "Many small firms can't raise pay across the board.",
+     "jp": "多くの中小企業は、一律に給料を上げられません。",
+     "hl": [
+      "across the board",
+      "一律に"
+     ]
+    },
+    {
+     "en": "At work: We plan to raise salaries across the board next year.",
+     "jp": "仕事なら「来年は、全社一律で給料を上げる予定です」。",
+     "hl": [
+      "across the board",
+      "全社一律で"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "Japan's big pay push.",
+    "jp": "2027年春闘は6%要求",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Will raises reach everyone? Watch the full video.",
+     "jp": "賃上げは全員に届く? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}

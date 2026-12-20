@@ -1613,3 +1613,26 @@ function payslipArt(svg, ox, oy, label) {
     const r = E.back((ts - 2.6) / 0.5); tag.setAttribute("opacity", E.clamp(r * 2)); tag.setAttribute("transform", `translate(${ox - 40},${oy - 280}) scale(${0.6 + 0.4 * E.clamp(r)})`);
   } };
 }
+// share: a grid of n people (default 100); the first k light up in red, the rest stay grey. Count shows "k of n".
+// v: {title, title_jp, n, k, unit, label, sub, at:[beat to start]}
+SCENES.share = (root, v) => {
+  const svg = stageSvg(root);
+  const head = header(root, v);
+  const N = v.n || 100, K = v.k || 0, cols = 20, x0 = 760, y0 = 290, dx = 52, dy = 92;
+  const icons = [];
+  for (let i = 0; i < N; i++) {
+    const r = Math.floor(i / cols), c = i % cols, g = E.el("g", { transform: `translate(${x0 + c * dx},${y0 + r * dy})` }, svg);
+    const a = E.el("circle", { cx: 0, cy: -4, r: 12, fill: "#C8CCD4" }, g), b2 = E.el("rect", { x: -16, y: 12, width: 32, height: 30, rx: 13, fill: "#DADDE3" }, g);
+    icons.push({ g, a, b2 });
+  }
+  const left = div(root, "left:150px;top:330px;width:520px;text-align:center", `<div class="cnt" style="font:900 130px Inter;color:#DE4A28;line-height:1"></div><div style="font:800 34px Inter;color:#1A365D;margin-top:10px">${v.label || ""}</div><div class="jpS" style="font-size:28px;margin-top:8px">${v.sub || ""}</div>`);
+  const cnt = left.querySelector(".cnt");
+  return { update(ts, { cues }) {
+    if (head) head.style.opacity = E.ease(ts / 0.4);
+    const t0 = showAt(v, 0, cues, Math.min(1, cues.length - 1)), lit = E.clamp((ts - t0 - 0.2) / 1.8) * K;
+    icons.forEach((ic, i) => { ic.g.setAttribute("opacity", E.ease((ts - 0.2 - i * 0.006) / 0.3)); const on = i < lit;
+      ic.a.setAttribute("fill", on ? "#DE4A28" : "#C8CCD4"); ic.b2.setAttribute("fill", on ? "#F08A6E" : "#DADDE3"); });
+    left.style.opacity = ts > t0 ? 1 : 0;
+    cnt.textContent = `${Math.round(lit)}${v.unit || ""}`;
+  } };
+};
