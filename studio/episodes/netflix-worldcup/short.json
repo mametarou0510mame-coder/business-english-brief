@@ -1,0 +1,130 @@
+{
+ "title": "Netflix Buys the World Cup (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'>ライバルに<br>「<b>競り勝つ</b>」英語で?</div><div class='e'>outbid</div>"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Netflix's reported price for 2 World Cups (US)",
+    "value": 4,
+    "decimals": 0,
+    "prefix": "up to $",
+    "suffix": "B",
+    "tag": "2030 + 2034 World Cups",
+    "sub": "米国での2大会の放映権(米メディア報道)",
+    "src": "Source: FIFA (Dec 17, 2026); price: US media via AFP",
+    "art": "screen",
+    "art_label": "LIVE",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "Netflix just bought the World Cup, in the US.",
+     "jp": "ネットフリックスが、米国でW杯の放映権を買いました。",
+     "hl": [
+      "World Cup",
+      "W杯"
+     ]
+    },
+    {
+     "en": "The price: up to four billion dollars, US media say.",
+     "jp": "価格は、米メディアによると最大40億ドル。",
+     "hl": [
+      "four billion dollars",
+      "40億ドル"
+     ]
+    },
+    {
+     "en": "It outbid rivals, including Fox, for the 2030 and 2034 tournaments.",
+     "jp": "FOXなどのライバルに競り勝ち、2030年と2034年の大会を獲得。",
+     "hl": [
+      "outbid",
+      "競り勝ち"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wbc",
+   "chapter": "",
+   "vis": {
+    "type": "bars",
+    "title": "WBC rights fee in Japan (reported, billion yen)",
+    "title_jp": "WBCの日本での放映権料(報道ベース・億円)",
+    "items": [
+     {
+      "label": "2023 (TV)",
+      "value": 30,
+      "display": "¥3B",
+      "color": "navy"
+     },
+     {
+      "label": "2026 (Netflix)",
+      "value": 150,
+      "display": "¥15B",
+      "color": "red"
+     }
+    ],
+    "at": [
+     0,
+     1
+    ],
+    "note": "Source: Mainichi Shimbun via Asia Business Daily (Mar 2026)"
+   },
+   "beats": [
+    {
+     "en": "Japan saw this with the WBC in 2026.",
+     "jp": "日本では、2026年のWBCで同じことが起きました。",
+     "hl": [
+      "WBC",
+      "WBC"
+     ]
+    },
+    {
+     "en": "Netflix reportedly paid five times more than the last fee.",
+     "jp": "ネットフリックスは、前回の5倍を払ったと報じられました。",
+     "hl": [
+      "five times",
+      "5倍"
+     ]
+    },
+    {
+     "en": "At work: A bigger rival outbid us for the contract.",
+     "jp": "仕事なら「大手の競合に、契約を競り負けました」。",
+     "hl": [
+      "outbid",
+      "競り負け"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "Netflix buys the World Cup.",
+    "jp": "W杯がネット配信へ",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Why are sports leaving TV? Watch the full video.",
+     "jp": "なぜスポーツはテレビを離れる? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}

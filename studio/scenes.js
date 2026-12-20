@@ -513,6 +513,8 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "receipt") extra = receiptArt(svg, 1400, 520, v);
   if (v.art === "coins") extra = coinsArt(svg, 1400, 560);
   if (v.art === "sneaker") extra = sneakerArt(svg, 1420, 520, v.art_label);
+  if (v.art === "screen") extra = screenArt(svg, 1420, 520, v.art_label);
+  if (v.art === "payslip") extra = payslipArt(svg, 1420, 540, v.art_label);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1541,5 +1543,73 @@ function sneakerArt(svg, ox, oy, label) {
     const p = E.easeIO((ts - 1.6) / 0.9);
     arrow.setAttribute("opacity", E.clamp(p * 3)); arrow.setAttribute("transform", `translate(${ox + 120 + p * 40},${oy - 300 + p * 60}) scale(${0.6 + 0.4 * p})`);
     const q = E.back((ts - 2.4) / 0.5); tag.setAttribute("opacity", E.clamp(q * 2)); tag.setAttribute("transform", `translate(${ox - 60},${oy - 250}) scale(${0.6 + 0.4 * E.clamp(q)})`);
+  } };
+}
+
+// ---------------------------------------------------------------- added 2026-12-20 (netflix-worldcup, shunto-2027)
+// screen: a TV on a stand showing a football pitch; a ball rolls in, a red play button pops, then a label pill (art_label)
+function screenArt(svg, ox, oy, label) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 250, rx: 320, ry: 30, fill: "#000", opacity: .07 }, g);
+  E.el("rect", { x: ox - 40, y: oy + 150, width: 80, height: 80, fill: "#1A365D" }, g);
+  E.el("rect", { x: ox - 140, y: oy + 220, width: 280, height: 22, rx: 8, fill: "#1A365D" }, g);
+  E.el("rect", { x: ox - 300, y: oy - 200, width: 600, height: 360, rx: 22, fill: "#1C1C1E" }, g);
+  E.el("rect", { x: ox - 276, y: oy - 176, width: 552, height: 312, rx: 8, fill: "#3F8F5A" }, g);
+  for (let k = 0; k < 6; k++) E.el("rect", { x: ox - 276 + k * 92, y: oy - 176, width: 46, height: 312, fill: "#fff", opacity: .06 }, g);
+  const ln = { fill: "none", stroke: "#fff", "stroke-width": 4, opacity: .85 };
+  E.el("rect", Object.assign({ x: ox - 250, y: oy - 152, width: 500, height: 264 }, ln), g);
+  E.el("line", Object.assign({ x1: ox, y1: oy - 152, x2: ox, y2: oy + 112 }, ln), g);
+  E.el("circle", Object.assign({ cx: ox, cy: oy - 20, r: 48 }, ln), g);
+  E.el("rect", Object.assign({ x: ox - 250, y: oy - 75, width: 60, height: 110 }, ln), g);
+  E.el("rect", Object.assign({ x: ox + 190, y: oy - 75, width: 60, height: 110 }, ln), g);
+  const ball = E.el("g", {}, g);
+  E.el("circle", { cx: 0, cy: 0, r: 24, fill: "#fff", stroke: "#1C1C1E", "stroke-width": 4 }, ball);
+  E.el("path", { d: "M0,-9 L9,-2 L6,9 L-6,9 L-9,-2 Z", fill: "#1C1C1E" }, ball);
+  const play = E.el("g", {}, g);
+  E.el("circle", { cx: 0, cy: 0, r: 62, fill: "#DE4A28" }, play);
+  E.el("path", { d: "M-18,-30 L32,0 L-18,30 Z", fill: "#fff" }, play);
+  const tag = E.el("g", {}, g);
+  const tw = Math.max(200, (label || "").length * 26 + 60);
+  E.el("rect", { x: -tw / 2, y: -36, width: tw, height: 72, rx: 36, fill: "#1A365D" }, tag);
+  E.el("text", { x: 0, y: 14, "text-anchor": "middle", "font-size": 40, "font-weight": 900, fill: "#fff", "font-family": "Inter" }, tag).textContent = label || "";
+  if (!label) tag.style.display = "none";
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.4));
+    const p = E.easeIO((ts - 0.4) / 1.4), x = ox - 220 + p * 340, y = oy + 60 - Math.sin(p * Math.PI) * 90;
+    ball.setAttribute("transform", `translate(${x},${y}) rotate(${p * 540})`);
+    const q = E.back((ts - 1.9) / 0.5); play.setAttribute("opacity", E.clamp(q * 2)); play.setAttribute("transform", `translate(${ox},${oy - 20}) scale(${0.5 + 0.5 * E.clamp(q)})`);
+    const r = E.back((ts - 2.5) / 0.5); tag.setAttribute("opacity", E.clamp(r * 2)); tag.setAttribute("transform", `translate(${ox},${oy - 250}) scale(${0.6 + 0.4 * E.clamp(r)})`);
+  } };
+}
+// payslip: a pay slip slides up, its "BASE PAY" bar grows, a red up-arrow and a label pill (art_label) pop in
+function payslipArt(svg, ox, oy, label) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 230, rx: 300, ry: 30, fill: "#000", opacity: .07 }, g);
+  const slip = E.el("g", {}, g);
+  E.el("rect", { x: -210, y: -230, width: 420, height: 440, rx: 16, fill: "#fff", stroke: "#1A365D", "stroke-width": 6 }, slip);
+  E.el("rect", { x: -210, y: -230, width: 420, height: 70, rx: 16, fill: "#1A365D" }, slip);
+  E.el("text", { x: 0, y: -183, "text-anchor": "middle", "font-size": 34, "font-weight": 900, fill: "#fff", "font-family": "Inter" }, slip).textContent = "PAY SLIP";
+  const rows = ["BASE PAY", "OVERTIME", "BONUS"];
+  const fills = rows.map((r, k) => {
+    E.el("text", { x: -180, y: -110 + k * 100, "font-size": 26, "font-weight": 800, fill: "#606068", "font-family": "Inter" }, slip).textContent = r;
+    E.el("rect", { x: -180, y: -92 + k * 100, width: 360, height: 30, rx: 15, fill: "#ECE8E0" }, slip);
+    return E.el("rect", { x: -180, y: -92 + k * 100, width: 0, height: 30, rx: 15, fill: k === 0 ? "#DE4A28" : "#1A365D" }, slip);
+  });
+  const arrow = E.el("g", {}, g);
+  E.el("path", { d: "M0,-120 L80,-20 L35,-20 L35,90 L-35,90 L-35,-20 L-80,-20 Z", fill: "#DE4A28" }, arrow);
+  const tag = E.el("g", {}, g);
+  const tw = Math.max(200, (label || "").length * 26 + 60);
+  E.el("rect", { x: -tw / 2, y: -36, width: tw, height: 72, rx: 36, fill: "#1A365D" }, tag);
+  E.el("text", { x: 0, y: 14, "text-anchor": "middle", "font-size": 40, "font-weight": 900, fill: "#fff", "font-family": "Inter" }, tag).textContent = label || "";
+  if (!label) tag.style.display = "none";
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.4));
+    const s = E.back((ts - 0.1) / 0.6);
+    slip.setAttribute("transform", `translate(${ox - 40},${oy + 60 * (1 - E.clamp(s))})`); slip.setAttribute("opacity", E.clamp(s * 2));
+    const base = [0.62, 0.35, 0.5];
+    fills.forEach((f, k) => { const p = E.easeIO((ts - 0.7 - k * 0.25) / 0.8), extra = k === 0 ? 0.3 * E.easeIO((ts - 2.0) / 0.8) : 0;
+      f.setAttribute("width", 360 * (base[k] * p + extra)); });
+    const a = E.back((ts - 2.0) / 0.5); arrow.setAttribute("opacity", E.clamp(a * 2)); arrow.setAttribute("transform", `translate(${ox + 230},${oy - 60}) scale(${0.5 + 0.5 * E.clamp(a)})`);
+    const r = E.back((ts - 2.6) / 0.5); tag.setAttribute("opacity", E.clamp(r * 2)); tag.setAttribute("transform", `translate(${ox - 40},${oy - 280}) scale(${0.6 + 0.4 * E.clamp(r)})`);
   } };
 }
