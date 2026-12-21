@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0} #t{position:relative;width:1280px;height:720px;overflow:hidden;background:#F7F5F0;font-family:Inter,"Noto Sans CJK JP",sans-serif;
+background-image:linear-gradient(#ECE8E0 1px,transparent 1px),linear-gradient(90deg,#ECE8E0 1px,transparent 1px);background-size:48px 48px}
+.a{position:absolute}
+.l1{left:56px;top:70px;font:900 100px "Noto Sans CJK JP";color:#1C1C1E;line-height:1.1;letter-spacing:-.02em}
+.l1 b{color:#DE4A28}
+.num{left:60px;top:345px;font:900 112px Inter;color:#DE4A28;letter-spacing:-.03em}
+.sub{left:64px;top:492px;font:700 34px "Noto Sans CJK JP";color:#606068}
+.pill{left:60px;top:560px;background:#1A365D;color:#fff;font:800 46px Inter;border-radius:44px;padding:10px 34px}
+.logo{left:40px;top:24px;display:flex;gap:10px;align-items:center;font:700 22px Inter;color:#1C1C1E}
+.logo i{width:34px;height:34px;border-radius:8px;background:#DE4A28;color:#fff;display:grid;place-items:center;font:900 22px Inter;font-style:normal}
+.tag{right:36px;top:26px;background:#DE4A28;color:#fff;font:900 30px "Noto Sans CJK JP";border-radius:12px;padding:6px 18px;transform:rotate(3deg)}
+</style></head><body><div id="t">
+<svg class="a" style="left:0;top:0" width="1280" height="720" id="s"></svg>
+<div class="a logo"><i>B</i>Business English Brief</div>
+<div class="a l1">対米投資<br><b>87兆円</b></div>
+<div class="a num">24%</div>
+<div class="a sub">案件が決まったのは、まだ4分の1弱</div>
+<div class="a pill">foot the bill</div>
+<div class="a tag">英語で学ぶ世界経済</div>
+</div>
+<script>
+const s=document.getElementById('s'),ns='http://www.w3.org/2000/svg';
+function el(t,a,p){const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);(p||s).appendChild(n);return n}
+function tx(x,y,t,a,p){const n=el('text',Object.assign({x,y,'font-family':'Inter','font-weight':900,'font-size':34,'text-anchor':'start'},a),p);n.textContent=t;return n}
+const G=el('g',{transform:'translate(1000,490) scale(.86)'});
+el('ellipse',{cx:0,cy:200,rx:270,ry:28,fill:'#000',opacity:.08},G);
+el('polygon',{points:'-220,-120 0,-230 220,-120',fill:'#1A365D'},G);
+el('rect',{x:-210,y:-120,width:420,height:22,fill:'#2C4A75'},G);
+for(let i=0;i<5;i++)el('rect',{x:-180+i*80,y:-90,width:42,height:240,fill:'#fff',stroke:'#1A365D','stroke-width':5},G);
+el('rect',{x:-230,y:150,width:460,height:34,fill:'#1A365D'},G);
+const F=el('g',{transform:'translate(-170,-300)'},G);
+el('rect',{x:-60,y:-40,width:120,height:80,rx:8,fill:'#fff',stroke:'#1A365D','stroke-width':4},F);
+el('circle',{cx:0,cy:0,r:24,fill:'#DE4A28'},F);tx(-58,-48,'JAPAN',{'font-size':22,fill:'#1A365D'},F);
+el('path',{d:'M-80,-280 Q60,-360 170,-250',fill:'none',stroke:'#DE4A28','stroke-width':10,'stroke-linecap':'round'},G);
+el('polygon',{points:'150,-275 195,-235 140,-225',fill:'#DE4A28'},G);
+const T=el('g',{transform:'translate(170,-300)'},G);
+el('rect',{x:-80,y:-36,width:160,height:72,rx:36,fill:'#DE4A28'},T);
+tx(0,13,'$550B',{fill:'#fff','font-size':38,'text-anchor':'middle'},T);
+</script></body></html>

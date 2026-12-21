@@ -1,0 +1,126 @@
+{
+ "title": "Japan's $550 Billion Promise (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'>費用を<b>負担する</b>、英語で?</div><div class='e'>foot the bill</div>"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Japan's investment pledge to the US",
+    "value": 550,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "B",
+    "tag": "about 1/4 decided",
+    "sub": "日本が米国に約束した投資・融資の枠(約87兆円)",
+    "src": "Source: US–Japan deal (2025); NRI (Oct 2026)",
+    "art": "bank",
+    "num_at": 0,
+    "tag_at": 1
+   },
+   "beats": [
+    {
+     "en": "Japan promised to invest 550 billion dollars in America.",
+     "jp": "日本は、アメリカに5,500億ドルの投資を約束しました。",
+     "hl": [
+      "550 billion dollars",
+      "5,500億ドル"
+     ]
+    },
+    {
+     "en": "So far, about a quarter has become real projects.",
+     "jp": "これまでに案件になったのは、約4分の1です。",
+     "hl": [
+      "about a quarter",
+      "約4分の1"
+     ]
+    },
+    {
+     "en": "Japan's state-backed lenders help foot the bill.",
+     "jp": "費用を支えるのは、日本の公的な金融機関です。",
+     "hl": [
+      "foot the bill",
+      "費用を支える"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "split",
+   "chapter": "",
+   "vis": {
+    "type": "versus",
+    "title": "How profits are split",
+    "title_jp": "利益の分け方",
+    "left": {
+     "title": "Until costs are repaid",
+     "jp": "投資を回収するまで",
+     "value": "50 : 50",
+     "color": "navy"
+    },
+    "right": {
+     "title": "After that",
+     "jp": "回収したあと",
+     "value": "US 90%",
+     "color": "red"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "Profits are split 50 to 50 until costs are repaid.",
+     "jp": "投資の回収までは、利益は半分ずつ。",
+     "hl": [
+      "50 to 50",
+      "半分ずつ"
+     ]
+    },
+    {
+     "en": "After that, the US takes 90%.",
+     "jp": "そのあとは、アメリカが90%を取ります。",
+     "hl": [
+      "90%",
+      "90%"
+     ]
+    },
+    {
+     "en": "At work: Who will foot the bill for the new system?",
+     "jp": "仕事なら「新しいシステムの費用は、誰が負担するのですか?」。",
+     "hl": [
+      "foot the bill",
+      "費用は、誰が負担する"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "Japan's $550 billion promise.",
+    "jp": "対米投資87兆円の行方",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Is it a good deal for Japan? Watch the full video.",
+     "jp": "日本に得な取引? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}

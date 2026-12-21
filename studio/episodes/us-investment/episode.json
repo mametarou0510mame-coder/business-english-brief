@@ -1,0 +1,1137 @@
+{
+ "title": "Japan's $550 Billion Promise",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Japan's investment pledge to the US",
+    "value": 550,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "B",
+    "tag": "about 1/4 decided",
+    "sub": "日本が米国に約束した投資・融資の枠(約87兆円)",
+    "src": "Source: US–Japan deal (2025); NRI (Oct 2026)",
+    "art": "bank",
+    "num_at": 1,
+    "tag_at": 3
+   },
+   "beats": [
+    {
+     "en": "In 2025, Japan made a very big promise to the United States.",
+     "jp": "2025年、日本はアメリカにとても大きな約束をしました。",
+     "hl": [
+      "very big promise",
+      "大きな約束"
+     ]
+    },
+    {
+     "en": "It promised 550 billion dollars of investment in America.",
+     "jp": "アメリカに5,500億ドルを投資する、という約束です。",
+     "hl": [
+      "550 billion dollars",
+      "5,500億ドル"
+     ]
+    },
+    {
+     "en": "That is about 87 trillion yen.",
+     "jp": "日本円で約87兆円です。",
+     "hl": [
+      "87 trillion yen",
+      "87兆円"
+     ]
+    },
+    {
+     "en": "So far, only about a quarter has been turned into real projects.",
+     "jp": "これまでに具体的な案件になったのは、約4分の1だけです。",
+     "hl": [
+      "about a quarter",
+      "約4分の1"
+     ]
+    },
+    {
+     "en": "Today: where the money goes, who profits, and what it means for Japan.",
+     "jp": "今日は、お金の行き先、誰が得をするか、日本への意味を見ます。",
+     "hl": [
+      "who profits",
+      "誰が得をするか"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deal",
+   "chapter": "WHY A PROMISE?",
+   "vis": {
+    "type": "flow",
+    "title": "How the promise was born",
+    "title_jp": "約束が生まれた流れ",
+    "items": [
+     {
+      "title": "US raises tariffs",
+      "jp": "米国が関税を上げる",
+      "color": "navy"
+     },
+     {
+      "title": "Japan negotiates",
+      "jp": "日本が交渉",
+      "color": "navy"
+     },
+     {
+      "title": "Lower tariffs",
+      "jp": "関税を下げる",
+      "color": "green"
+     },
+     {
+      "title": "$550B for the US",
+      "jp": "対米投資5,500億ドル",
+      "color": "red"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why did Japan make this promise?",
+     "jp": "なぜ日本は、この約束をしたのでしょう?",
+     "hl": [
+      "this promise",
+      "この約束"
+     ]
+    },
+    {
+     "en": "In 2025, the US put higher tariffs on goods from many countries.",
+     "jp": "2025年、アメリカは多くの国からの輸入品に高い関税をかけました。",
+     "hl": [
+      "higher tariffs",
+      "高い関税"
+     ]
+    },
+    {
+     "en": "Japan negotiated hard, because tariffs hurt exports like cars.",
+     "jp": "車などの輸出に響くため、日本は粘り強く交渉しました。",
+     "hl": [
+      "negotiated hard",
+      "粘り強く交渉"
+     ]
+    },
+    {
+     "en": "The US agreed to lower tariffs on Japanese goods.",
+     "jp": "アメリカは、日本製品への関税を下げることに合意しました。",
+     "hl": [
+      "lower tariffs",
+      "関税を下げる"
+     ]
+    },
+    {
+     "en": "In return, Japan pledged 550 billion dollars for projects in America.",
+     "jp": "その見返りに、日本はアメリカでの事業に5,500億ドルを約束しました。",
+     "hl": [
+      "In return",
+      "見返りに"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "map",
+   "chapter": "WHERE THE MONEY GOES",
+   "vis": {
+    "type": "map",
+    "title": "Projects picked so far",
+    "title_jp": "これまでに決まった主な案件",
+    "markers": [
+     {
+      "label": "Ohio",
+      "jp": "ガス発電",
+      "lat": 39.5,
+      "lon": -83,
+      "color": "navy",
+      "dx": -250,
+      "dy": -80
+     },
+     {
+      "label": "Texas",
+      "jp": "原油輸出・ガス発電",
+      "lat": 29,
+      "lon": -97,
+      "color": "navy",
+      "dx": -360,
+      "dy": 50
+     },
+     {
+      "label": "Tennessee",
+      "jp": "小型原子炉",
+      "lat": 35.8,
+      "lon": -86,
+      "color": "amber",
+      "dx": -330,
+      "dy": -10
+     },
+     {
+      "label": "Pennsylvania",
+      "jp": "ガス発電",
+      "lat": 41,
+      "lon": -77.5,
+      "color": "amber",
+      "dx": 20,
+      "dy": -110
+     },
+     {
+      "label": "New York",
+      "jp": "半導体工場",
+      "lat": 43,
+      "lon": -73.8,
+      "color": "red",
+      "dx": 30,
+      "dy": 0
+     },
+     {
+      "label": "Japan",
+      "jp": "日本",
+      "lat": 36,
+      "lon": 139.7,
+      "color": "red",
+      "dx": -60,
+      "dy": -40
+     }
+    ],
+    "arcs": [
+     [
+      5,
+      4
+     ]
+    ],
+    "at": [
+     1,
+     1,
+     2,
+     2,
+     3,
+     0
+    ],
+    "arc_at": [
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "So where is the money going?",
+     "jp": "では、お金はどこへ行くのでしょう?",
+     "hl": [
+      "going",
+      "行く"
+     ]
+    },
+    {
+     "en": "The first projects were energy: gas power in Ohio and oil exports in Texas.",
+     "jp": "最初の案件はエネルギー。オハイオのガス発電と、テキサスの原油輸出です。",
+     "hl": [
+      "energy",
+      "エネルギー"
+     ]
+    },
+    {
+     "en": "Next came small nuclear reactors and more gas power plants.",
+     "jp": "次は、小型原子炉と、さらなるガス発電所でした。",
+     "hl": [
+      "small nuclear reactors",
+      "小型原子炉"
+     ]
+    },
+    {
+     "en": "The latest is chip factories in New York state.",
+     "jp": "最新の案件は、ニューヨーク州の半導体工場です。",
+     "hl": [
+      "chip factories",
+      "半導体工場"
+     ]
+    },
+    {
+     "en": "Most of it is about power and chips, two things AI needs.",
+     "jp": "大半は電力と半導体。どちらもAIに必要なものです。",
+     "hl": [
+      "power and chips",
+      "電力と半導体"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "batches",
+   "chapter": "THREE ROUNDS",
+   "vis": {
+    "type": "bars",
+    "title": "Projects announced (US$ billion)",
+    "title_jp": "発表された案件の規模(10億ドル)",
+    "items": [
+     {
+      "label": "Round 1 (Feb)",
+      "value": 36,
+      "display": "$36B",
+      "color": "navy"
+     },
+     {
+      "label": "Round 2 (Mar)",
+      "value": 73,
+      "display": "$73B",
+      "color": "navy"
+     },
+     {
+      "label": "Round 3 (Oct)",
+      "value": 21,
+      "display": "up to $21B",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ],
+    "note": "Source: NRI; JETRO; Benzinga (2026). Round 3 = maximum amount."
+   },
+   "beats": [
+    {
+     "en": "The projects came in three rounds this year.",
+     "jp": "今年、案件は3回に分けて発表されました。",
+     "hl": [
+      "three rounds",
+      "3回"
+     ]
+    },
+    {
+     "en": "In February, round one was worth about 36 billion dollars.",
+     "jp": "2月の第1弾は、約360億ドルでした。",
+     "hl": [
+      "round one",
+      "第1弾"
+     ]
+    },
+    {
+     "en": "In March, round two was about 73 billion, the biggest so far.",
+     "jp": "3月の第2弾は約730億ドルで、これまでで最大です。",
+     "hl": [
+      "the biggest so far",
+      "これまでで最大"
+     ]
+    },
+    {
+     "en": "In October, round three was chip factories worth up to 21 billion.",
+     "jp": "10月の第3弾は、最大210億ドルの半導体工場です。",
+     "hl": [
+      "up to 21 billion",
+      "最大210億ドル"
+     ]
+    },
+    {
+     "en": "Round two includes up to 40 billion for small nuclear reactors.",
+     "jp": "第2弾には、小型原子炉向けの最大400億ドルが含まれます。",
+     "hl": [
+      "small nuclear reactors",
+      "小型原子炉"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "chapter": "HOW FAR ALONG?",
+   "vis": {
+    "type": "meter",
+    "title": "How much of the $550B is decided?",
+    "title_jp": "5,500億ドルのうち、決まったのは?",
+    "total": 550,
+    "total_label": "$550B pledge",
+    "items": [
+     {
+      "label": "Round 1",
+      "jp": "第1弾",
+      "value": 36,
+      "display": "$36B",
+      "color": "navy"
+     },
+     {
+      "label": "Round 2",
+      "jp": "第2弾",
+      "value": 73,
+      "display": "$73B",
+      "color": "amber"
+     },
+     {
+      "label": "Round 3",
+      "jp": "第3弾",
+      "value": 21,
+      "display": "$21B",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     1,
+     1
+    ],
+    "count": "24%",
+    "count_sub": "これまでに決まった割合",
+    "count_at": 2,
+    "note": "Source: NRI (Oct 2026). Round 3 at its maximum amount."
+   },
+   "beats": [
+    {
+     "en": "Let's add it up.",
+     "jp": "合計してみましょう。",
+     "hl": [
+      "add it up",
+      "合計"
+     ]
+    },
+    {
+     "en": "The three rounds come to about 130 billion dollars.",
+     "jp": "3回分で、合計約1,300億ドルです。",
+     "hl": [
+      "130 billion dollars",
+      "1,300億ドル"
+     ]
+    },
+    {
+     "en": "That is a little under a quarter of the promise.",
+     "jp": "約束の4分の1弱です。",
+     "hl": [
+      "a little under a quarter",
+      "4分の1弱"
+     ]
+    },
+    {
+     "en": "More than 400 billion dollars still has no project.",
+     "jp": "4,000億ドル以上は、まだ案件が決まっていません。",
+     "hl": [
+      "no project",
+      "案件が決まっていません"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "chapter": "WHO PAYS?",
+   "vis": {
+    "type": "flow",
+    "title": "How the money moves",
+    "title_jp": "お金の流れ",
+    "items": [
+     {
+      "title": "JBIC & NEXI",
+      "jp": "国際協力銀行・日本貿易保険",
+      "color": "navy"
+     },
+     {
+      "title": "Loans & guarantees",
+      "jp": "融資と保証",
+      "color": "navy"
+     },
+     {
+      "title": "US projects",
+      "jp": "米国の事業",
+      "color": "amber"
+     },
+     {
+      "title": "Profits shared",
+      "jp": "利益を分ける",
+      "color": "red"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Who actually pays?",
+     "jp": "実際に、誰がお金を出すのでしょう?",
+     "hl": [
+      "actually pays",
+      "お金を出す"
+     ]
+    },
+    {
+     "en": "The money comes through Japan's state-backed lenders, like JBIC.",
+     "jp": "お金は、国際協力銀行(JBIC)など、国の後ろ盾がある金融機関を通ります。",
+     "hl": [
+      "state-backed lenders",
+      "国の後ろ盾がある金融機関"
+     ]
+    },
+    {
+     "en": "They give loans, or guarantee loans from private banks.",
+     "jp": "融資をしたり、民間銀行の融資を保証したりします。",
+     "hl": [
+      "guarantee loans",
+      "融資を保証"
+     ]
+    },
+    {
+     "en": "The money builds projects in the US.",
+     "jp": "そのお金で、アメリカに事業をつくります。",
+     "hl": [
+      "builds projects",
+      "事業をつくります"
+     ]
+    },
+    {
+     "en": "The profits are then shared between the two countries.",
+     "jp": "そして、利益を2つの国で分けます。",
+     "hl": [
+      "shared",
+      "分けます"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "split",
+   "chapter": "WHO PROFITS?",
+   "vis": {
+    "type": "versus",
+    "title": "How profits are split",
+    "title_jp": "利益の分け方",
+    "left": {
+     "title": "Until costs are repaid",
+     "jp": "投資を回収するまで",
+     "value": "50 : 50",
+     "color": "navy"
+    },
+    "right": {
+     "title": "After that",
+     "jp": "回収したあと",
+     "value": "US 90%",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Here is the part people argue about.",
+     "jp": "ここが、議論になっている部分です。",
+     "hl": [
+      "argue about",
+      "議論になっている"
+     ]
+    },
+    {
+     "en": "Until the investment is paid back, profits are split 50 to 50.",
+     "jp": "投資が回収されるまで、利益は半分ずつです。",
+     "hl": [
+      "paid back",
+      "回収される"
+     ]
+    },
+    {
+     "en": "After that, the US takes 90%, and Japan gets 10%.",
+     "jp": "回収したあとは、アメリカが90%、日本は10%です。",
+     "hl": [
+      "90%",
+      "90%"
+     ]
+    },
+    {
+     "en": "And the US side chooses the projects, with the President making the final call.",
+     "jp": "案件を選ぶのはアメリカ側で、最終的に決めるのは大統領です。",
+     "hl": [
+      "final call",
+      "最終的に決める"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chips",
+   "chapter": "THE LATEST DEAL",
+   "vis": {
+    "type": "cards",
+    "title": "New York chip factories",
+    "title_jp": "ニューヨーク州の半導体工場(第3弾)",
+    "items": [
+     {
+      "title": "Project size",
+      "jp": "事業の規模",
+      "value": "$21B",
+      "note": "maximum, two factories",
+      "color": "red"
+     },
+     {
+      "title": "First loans",
+      "jp": "最初の融資",
+      "value": "$412M",
+      "note": "announced Dec 2026",
+      "color": "navy"
+     },
+     {
+      "title": "JBIC",
+      "jp": "国際協力銀行",
+      "value": "1/3",
+      "note": "of the first loans",
+      "color": "navy"
+     },
+     {
+      "title": "US banks",
+      "jp": "JPモルガン・バンカメ",
+      "value": "2/3",
+      "note": "guaranteed by NEXI",
+      "color": "green"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "This month, the chip project took a new step.",
+     "jp": "今月、半導体の案件が一歩進みました。",
+     "hl": [
+      "new step",
+      "一歩進みました"
+     ]
+    },
+    {
+     "en": "The factories will be run by GlobalFoundries and could cost up to 21 billion dollars.",
+     "jp": "工場はグローバルファウンドリーズが運営し、最大210億ドルかかる見込みです。",
+     "hl": [
+      "run by",
+      "運営"
+     ]
+    },
+    {
+     "en": "The first loans total 412 million dollars.",
+     "jp": "最初の融資は、合計4億1,200万ドルです。",
+     "hl": [
+      "first loans",
+      "最初の融資"
+     ]
+    },
+    {
+     "en": "JBIC lends one third of that.",
+     "jp": "そのうち3分の1を、国際協力銀行が貸します。",
+     "hl": [
+      "one third",
+      "3分の1"
+     ]
+    },
+    {
+     "en": "JPMorgan and Bank of America lend the rest, with a Japanese guarantee.",
+     "jp": "残りはJPモルガンとバンク・オブ・アメリカが、日本の保証つきで貸します。",
+     "hl": [
+      "Japanese guarantee",
+      "日本の保証"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "cards",
+    "title": "What it means for Japanese business",
+    "title_jp": "日本のビジネスへの意味",
+    "items": [
+     {
+      "title": "Orders",
+      "jp": "日本企業の受注",
+      "value": "Hitachi",
+      "note": "GE Vernova Hitachi reactors",
+      "color": "green"
+     },
+     {
+      "title": "Chip tools",
+      "jp": "製造装置・顧客",
+      "value": "TEL",
+      "note": "Tokyo Electron; Renesas as buyer",
+      "color": "navy"
+     },
+     {
+      "title": "Banks",
+      "jp": "銀行の融資",
+      "value": "Megabanks",
+      "note": "lending with JBIC",
+      "color": "navy"
+     },
+     {
+      "title": "Risk",
+      "jp": "国のお金のリスク",
+      "value": "Public",
+      "note": "money via JBIC and NEXI",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for business in Japan?",
+     "jp": "日本のビジネスには、どんな意味があるでしょう?",
+     "hl": [
+      "business in Japan",
+      "日本のビジネス"
+     ]
+    },
+    {
+     "en": "Some Japanese firms win work, like Hitachi in the reactor project.",
+     "jp": "原子炉の案件の日立のように、仕事を得る日本企業もあります。",
+     "hl": [
+      "win work",
+      "仕事を得る"
+     ]
+    },
+    {
+     "en": "In New York, Tokyo Electron supplies tools, and Renesas plans to buy chips.",
+     "jp": "ニューヨークでは東京エレクトロンが装置を納め、ルネサスが半導体を買う予定です。",
+     "hl": [
+      "supplies tools",
+      "装置を納め"
+     ]
+    },
+    {
+     "en": "Japan's big banks also lend to these projects.",
+     "jp": "日本の大手銀行も、これらの事業にお金を貸しています。",
+     "hl": [
+      "big banks",
+      "大手銀行"
+     ]
+    },
+    {
+     "en": "But much of the risk sits with public lenders, so taxpayers are involved too.",
+     "jp": "でもリスクの多くは公的な金融機関が負うので、納税者も関係します。",
+     "hl": [
+      "taxpayers",
+      "納税者"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quote",
+   "chapter": "THE OTHER VIEW",
+   "vis": {
+    "type": "quote",
+    "text": "Japan pays, the US decides, and US companies lead.",
+    "jp": "「日本がお金を出し、米国が決め、米国企業が主導する」",
+    "by": "Takahide Kiuchi, Nomura Research Institute (summary, translated)"
+   },
+   "beats": [
+    {
+     "en": "Not everyone thinks this is a good deal for Japan.",
+     "jp": "これが日本に良い取引だと、誰もが思っているわけではありません。",
+     "hl": [
+      "good deal",
+      "良い取引"
+     ]
+    },
+    {
+     "en": "One economist at Nomura Research Institute calls it unequal.",
+     "jp": "野村総合研究所のあるエコノミストは、不平等だと言います。",
+     "hl": [
+      "unequal",
+      "不平等"
+     ]
+    },
+    {
+     "en": "He says Japan pays, but the US decides.",
+     "jp": "日本がお金を出すのに、決めるのはアメリカだ、という指摘です。",
+     "hl": [
+      "the US decides",
+      "決めるのはアメリカ"
+     ]
+    },
+    {
+     "en": "He also says the benefits for Japan are unclear.",
+     "jp": "日本にとってのメリットははっきりしない、とも言います。",
+     "hl": [
+      "unclear",
+      "はっきりしない"
+     ]
+    },
+    {
+     "en": "And one Texas project already faced a legal problem in a US court.",
+     "jp": "テキサスの案件の1つは、すでにアメリカの裁判で問題を抱えました。",
+     "hl": [
+      "legal problem",
+      "問題"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "views",
+   "chapter": "TWO VIEWS",
+   "vis": {
+    "type": "versus",
+    "title": "Two ways to see it",
+    "title_jp": "2つの見方",
+    "left": {
+     "title": "Partner view",
+     "jp": "同盟を強める投資",
+     "value": "Security",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Critical view",
+     "jp": "一方的な負担",
+     "value": "Burden",
+     "color": "red"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "The partner view: it builds supply chains with an ally and protects Japan's exports.",
+     "jp": "前向きな見方:同盟国と供給網をつくり、日本の輸出を守る投資だ。",
+     "hl": [
+      "supply chains",
+      "供給網"
+     ]
+    },
+    {
+     "en": "The critical view: Japan takes the risk, but gets a small share of the profits.",
+     "jp": "批判的な見方:日本がリスクを負うのに、利益の取り分は小さい。",
+     "hl": [
+      "takes the risk",
+      "リスクを負う"
+     ]
+    },
+    {
+     "en": "Both sides agree on one thing: the next projects matter.",
+     "jp": "両者が一致するのは、次の案件が大事だという点です。",
+     "hl": [
+      "next projects",
+      "次の案件"
+     ]
+    },
+    {
+     "en": "Watch which projects come next, and how many involve Japanese companies.",
+     "jp": "次にどの案件が来るか、日本企業がいくつ関わるかに注目です。",
+     "hl": [
+      "Japanese companies",
+      "日本企業"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "follow through on",
+      "jp": "(約束を)やり遂げる",
+      "key": "follow through",
+      "ex": "We need to follow through on our promise to the client.",
+      "ex_jp": "お客様との約束は、最後まで果たす必要があります。"
+     },
+     {
+      "en": "foot the bill",
+      "jp": "費用を負担する",
+      "key": "foot the bill",
+      "ex": "Who will foot the bill for the new system?",
+      "ex_jp": "新しいシステムの費用は、誰が負担するのですか?"
+     },
+     {
+      "en": "get the ball rolling",
+      "jp": "(物事を)動き出させる",
+      "key": "get the ball rolling",
+      "ex": "Let's get the ball rolling on the US project this month.",
+      "ex_jp": "今月、米国のプロジェクトを動き出させましょう。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1
+    },
+    {
+     "en": "follow through on.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "follow through on",
+      ""
+     ],
+     "step": "say",
+     "ph": 0
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5
+    },
+    {
+     "en": "We need to follow through on our promise to the client.",
+     "jp": "お客様との約束は、最後まで果たす必要があります。",
+     "hl": [
+      "follow through",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0
+    },
+    {
+     "en": "We need to follow through on our promise to the client.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "follow through",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0
+    },
+    {
+     "en": "foot the bill.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "foot the bill",
+      ""
+     ],
+     "step": "say",
+     "ph": 1
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5
+    },
+    {
+     "en": "Who will foot the bill for the new system?",
+     "jp": "新しいシステムの費用は、誰が負担するのですか?",
+     "hl": [
+      "foot the bill",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1
+    },
+    {
+     "en": "Who will foot the bill for the new system?",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "foot the bill",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0
+    },
+    {
+     "en": "get the ball rolling.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "get the ball rolling",
+      ""
+     ],
+     "step": "say",
+     "ph": 2
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5
+    },
+    {
+     "en": "Let's get the ball rolling on the US project this month.",
+     "jp": "今月、米国のプロジェクトを動き出させましょう。",
+     "hl": [
+      "get the ball rolling",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2
+    },
+    {
+     "en": "Let's get the ball rolling on the US project this month.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "get the ball rolling",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "follow through on",
+     "foot the bill",
+     "get the ball rolling"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "title": "Japan's $550 Billion Promise|対米投資87兆円、決まったのは4分の1。利益の9割は米国?【英語で学ぶ世界経済】",
+  "summary": "日本は2025年の日米合意で、関税を下げてもらう代わりに、アメリカへ5,500億ドル(約87兆円)の投資を約束しました。2026年2月の第1弾(約360億ドル:オハイオ州のガス発電、テキサス州の原油輸出設備など)、3月の第2弾(約730億ドル:GEベルノバ日立の小型原子炉 最大400億ドル、ペンシルベニア州・テキサス州のガス発電)、10月の第3弾(ニューヨーク州の半導体工場 最大210億ドル)で、決まった案件は約1,300億ドル、約束の4分の1弱です(野村総合研究所)。利益は投資回収までは日米で半分ずつ、回収後は米国が90%。12月には、この半導体工場の最初の融資4億1,200万ドルのうち3分の1を国際協力銀行が、残りをJPモルガンとバンク・オブ・アメリカが日本貿易保険の保証つきで出すと伝えられました(ロイター)。日本企業の受注、公的資金のリスク、「日本が払い米国が決める」という批判まで、英語ナレーションと英日字幕で解説します。",
+  "phrases": [
+   [
+    "follow through on",
+    "(約束を)やり遂げる"
+   ],
+   [
+    "foot the bill",
+    "費用を負担する"
+   ],
+   [
+    "get the ball rolling",
+    "(物事を)動き出させる"
+   ]
+  ],
+  "sources": [
+   [
+    "Reuters via Investing.com (2026-12-18): JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+    "https://www.investing.com/news/economy-news/jpmorgan-bofa-to-help-finance-21-billion-japanbacked-us-chip-project-5094279"
+   ],
+   [
+    "NRI 木内登英 (2026-10-15): 対米投資第3弾はニューヨーク州の半導体工場建設",
+    "https://www.nri.com/jp/media/column/kiuchi/20261015_3.html"
+   ],
+   [
+    "NRI 木内登英 (2026-02-18): 対米投資計画の第1号案件が決定",
+    "https://www.nri.com/jp/media/column/kiuchi/20260218_2.html"
+   ],
+   [
+    "JETRO ビジネス短信 (2026-03-23): 日米合意に基づく第2陣の投資プロジェクトを発表",
+    "https://www.jetro.go.jp/biznews/2026/03/ab62054548af3a25.html"
+   ],
+   [
+    "Benzinga via Finviz (2026-02-18): Trump unveils $36 billion in new projects",
+    "https://finviz.com/news/313805/trump-unveils-36-billion-in-new-projects-as-takaichi-lauds-mutual-benefit-economic-security-in-550-billion-us-japan-trade-launch"
+   ],
+   [
+    "Investing.com via Yahoo Finance (2026-09-04): Japan, U.S. advance $550 billion investment pact",
+    "https://finance.yahoo.com/technology/ai/articles/japan-u-advance-550-billion-040214374.html"
+   ]
+  ],
+  "tags": [
+   "対米投資",
+   "5500億ドル",
+   "日米関税合意",
+   "国際協力銀行",
+   "JBIC",
+   "半導体",
+   "小型原子炉",
+   "日米関係",
+   "経済ニュース",
+   "ビジネス英語",
+   "英語学習",
+   "英語リスニング",
+   "Japan US investment",
+   "tariffs"
+  ],
+  "thumb": "studio/thumb/us-investment.jpg",
+  "short": {
+   "file": "short.mp4",
+   "title": "「費用を負担する」は英語で? 対米投資87兆円 #ビジネス英語 #shorts",
+   "ig_caption": "「新しいシステムの費用は、誰が負担するの?」、英語で何と言う?\n\n✅ foot the bill\n費用を負担する\n\n例文:Who will foot the bill for the new system?\n(新しいシステムの費用は、誰が負担するのですか?)\n\n日本は米国に5,500億ドル(約87兆円)の投資を約束。日本の公的な金融機関が融資や保証で支えますが、投資の回収後は利益の90%が米国に入ります。\n📌 保存して、次の会議前に見返そう\n▼ くわしい解説はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #対米投資 #日米関係 #経済ニュース #英日字幕"
+  },
+  "carousel_caption": "日本がアメリカに約束した5,500億ドル(約87兆円)の投資。これまでに決まった案件は3回分・約1,300億ドルで、4分の1弱です。利益は投資の回収までは半分ずつ、回収後は米国が90%。12月には、NY州の半導体工場にJPモルガンとバンカメが日本の保証つきで融資することになりました。\n\nこのニュースから、会議で使える英語を3つ。\n\n1️⃣ follow through on\n(約束を)やり遂げる\n\n2️⃣ foot the bill\n費用を負担する\n\n3️⃣ get the ball rolling\n(物事を)動き出させる\n\n📌 保存して、次の会議の前に見返そう\n▼ 英語ナレーションの解説動画はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #対米投資 #日米関係 #経済ニュース #英語フレーズ"
+ },
+ "carousel": {
+  "cover": "対米投資<br><span style='color:#DE4A28'>87兆円</span>の行方",
+  "num": "$550B",
+  "numSub": "日本が米国に約束した投資(決まったのは約4分の1)",
+  "src": "Source: US–Japan deal (2025); NRI (Oct 2026)",
+  "phrases": [
+   {
+    "en": "follow through on",
+    "jp": "(約束を)やり遂げる",
+    "key": "follow through",
+    "ex": "We need to follow through on our promise to the client.",
+    "ex_jp": "お客様との約束は、最後まで果たす必要があります。"
+   },
+   {
+    "en": "foot the bill",
+    "jp": "費用を負担する",
+    "key": "foot the bill",
+    "ex": "Who will foot the bill for the new system?",
+    "ex_jp": "新しいシステムの費用は、誰が負担するのですか?"
+   },
+   {
+    "en": "get the ball rolling",
+    "jp": "(物事を)動き出させる",
+    "key": "get the ball rolling",
+    "ex": "Let's get the ball rolling on the US project this month.",
+    "ex_jp": "今月、米国のプロジェクトを動き出させましょう。"
+   }
+  ]
+ }
+}

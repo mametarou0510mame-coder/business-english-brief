@@ -1636,3 +1636,31 @@ SCENES.share = (root, v) => {
     cnt.textContent = `${Math.round(lit)}${v.unit || ""}`;
   } };
 };
+
+// meter: one long bar = a whole (e.g. a pledge); colored segments fill in on their beats, the rest stays grey.
+// v: {title, title_jp, total, total_label, items[{label, jp, value, display, color}], at[], count_at, count, count_sub, note}
+SCENES.meter = (root, v) => {
+  const svg = stageSvg(root);
+  const head = header(root, v);
+  const X0 = 260, W = 1400, Y = 330, H = 110, T = v.total || 100;
+  E.el("rect", { x: X0, y: Y, width: W, height: H, rx: 18, fill: "#E4E0D8" }, svg);
+  const tot = div(root, `left:${X0 + W - 400}px;width:400px;top:${Y - 62}px;text-align:right;font:800 34px Inter;color:#606068`, v.total_label || "");
+  let acc = 0;
+  const segs = v.items.map((it, i) => {
+    const col = C[it.color] || it.color || C.navy, x = X0 + W * acc / T, w = W * it.value / T; acc += it.value;
+    const r = E.el("rect", { x, y: Y, height: H, width: 0, fill: col }, svg);
+    const row = div(root, `left:${X0}px;top:${Y + H + 50 + i * 74}px;width:860px;display:flex;align-items:center;gap:18px;font:800 34px Inter`,
+      `<span style="width:30px;height:30px;border-radius:8px;background:${col};flex:none"></span><span>${it.label}</span><span class="jpS" style="font-size:26px">${it.jp || ""}</span><span style="margin-left:auto;color:${col};font-weight:900">${it.display || ""}</span>`);
+    return { r, w, row };
+  });
+  const cnt = v.count ? div(root, `left:1200px;width:460px;top:${Y + H + 50}px;text-align:center`, `<div style="font:900 130px Inter;color:#DE4A28;line-height:1">${v.count}</div><div class="jpS" style="font-size:28px;margin-top:10px">${v.count_sub || ""}</div>`) : null;
+  const note = v.note ? div(root, "left:0;right:0;top:840px;text-align:center", v.note, "src") : null;
+  return { update(ts, { cues }) {
+    if (head) head.style.opacity = E.ease(ts / 0.4);
+    tot.style.opacity = E.ease((ts - 0.3) / 0.4);
+    segs.forEach((s, i) => { const t = showAt(v, i, cues, Math.min(i, cues.length - 1)), p = E.easeIO((ts - t - 0.1) / 0.8);
+      s.r.setAttribute("width", Math.max(0, s.w * p)); s.row.style.opacity = E.ease((ts - t) / 0.4); });
+    if (cnt) { const t = cues[Math.min(v.count_at !== undefined ? v.count_at : segs.length, cues.length - 1)]; pop(cnt, (ts - t - 0.1) / 0.45); }
+    if (note) note.style.opacity = E.ease((ts - 1.5) / 0.5);
+  } };
+};
