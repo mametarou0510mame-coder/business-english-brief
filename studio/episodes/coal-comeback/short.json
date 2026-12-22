@@ -1,0 +1,117 @@
+{
+ "title": "Coal Makes a Comeback (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'><b>一時しのぎ</b>、英語で?</div><div class='e'>stopgap</div>"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "World coal use in 2026",
+    "value": 8.9,
+    "decimals": 1,
+    "suffix": "Bt",
+    "tag": "record high",
+    "sub": "2026年の世界の石炭消費量(約89億トン)",
+    "src": "Source: IEA, Coal 2026 (Dec 2026)",
+    "art": "coal",
+    "num_at": 0,
+    "tag_at": 1
+   },
+   "beats": [
+    {
+     "en": "In 2026, the world burns a record 8.9 billion tonnes of coal.",
+     "jp": "2026年、世界の石炭消費は過去最高の約89億トン。",
+     "hl": [
+      "8.9 billion tonnes",
+      "89億トン"
+     ]
+    },
+    {
+     "en": "Expensive LNG pushed Japan, Korea and Germany back to coal.",
+     "jp": "LNG高で、日本・韓国・ドイツも石炭に戻りました。",
+     "hl": [
+      "back to coal",
+      "石炭に戻り"
+     ]
+    },
+    {
+     "en": "But is it a comeback, or just a stopgap?",
+     "jp": "でもこれは復活? それとも一時しのぎ?",
+     "hl": [
+      "stopgap",
+      "一時しのぎ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "views",
+   "chapter": "",
+   "vis": {
+    "type": "versus",
+    "title": "Is coal really back?",
+    "title_jp": "石炭は本当に復活?",
+    "left": {
+     "title": "Here to stay",
+     "jp": "しばらく続く",
+     "value": "Backup",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Just a bump",
+     "jp": "一時的な山",
+     "value": "Stopgap",
+     "color": "red"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "The IEA expects a slow decline once LNG prices normalize.",
+     "jp": "IEAは、LNG価格が戻ればゆっくり減ると見ています。",
+     "hl": [
+      "slow decline",
+      "ゆっくり減る"
+     ]
+    },
+    {
+     "en": "At work: This is only a stopgap until the new system is ready.",
+     "jp": "仕事なら「新システムができるまでの一時しのぎです」。",
+     "hl": [
+      "stopgap",
+      "一時しのぎ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "Coal makes a comeback.",
+    "jp": "石炭の消費が過去最高",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Why did coal come back? Watch the full video.",
+     "jp": "なぜ石炭が戻った? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}

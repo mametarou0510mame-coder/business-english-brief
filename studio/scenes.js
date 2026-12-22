@@ -515,6 +515,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "sneaker") extra = sneakerArt(svg, 1420, 520, v.art_label);
   if (v.art === "screen") extra = screenArt(svg, 1420, 520, v.art_label);
   if (v.art === "payslip") extra = payslipArt(svg, 1420, 540, v.art_label);
+  if (v.art === "coal") extra = coalArt(svg, 1400, 560);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1664,3 +1665,51 @@ SCENES.meter = (root, v) => {
     if (note) note.style.opacity = E.ease((ts - 1.5) / 0.5);
   } };
 };
+
+// ---------------------------------------------------------------- added 2026-12-22 (coal-comeback): coalArt
+// coalArt: a coal power plant (chimney with smoke) beside a growing coal pile; an LNG tank on the left gets a red "LNG ↑" price tag.
+function coalArt(svg, ox, oy) {
+  const g = E.el("g", {}, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 190, rx: 400, ry: 40, fill: "#000", opacity: .07 }, g);
+  // LNG tank (left)
+  const tank = E.el("g", {}, g);
+  E.el("rect", { x: ox - 345, y: oy + 60, width: 16, height: 120, fill: "#96A0B2" }, tank);
+  E.el("rect", { x: ox - 211, y: oy + 60, width: 16, height: 120, fill: "#96A0B2" }, tank);
+  E.el("circle", { cx: ox - 270, cy: oy + 40, r: 95, fill: "#E8EBF0", stroke: "#1A365D", "stroke-width": 7 }, tank);
+  E.el("text", { x: ox - 270, y: oy + 54, "text-anchor": "middle", "font-size": 40, "font-weight": 900, fill: "#1A365D", "font-family": "Inter" }, tank).textContent = "LNG";
+  const tag = E.el("g", { opacity: 0 }, g);
+  E.el("rect", { x: -78, y: -32, width: 156, height: 64, rx: 32, fill: "#DE4A28" }, tag);
+  E.el("text", { x: 0, y: 14, "text-anchor": "middle", "font-size": 36, "font-weight": 900, fill: "#fff", "font-family": "Inter" }, tag).textContent = "PRICE ↑";
+  // power plant (right)
+  const f = E.el("g", {}, g);
+  E.el("rect", { x: ox + 20, y: oy - 20, width: 330, height: 200, fill: "#D6DAE2", stroke: "#1A365D", "stroke-width": 7 }, f);
+  E.el("rect", { x: ox + 250, y: oy - 300, width: 56, height: 280, fill: "#BAC2D0", stroke: "#1A365D", "stroke-width": 7 }, f);
+  E.el("rect", { x: ox + 250, y: oy - 260, width: 56, height: 22, fill: "#DE4A28" }, f);
+  E.el("rect", { x: ox + 250, y: oy - 200, width: 56, height: 22, fill: "#DE4A28" }, f);
+  const wins = [];
+  for (let k = 0; k < 3; k++) wins.push(E.el("rect", { x: ox + 50 + k * 64, y: oy + 30, width: 44, height: 44, rx: 6, fill: "#7C8496" }, f));
+  // lightning bolt sign
+  const bolt = E.el("polygon", { points: `${ox + 120},${oy + 95} ${ox + 92},${oy + 150} ${ox + 116},${oy + 150} ${ox + 100},${oy + 190} ${ox + 150},${oy + 128} ${ox + 124},${oy + 128} ${ox + 140},${oy + 95}`, fill: "#FFAA3C", stroke: "#1A365D", "stroke-width": 4, "stroke-linejoin": "round" }, f);
+  const puffs = [];
+  for (let k = 0; k < 4; k++) puffs.push({ c: E.el("circle", { cx: ox + 278, cy: oy - 320, r: 22, fill: "#9AA0AA" }, g), k });
+  // coal pile (front, between tank and plant): lumps appear one by one
+  const lumps = [];
+  const rows = [7, 6, 5, 4, 3, 2];
+  let idx = 0;
+  rows.forEach((n, r) => { for (let c = 0; c < n; c++) {
+    const x = ox - 120 + (c - (n - 1) / 2) * 44 + (hash(idx) - .5) * 8, y = oy + 160 - r * 34;
+    const pts = [0, 1, 2, 3, 4, 5].map(k => { const a = k / 6 * Math.PI * 2, rr = 24 + hash(idx * 7 + k) * 8; return [x + Math.cos(a) * rr, y + Math.sin(a) * rr * .8]; });
+    lumps.push(E.el("polygon", { points: P(pts), fill: hash(idx * 3) > .5 ? "#2A2A2E" : "#3C3C42", stroke: "#1C1C1E", "stroke-width": 3, opacity: 0 }, g)); idx++; } });
+  const lab = E.el("text", { x: ox - 120, y: oy - 70, "text-anchor": "middle", "font-size": 40, "font-weight": 900, fill: "#1C1C1E", "font-family": "Inter", opacity: 0 }, g);
+  lab.textContent = "COAL";
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    lumps.forEach((l, k) => l.setAttribute("opacity", E.ease((ts - 0.5 - k * 0.07) / 0.25)));
+    lab.setAttribute("opacity", E.ease((ts - 2.4) / 0.4));
+    const t = E.back((ts - 1.2) / 0.5); tag.setAttribute("opacity", E.clamp(t * 2)); tag.setAttribute("transform", `translate(${ox - 270},${oy - 105}) scale(${0.6 + 0.4 * E.clamp(t)})`);
+    const p = E.easeIO((ts - 1.0) / 2.0);
+    wins.forEach((w, k) => w.setAttribute("fill", p > (k + 1) / 4 ? "#FFAA3C" : "#7C8496"));
+    bolt.setAttribute("opacity", 0.4 + 0.6 * p);
+    puffs.forEach(q => { const u = ((ts * 0.45 + q.k / 4) % 1); q.c.setAttribute("cy", oy - 320 - u * 140); q.c.setAttribute("cx", ox + 278 + u * 60); q.c.setAttribute("r", 18 + u * 26); q.c.setAttribute("opacity", (1 - u) * 0.75 * E.ease((ts - 0.3) / 0.5)); });
+  } };
+}
