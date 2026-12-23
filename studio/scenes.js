@@ -516,6 +516,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "screen") extra = screenArt(svg, 1420, 520, v.art_label);
   if (v.art === "payslip") extra = payslipArt(svg, 1420, 540, v.art_label);
   if (v.art === "coal") extra = coalArt(svg, 1400, 560);
+  if (v.art === "tariffcar") extra = tariffCarArt(svg, 1400, 560, v.art_from, v.art_to, v.art_at);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1711,5 +1712,38 @@ function coalArt(svg, ox, oy) {
     wins.forEach((w, k) => w.setAttribute("fill", p > (k + 1) / 4 ? "#FFAA3C" : "#7C8496"));
     bolt.setAttribute("opacity", 0.4 + 0.6 * p);
     puffs.forEach(q => { const u = ((ts * 0.45 + q.k / 4) % 1); q.c.setAttribute("cy", oy - 320 - u * 140); q.c.setAttribute("cx", ox + 278 + u * 60); q.c.setAttribute("r", 18 + u * 26); q.c.setAttribute("opacity", (1 - u) * 0.75 * E.ease((ts - 0.3) / 0.5)); });
+  } };
+}
+
+// tariffCarArt: a car on a dock behind a customs gate; the tariff tag drops from `from` to `to` at beat `at` (added for eu-india-deal)
+function tariffCarArt(svg, ox, oy, from = "110%", to = "10%", at = 3) {
+  const g = E.el("g", { opacity: 0 }, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 170, rx: 380, ry: 38, fill: "#000", opacity: .07 }, g);
+  E.el("rect", { x: ox - 380, y: oy + 120, width: 760, height: 26, rx: 6, fill: "#D6DAE2", stroke: "#1A365D", "stroke-width": 5 }, g);   // dock
+  const car = E.el("g", {}, g);
+  E.el("path", { d: "M-230,40 L-230,-10 Q-225,-40 -190,-48 L-120,-60 L-60,-120 Q-40,-135 0,-135 L90,-135 Q125,-135 145,-110 L190,-60 L215,-50 Q235,-42 235,-10 L235,40 Z", fill: "#1A365D" }, car);
+  E.el("path", { d: "M-95,-62 L-45,-112 L20,-112 L20,-62 Z", fill: "#DCE6F2" }, car);
+  E.el("path", { d: "M40,-62 L40,-112 L95,-112 Q115,-112 128,-96 L156,-62 Z", fill: "#DCE6F2" }, car);
+  E.el("rect", { x: 205, y: -30, width: 30, height: 16, rx: 4, fill: "#FFD27A" }, car);
+  [-130, 140].forEach(x => { E.el("circle", { cx: x, cy: 45, r: 50, fill: "#202024" }, car); E.el("circle", { cx: x, cy: 45, r: 20, fill: "#C9CDD6" }, car); });
+  // customs gate (right)
+  E.el("rect", { x: ox + 300, y: oy - 210, width: 26, height: 330, fill: "#BAC2D0", stroke: "#1A365D", "stroke-width": 5 }, g);
+  const bar = E.el("rect", { x: -290, y: -12, width: 290, height: 24, rx: 8, fill: "#DE4A28", stroke: "#1A365D", "stroke-width": 4 }, g);
+  // tariff tag hanging above the car
+  const tag = E.el("g", {}, g);
+  E.el("line", { x1: 0, y1: -70, x2: 0, y2: -10, stroke: "#1A365D", "stroke-width": 4 }, tag);
+  const box = E.el("rect", { x: -120, y: -150, width: 240, height: 90, rx: 18, fill: "#DE4A28" }, tag);
+  E.el("text", { x: 0, y: -170, "text-anchor": "middle", "font-size": 30, "font-weight": 800, fill: "#1A365D", "font-family": "Inter", "letter-spacing": "3" }, tag).textContent = "TARIFF";
+  const txt = E.el("text", { x: 0, y: -88, "text-anchor": "middle", "font-size": 60, "font-weight": 900, fill: "#fff", "font-family": "Inter" }, tag);
+  return { update(ts, cues) {
+    const c = i => (cues && cues.length) ? cues[Math.min(i, cues.length - 1)] : i * 3;
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    const t1 = c(at), drop = E.easeIO((ts - t1) / 0.8);
+    const drive = E.easeIO((ts - t1 - 0.6) / 1.6);
+    car.setAttribute("transform", `translate(${ox - 120 + drive * 90},${oy + 72})`);
+    bar.setAttribute("transform", `translate(${ox + 313},${oy - 95}) rotate(${75 * drive})`);
+    tag.setAttribute("transform", `translate(${ox - 110 + drive * 90},${oy - 40}) scale(${1 - 0.06 * Math.sin(Math.PI * drop)})`);
+    txt.textContent = drop > 0.5 ? to : from;
+    box.setAttribute("fill", drop > 0.5 ? "#2E9E6B" : "#DE4A28");
   } };
 }

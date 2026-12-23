@@ -1,0 +1,119 @@
+{
+ "title": "The EU-India Mega Deal (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'><b>合意をまとめる</b>、英語で?</div><div class='e'>strike a deal</div>"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "India's tariff on EU cars",
+    "value": 110,
+    "suffix": "%",
+    "tag": "→ 10%",
+    "sub": "EU製の車にかかるインドの関税(最大)",
+    "src": "Source: Council of the EU (Dec 2026)",
+    "art": "tariffcar",
+    "art_from": "110%",
+    "art_to": "10%",
+    "art_at": 1,
+    "num_at": 0,
+    "tag_at": 1
+   },
+   "beats": [
+    {
+     "en": "India's tariff on European cars can reach 110 percent.",
+     "jp": "EU製の車へのインドの関税は、最大110%。",
+     "hl": [
+      "110 percent",
+      "110%"
+     ]
+    },
+    {
+     "en": "Now the EU and India have struck a deal to cut it to 10.",
+     "jp": "EUとインドが合意をまとめ、10%に下げます。",
+     "hl": [
+      "struck a deal",
+      "合意をまとめ"
+     ]
+    },
+    {
+     "en": "Strike a deal means to reach an agreement after talks.",
+     "jp": "strike a deal は「交渉して合意をまとめる」こと。",
+     "hl": [
+      "Strike a deal",
+      "合意をまとめる"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cars",
+   "chapter": "",
+   "vis": {
+    "type": "versus",
+    "title": "Cars: a big cut, with a cap",
+    "title_jp": "車:大幅な引き下げ、ただし上限つき",
+    "left": {
+     "title": "Before",
+     "jp": "これまで(最大)",
+     "value": "110%",
+     "color": "red"
+    },
+    "right": {
+     "title": "After",
+     "jp": "年25万台まで",
+     "value": "10%",
+     "color": "navy"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "The cut covers up to 250,000 cars a year.",
+     "jp": "対象は年25万台までです。",
+     "hl": [
+      "250,000 cars",
+      "25万台"
+     ]
+    },
+    {
+     "en": "At work: We need to strike a deal with the supplier this week.",
+     "jp": "仕事なら「今週中に仕入れ先と合意をまとめる必要があります」。",
+     "hl": [
+      "struck a deal",
+      "合意をまとめ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "The EU-India mega deal.",
+    "jp": "EUとインドが自由貿易協定",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Who wins, and what about Japan? Watch the full video.",
+     "jp": "誰が得をする? 日本は? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}
