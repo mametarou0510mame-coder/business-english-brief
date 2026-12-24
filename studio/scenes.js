@@ -517,6 +517,7 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "payslip") extra = payslipArt(svg, 1420, 540, v.art_label);
   if (v.art === "coal") extra = coalArt(svg, 1400, 560);
   if (v.art === "tariffcar") extra = tariffCarArt(svg, 1400, 560, v.art_from, v.art_to, v.art_at);
+  if (v.art === "merge") extra = mergeArt(svg, 1400, 560, v.art_at);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1745,5 +1746,41 @@ function tariffCarArt(svg, ox, oy, from = "110%", to = "10%", at = 3) {
     tag.setAttribute("transform", `translate(${ox - 110 + drive * 90},${oy - 40}) scale(${1 - 0.06 * Math.sin(Math.PI * drop)})`);
     txt.textContent = drop > 0.5 ? to : from;
     box.setAttribute("fill", drop > 0.5 ? "#2E9E6B" : "#DE4A28");
+  } };
+}
+
+// merge: two company buildings slide together and join under one "DEAL" tag (art_at = beat index of the merge)
+function mergeArt(svg, ox, oy, at = 3) {
+  const g = E.el("g", { opacity: 0 }, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 200, rx: 400, ry: 40, fill: "#000", opacity: .07 }, g);
+  E.el("rect", { x: ox - 400, y: oy + 170, width: 800, height: 22, rx: 6, fill: "#D6DAE2", stroke: "#1A365D", "stroke-width": 5 }, g);
+  function tower(w, h, fill, accent, label) {
+    const t = E.el("g", {}, g);
+    E.el("rect", { x: -w / 2, y: -h, width: w, height: h, fill, stroke: "#1A365D", "stroke-width": 7 }, t);
+    E.el("rect", { x: -w / 2, y: -h, width: w, height: 30, fill: accent }, t);
+    for (let r = 0; r < Math.floor((h - 80) / 70); r++) for (let k = 0; k < 2; k++)
+      E.el("rect", { x: -w / 2 + 26 + k * (w / 2 - 6), y: -h + 60 + r * 70, width: w / 2 - 46, height: 40, rx: 5, fill: "#DCE6F2", stroke: "#1A365D", "stroke-width": 3 }, t);
+    E.el("text", { x: 0, y: -h - 22, "text-anchor": "middle", "font-size": 52, "font-weight": 900, fill: "#1A365D", "font-family": "Inter" }, t).textContent = label;
+    t.lab = t.lastChild;
+    return t;
+  }
+  const A = tower(200, 400, "#E8EBF0", "#1A365D", "A");
+  const B = tower(170, 300, "#F3E3DE", "#DE4A28", "B");
+  const plus = E.el("text", { x: ox, y: oy, "text-anchor": "middle", "font-size": 110, "font-weight": 900, fill: "#DE4A28", "font-family": "Inter" }, g);
+  plus.textContent = "+";
+  const tag = E.el("g", { opacity: 0 }, g);
+  E.el("rect", { x: -130, y: -45, width: 260, height: 90, rx: 45, fill: "#DE4A28" }, tag);
+  E.el("text", { x: 0, y: 20, "text-anchor": "middle", "font-size": 54, "font-weight": 900, fill: "#fff", "font-family": "Inter", "letter-spacing": "4" }, tag).textContent = "DEAL";
+  return { update(ts, cues) {
+    const c = i => (cues && cues.length) ? cues[Math.min(i, cues.length - 1)] : i * 3;
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    const m = E.easeIO((ts - c(at)) / 1.2);
+    A.setAttribute("transform", `translate(${ox - 230 + 130 * m},${oy + 170})`);
+    B.setAttribute("transform", `translate(${ox + 230 - 145 * m},${oy + 170})`);
+    plus.setAttribute("opacity", 1 - m);
+    A.lab.setAttribute("opacity", 1 - m); B.lab.setAttribute("opacity", 1 - m);
+    const tp = (ts - c(at) - 1.1) / 0.5;
+    tag.setAttribute("opacity", tp > 0 ? E.clamp(tp * 3) : 0);
+    tag.setAttribute("transform", `translate(${ox - 10},${oy - 360}) scale(${0.7 + 0.3 * E.back(E.clamp(tp))})`);
   } };
 }
