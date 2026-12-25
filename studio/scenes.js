@@ -518,6 +518,8 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "coal") extra = coalArt(svg, 1400, 560);
   if (v.art === "tariffcar") extra = tariffCarArt(svg, 1400, 560, v.art_from, v.art_to, v.art_at);
   if (v.art === "merge") extra = mergeArt(svg, 1400, 560, v.art_at);
+  if (v.art === "loan") extra = loanArt(svg, 1400, 520, v.art_at);
+  if (v.art === "pricecar") extra = priceCarArt(svg, 1400, 560, v.art_from, v.art_to, v.art_at);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
   const num = div(root, "left:185px;top:215px", "", "num");
   const tag = div(root, "left:190px;top:390px;transform-origin:0 50%", v.tag || "", "tag");
@@ -1782,5 +1784,55 @@ function mergeArt(svg, ox, oy, at = 3) {
     const tp = (ts - c(at) - 1.1) / 0.5;
     tag.setAttribute("opacity", tp > 0 ? E.clamp(tp * 3) : 0);
     tag.setAttribute("transform", `translate(${ox - 10},${oy - 360}) scale(${0.7 + 0.3 * E.back(E.clamp(tp))})`);
+  } };
+}
+
+// pricecar: a car with a swinging price tag whose number climbs from art_from to art_to (in $k) at beat art_at
+function priceCarArt(svg, ox, oy, from = 37, to = 51, at = 1) {
+  const g = E.el("g", { opacity: 0 }, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 150, rx: 360, ry: 40, fill: "#000", opacity: .07 }, g);
+  const car = E.el("g", { transform: `translate(${ox},${oy + 60})` }, g);
+  E.el("path", { d: "M-230,40 L-230,-10 Q-225,-40 -190,-48 L-120,-60 L-60,-120 Q-40,-135 0,-135 L90,-135 Q125,-135 145,-110 L190,-60 L215,-50 Q235,-42 235,-10 L235,40 Z", fill: "#1A365D" }, car);
+  E.el("path", { d: "M-95,-62 L-45,-112 L20,-112 L20,-62 Z", fill: "#DCE6F2" }, car);
+  E.el("path", { d: "M40,-62 L40,-112 L95,-112 Q115,-112 128,-96 L156,-62 Z", fill: "#DCE6F2" }, car);
+  E.el("rect", { x: 205, y: -30, width: 30, height: 16, rx: 4, fill: "#FFD27A" }, car);
+  [-130, 140].forEach(x => { E.el("circle", { cx: x, cy: 45, r: 50, fill: "#202024" }, car); E.el("circle", { cx: x, cy: 45, r: 20, fill: "#C9CDD6" }, car); });
+  const tag = E.el("g", {}, g);
+  E.el("line", { x1: 0, y1: 0, x2: 0, y2: 70, stroke: "#1A365D", "stroke-width": 4 }, tag);
+  E.el("path", { d: "M-150,70 L120,70 L170,130 L120,190 L-150,190 Z", fill: "#DE4A28", stroke: "#1A365D", "stroke-width": 5 }, tag);
+  E.el("circle", { cx: 128, cy: 130, r: 12, fill: "#F7F5F0", stroke: "#1A365D", "stroke-width": 4 }, tag);
+  const txt = E.el("text", { x: -20, y: 152, "text-anchor": "middle", "font-size": 66, "font-weight": 900, fill: "#fff", "font-family": "Inter" }, tag);
+  return { update(ts, cues) {
+    const c = i => (cues && cues.length) ? cues[Math.min(i, cues.length - 1)] : i * 3;
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    const p = E.easeIO((ts - c(at)) / 1.4);
+    txt.textContent = "$" + Math.round(from + (to - from) * p) + "k";
+    const sw = Math.sin(ts * 2.2) * 4 * (1 - 0.5 * p);
+    tag.setAttribute("transform", `translate(${ox - 40},${oy - 300}) rotate(${sw}) scale(${1 + 0.12 * Math.sin(Math.PI * p)})`);
+  } };
+}
+
+// loan: a loan contract whose repayment bar fills year by year to 7 years (art_at = beat index when it starts filling)
+function loanArt(svg, ox, oy, at = 1) {
+  const g = E.el("g", { opacity: 0 }, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 250, rx: 360, ry: 34, fill: "#000", opacity: .07 }, g);
+  E.el("rect", { x: ox - 300, y: oy - 260, width: 600, height: 500, rx: 20, fill: "#fff", stroke: "#1A365D", "stroke-width": 6 }, g);
+  E.el("rect", { x: ox - 300, y: oy - 260, width: 600, height: 80, rx: 20, fill: "#1A365D" }, g);
+  E.el("rect", { x: ox - 300, y: oy - 200, width: 600, height: 20, fill: "#1A365D" }, g);
+  E.el("text", { x: ox, y: oy - 205, "text-anchor": "middle", "font-size": 40, "font-weight": 900, fill: "#fff", "font-family": "Inter", "letter-spacing": "4" }, g).textContent = "CAR LOAN";
+  [0, 1, 2].forEach(k => E.el("rect", { x: ox - 240, y: oy - 140 + k * 46, width: k === 2 ? 300 : 480, height: 18, rx: 9, fill: "#E1E4EA" }, g));
+  const blocks = [];
+  for (let k = 0; k < 7; k++) {
+    const x = ox - 245 + k * 70;
+    blocks.push(E.el("rect", { x, y: oy + 40, width: 60, height: 80, rx: 10, fill: "#E1E4EA", stroke: "#1A365D", "stroke-width": 3 }, g));
+    E.el("text", { x: x + 30, y: oy + 150, "text-anchor": "middle", "font-size": 24, "font-weight": 800, fill: "#606068", "font-family": "Inter" }, g).textContent = k + 1;
+  }
+  const yrs = E.el("text", { x: ox, y: oy + 210, "text-anchor": "middle", "font-size": 44, "font-weight": 900, fill: "#DE4A28", "font-family": "Inter" }, g);
+  return { update(ts, cues) {
+    const c = i => (cues && cues.length) ? cues[Math.min(i, cues.length - 1)] : i * 3;
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    const p = E.clamp((ts - c(at)) / 2.1) * 7;
+    blocks.forEach((b, k) => b.setAttribute("fill", k < p ? (k >= 5 ? "#DE4A28" : "#FFD27A") : "#E1E4EA"));
+    yrs.textContent = p > 0 ? `${Math.min(7, Math.ceil(p))} years` : "";
   } };
 }

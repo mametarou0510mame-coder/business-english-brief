@@ -1,0 +1,123 @@
+{
+ "title": "The $51,000 Car (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'><b>手が出ない</b>、英語で?</div><div class='e'>be priced out</div>"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Average new car price in the US",
+    "value": 51091,
+    "prefix": "$",
+    "tag": "Near record",
+    "sub": "米国の新車の平均取引価格(2026年11月)",
+    "src": "Source: Kelley Blue Book / Cox Automotive (Dec 9, 2026)",
+    "art": "pricecar",
+    "art_from": 37,
+    "art_to": 51,
+    "art_at": 0,
+    "num_at": 0,
+    "tag_at": 0
+   },
+   "beats": [
+    {
+     "en": "A new car in America now costs 51,091 dollars on average.",
+     "jp": "米国の新車は、今や平均51,091ドル。",
+     "hl": [
+      "51,091 dollars",
+      "51,091ドル"
+     ]
+    },
+    {
+     "en": "Many buyers are being priced out of new cars.",
+     "jp": "多くの人が、新車に手が出なくなっています。",
+     "hl": [
+      "priced out",
+      "手が出なく"
+     ]
+    },
+    {
+     "en": "Priced out means the price is too high for you to buy.",
+     "jp": "priced out は「高すぎて買えなくなる」こと。",
+     "hl": [
+      "Priced out",
+      "高すぎて買えなくなる"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cheap",
+   "chapter": "",
+   "vis": {
+    "type": "cards",
+    "title": "Share of new cars sold in 2025",
+    "title_jp": "安い新車が販売に占める割合(2025年)",
+    "items": [
+     {
+      "title": "Under $30,000",
+      "jp": "3万ドル未満",
+      "value": "15%",
+      "note": "was 40% in 2019",
+      "color": "navy"
+     },
+     {
+      "title": "Under $20,000",
+      "jp": "2万ドル以下",
+      "value": "0.2%",
+      "note": "was 5.5% in 2019",
+      "color": "red"
+     }
+    ],
+    "at": [
+     0,
+     0
+    ]
+   },
+   "beats": [
+    {
+     "en": "Cars under 30,000 dollars fell from 40 percent of sales to 15.",
+     "jp": "3万ドル未満の車は、販売の40%から15%へ。",
+     "hl": [
+      "40 percent",
+      "40%"
+     ]
+    },
+    {
+     "en": "At work: Small clients are being priced out of this service.",
+     "jp": "仕事なら「小さな取引先は手が出なくなっている」。",
+     "hl": [
+      "priced out",
+      "手が出なく"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "The $51,000 car.",
+    "jp": "米国の新車が平均5万1千ドル",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Why are cheap cars disappearing? Watch the full video.",
+     "jp": "なぜ安い車が消える? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}

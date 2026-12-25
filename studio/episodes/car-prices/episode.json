@@ -1,0 +1,976 @@
+{
+ "title": "The $51,000 Car",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Average new car price in the US",
+    "value": 51091,
+    "prefix": "$",
+    "tag": "Near record",
+    "sub": "米国の新車の平均取引価格(2026年11月)",
+    "src": "Source: Kelley Blue Book / Cox Automotive (Dec 9, 2026)",
+    "art": "pricecar",
+    "art_from": 37,
+    "art_to": 51,
+    "art_at": 1,
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "How much does a new car cost in America today?",
+     "jp": "今、アメリカで新車はいくらするでしょう?",
+     "hl": [
+      "new car",
+      "新車"
+     ]
+    },
+    {
+     "en": "In November, buyers paid 51,091 dollars on average.",
+     "jp": "11月の平均は51,091ドルでした。",
+     "hl": [
+      "51,091 dollars",
+      "51,091ドル"
+     ]
+    },
+    {
+     "en": "That is just below the all-time high, set in October.",
+     "jp": "過去最高だった10月を、わずかに下回る水準です。",
+     "hl": [
+      "all-time high",
+      "過去最高"
+     ]
+    },
+    {
+     "en": "Today: why cheap new cars are disappearing, and what it means for Japan.",
+     "jp": "今日は、安い新車が消えていく理由と、日本への意味を見ます。",
+     "hl": [
+      "cheap new cars",
+      "安い新車"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rise",
+   "chapter": "HOW FAST?",
+   "vis": {
+    "type": "bars",
+    "title": "Average price paid for a new car (US)",
+    "title_jp": "米国の新車の平均取引価格",
+    "items": [
+     {
+      "label": "2019",
+      "value": 37310,
+      "display": "$37,310",
+      "color": "muted"
+     },
+     {
+      "label": "2025",
+      "value": 48402,
+      "display": "$48,402",
+      "color": "navy"
+     },
+     {
+      "label": "Nov 2026",
+      "value": 51091,
+      "display": "$51,091",
+      "color": "red"
+     }
+    ],
+    "note": "2019, 2025: Edmunds (full year) · Nov 2026: Kelley Blue Book",
+    "at": [
+     0,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Look at how fast prices have climbed.",
+     "jp": "値上がりの速さを見てください。",
+     "hl": [
+      "how fast",
+      "速さ"
+     ]
+    },
+    {
+     "en": "In 2019, the average price was 37,310 dollars, says Edmunds.",
+     "jp": "エドモンズによると、2019年の平均は37,310ドル。",
+     "hl": [
+      "37,310 dollars",
+      "37,310ドル"
+     ]
+    },
+    {
+     "en": "By 2025, it was 48,402 dollars. That is about 30 percent more.",
+     "jp": "2025年には48,402ドル。約30%の上昇です。",
+     "hl": [
+      "30 percent",
+      "30%"
+     ]
+    },
+    {
+     "en": "This November, Kelley Blue Book counted 51,091 dollars.",
+     "jp": "今年11月は、ケリー・ブルー・ブックの集計で51,091ドル。",
+     "hl": [
+      "51,091 dollars",
+      "51,091ドル"
+     ]
+    },
+    {
+     "en": "Prices are rising more slowly now, but they are not coming down.",
+     "jp": "値上がりは緩やかになっても、下がってはいません。",
+     "hl": [
+      "not coming down",
+      "下がってはいません"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cheap",
+   "chapter": "WHERE DID CHEAP CARS GO?",
+   "vis": {
+    "type": "cards",
+    "title": "Share of new cars sold in 2025",
+    "title_jp": "安い新車が販売に占める割合(2025年)",
+    "items": [
+     {
+      "title": "Under $30,000",
+      "jp": "3万ドル未満",
+      "value": "15%",
+      "note": "was 40% in 2019",
+      "color": "navy"
+     },
+     {
+      "title": "Under $25,000",
+      "jp": "2万5千ドル未満",
+      "value": "4.7%",
+      "note": "was 21% in 2019",
+      "color": "navy"
+     },
+     {
+      "title": "Under $20,000",
+      "jp": "2万ドル以下",
+      "value": "0.2%",
+      "note": "was 5.5% in 2019",
+      "color": "red"
+     }
+    ],
+    "at": [
+     0,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "The biggest change is at the bottom of the market.",
+     "jp": "大きな変化は、安い車の市場で起きています。",
+     "hl": [
+      "bottom of the market",
+      "安い車の市場"
+     ]
+    },
+    {
+     "en": "In 2019, 40 percent of new cars sold for under 30,000 dollars. In 2025, just 15.",
+     "jp": "2019年は新車の40%が3万ドル未満。2025年はわずか15%。",
+     "hl": [
+      "40 percent",
+      "40%"
+     ]
+    },
+    {
+     "en": "Under 25,000 dollars, the share fell from about 21 percent to under 5.",
+     "jp": "2万5千ドル未満は、約21%から5%未満へ。",
+     "hl": [
+      "under 5",
+      "5%未満"
+     ]
+    },
+    {
+     "en": "And at 20,000 dollars or less, it is almost zero.",
+     "jp": "2万ドル以下になると、ほぼゼロです。",
+     "hl": [
+      "almost zero",
+      "ほぼゼロ"
+     ]
+    },
+    {
+     "en": "Edmunds put it simply: the 20,000-dollar new car is gone.",
+     "jp": "エドモンズは「2万ドルの新車は消えた」と書いています。",
+     "hl": [
+      "is gone",
+      "消えた"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "chapter": "WHY?",
+   "vis": {
+    "type": "flow",
+    "title": "Why are cheap cars disappearing?",
+    "title_jp": "なぜ安い車が消えるのか",
+    "items": [
+     {
+      "title": "Higher costs",
+      "jp": "材料・部品が高い",
+      "color": "navy"
+     },
+     {
+      "title": "Bigger cars",
+      "jp": "大きな車が人気",
+      "color": "navy"
+     },
+     {
+      "title": "Thin profits",
+      "jp": "安い車は儲からない",
+      "color": "navy"
+     },
+     {
+      "title": "Fewer models",
+      "jp": "車種が減る",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "So why is this happening?",
+     "jp": "では、なぜこうなったのでしょう。",
+     "hl": [
+      "why",
+      "なぜ"
+     ]
+    },
+    {
+     "en": "First, costs. NPR reports that tariffs on steel and aluminum raised material prices.",
+     "jp": "まずコスト。NPRによると、鉄やアルミへの関税で材料が高くなりました。",
+     "hl": [
+      "costs",
+      "コスト"
+     ]
+    },
+    {
+     "en": "Second, buyers want bigger vehicles. A big pickup's sticker price is nearly 72,000 dollars.",
+     "jp": "次に、大きな車が人気。大型ピックアップの定価は平均7万2千ドル近く。",
+     "hl": [
+      "bigger vehicles",
+      "大きな車"
+     ]
+    },
+    {
+     "en": "Third, small cars earn little. One analyst called them a loss leader.",
+     "jp": "3つ目、小さな車は利益が少ない。あるアナリストは「客寄せ商品」と呼びました。",
+     "hl": [
+      "loss leader",
+      "客寄せ商品"
+     ]
+    },
+    {
+     "en": "So models like the Honda Fit and Toyota Yaris left the US market.",
+     "jp": "そのため、ホンダ・フィットやトヨタ・ヤリスなどが米国から姿を消しました。",
+     "hl": [
+      "left the US market",
+      "米国から姿を消し"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sticker",
+   "chapter": "STICKER VS. PAID",
+   "vis": {
+    "type": "versus",
+    "title": "Sticker price vs. price paid (Nov 2026)",
+    "title_jp": "定価と、実際に払われた額(2026年11月)",
+    "left": {
+     "title": "Sticker price",
+     "jp": "メーカー希望小売価格の平均",
+     "value": "$53,167",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Price paid",
+     "jp": "平均取引価格",
+     "value": "$51,091",
+     "color": "red"
+    },
+    "at": [
+     0,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Here is another number to watch.",
+     "jp": "もう一つ、注目したい数字があります。",
+     "hl": [
+      "another number",
+      "もう一つ"
+     ]
+    },
+    {
+     "en": "The average sticker price hit a record 53,167 dollars.",
+     "jp": "定価の平均は、過去最高の53,167ドル。",
+     "hl": [
+      "sticker price",
+      "定価"
+     ]
+    },
+    {
+     "en": "Discounts averaged 3,464 dollars, or 6.8 percent of the price.",
+     "jp": "値引きは平均3,464ドル、価格の6.8%でした。",
+     "hl": [
+      "Discounts",
+      "値引き"
+     ]
+    },
+    {
+     "en": "Prices paid were flat from October, the first flat November since at least 2012.",
+     "jp": "実際の価格は10月から横ばい。11月の横ばいは少なくとも2012年以降で初めてです。",
+     "hl": [
+      "flat",
+      "横ばい"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "loans",
+   "chapter": "LONGER LOANS",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "New-car loans of 7 years or more",
+    "value": 22.9,
+    "decimals": 1,
+    "suffix": "%",
+    "tag": "Record high",
+    "sub": "返済7年以上の新車ローンの割合(26年1〜3月)",
+    "src": "Source: Edmunds (June 2026)",
+    "art": "loan",
+    "num_at": 1,
+    "tag_at": 2,
+    "art_at": 1
+   },
+   "beats": [
+    {
+     "en": "To pay these prices, many buyers borrow for longer.",
+     "jp": "この価格を払うために、多くの人が長いローンを組んでいます。",
+     "hl": [
+      "borrow for longer",
+      "長いローン"
+     ]
+    },
+    {
+     "en": "In early 2026, 22.9 percent of new-car loans were seven years or longer.",
+     "jp": "2026年1〜3月、新車ローンの22.9%が7年以上でした。",
+     "hl": [
+      "22.9 percent",
+      "22.9%"
+     ]
+    },
+    {
+     "en": "Edmunds says that is an all-time high.",
+     "jp": "エドモンズによると、過去最高です。",
+     "hl": [
+      "all-time high",
+      "過去最高"
+     ]
+    },
+    {
+     "en": "And Edmunds says new-car loan rates are over 7 percent.",
+     "jp": "しかも新車ローンの金利は7%を超えている、とエドモンズは言います。",
+     "hl": [
+      "over 7 percent",
+      "7%を超えて"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "chapter": "BUYERS WAIT",
+   "vis": {
+    "type": "quote",
+    "text": "Keeping their current vehicle a little longer is a perfectly reasonable alternative for many.",
+    "jp": "今の車に少し長く乗るのは、多くの人にとって十分に妥当な選択だ。",
+    "by": "Erin Keating, Cox Automotive (Dec 2026)"
+   },
+   "beats": [
+    {
+     "en": "Many Americans are being priced out of new cars.",
+     "jp": "多くのアメリカ人が、新車に手が出なくなっています。",
+     "hl": [
+      "priced out",
+      "手が出なく"
+     ]
+    },
+    {
+     "en": "In November, new-car sales fell 7 percent from a year earlier.",
+     "jp": "11月の新車販売は、前の年より7%減りました。",
+     "hl": [
+      "fell 7 percent",
+      "7%減り"
+     ]
+    },
+    {
+     "en": "Many people are holding off on buying.",
+     "jp": "買うのを見送る人が多いのです。",
+     "hl": [
+      "holding off on",
+      "見送る"
+     ]
+    },
+    {
+     "en": "Cox Automotive says keeping your car a little longer is a reasonable choice.",
+     "jp": "コックス・オートモーティブは、今の車に長く乗るのも妥当な選択だと言います。",
+     "hl": [
+      "reasonable choice",
+      "妥当な選択"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brands",
+   "chapter": "JAPANESE BRANDS",
+   "vis": {
+    "type": "bars",
+    "title": "Q1 2026 US sales: Toyota vs. Honda budget models",
+    "title_jp": "米国の1〜3月販売台数(2026年)トヨタとホンダの手ごろな車",
+    "items": [
+     {
+      "label": "Corolla",
+      "value": 62574,
+      "display": "62,574",
+      "color": "red"
+     },
+     {
+      "label": "Civic",
+      "value": 57600,
+      "display": "57,600",
+      "color": "navy"
+     },
+     {
+      "label": "Corolla Cross",
+      "value": 30093,
+      "display": "30,093",
+      "color": "red"
+     },
+     {
+      "label": "HR-V",
+      "value": 31017,
+      "display": "31,017",
+      "color": "navy"
+     }
+    ],
+    "note": "Source: Autoblog (Apr 2026), Q1 2026 US sales",
+    "at": [
+     0,
+     3,
+     0,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Japanese brands are at the center of this story.",
+     "jp": "この話の中心には、日本のメーカーがいます。",
+     "hl": [
+      "Japanese brands",
+      "日本のメーカー"
+     ]
+    },
+    {
+     "en": "The 2026 Toyota Corolla starts at 23,125 dollars.",
+     "jp": "2026年型トヨタ・カローラは、23,125ドルから。",
+     "hl": [
+      "23,125 dollars",
+      "23,125ドル"
+     ]
+    },
+    {
+     "en": "In early 2026, Corolla sales in the US rose about 13 percent.",
+     "jp": "2026年1〜3月、米国でのカローラの販売は約13%増。",
+     "hl": [
+      "rose about 13 percent",
+      "約13%増"
+     ]
+    },
+    {
+     "en": "Sales of Honda's Civic and HR-V fell from a year earlier.",
+     "jp": "ホンダのシビックとHR-Vは、前の年より減りました。",
+     "hl": [
+      "fell",
+      "減り"
+     ]
+    },
+    {
+     "en": "Autoblog says Toyota now leads Honda in affordable cars.",
+     "jp": "オートブログは、手ごろな車ではトヨタがホンダを逆転したと報じています。",
+     "hl": [
+      "affordable cars",
+      "手ごろな車"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR US",
+   "vis": {
+    "type": "cards",
+    "title": "What it means for you",
+    "title_jp": "私たちへの意味",
+    "items": [
+     {
+      "title": "Carmakers",
+      "jp": "自動車メーカー",
+      "value": "Low price",
+      "note": "can win buyers",
+      "color": "red"
+     },
+     {
+      "title": "Suppliers",
+      "jp": "部品メーカー",
+      "value": "Cost cuts",
+      "note": "pressure may grow",
+      "color": "navy"
+     },
+     {
+      "title": "Any business",
+      "jp": "どんな仕事でも",
+      "value": "Price point",
+      "note": "who can still buy?",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く私たちにとって、どんな意味があるでしょう。",
+     "hl": [
+      "working in Japan",
+      "日本で働く"
+     ]
+    },
+    {
+     "en": "For carmakers, cheap cars are rare now, so a low price can win buyers.",
+     "jp": "メーカーにとっては、安い車が少ない今、低価格が武器になります。",
+     "hl": [
+      "low price",
+      "低価格"
+     ]
+    },
+    {
+     "en": "For parts makers, pressure to cut costs may grow.",
+     "jp": "部品メーカーには、コスト削減の圧力が強まるかもしれません。",
+     "hl": [
+      "cut costs",
+      "コスト削減"
+     ]
+    },
+    {
+     "en": "And in any business, ask who can still afford your price point.",
+     "jp": "どんな仕事でも、その価格帯で誰が買えるのかを考えることが大切です。",
+     "hl": [
+      "price point",
+      "価格帯"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "views",
+   "chapter": "TWO VIEWS",
+   "vis": {
+    "type": "versus",
+    "title": "Opportunity or trap?",
+    "title_jp": "チャンスか、落とし穴か",
+    "left": {
+     "title": "Opportunity",
+     "jp": "ライバルが少ない市場",
+     "value": "Gap",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Trap",
+     "jp": "利益が薄く、関税も重い",
+     "value": "Thin",
+     "color": "red"
+    },
+    "at": [
+     0,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Not everyone sees cheap cars as a chance.",
+     "jp": "安い車をチャンスと見る人ばかりではありません。",
+     "hl": [
+      "a chance",
+      "チャンス"
+     ]
+    },
+    {
+     "en": "Some say few rivals sell cheap cars, so the market is wide open.",
+     "jp": "安い車を売るライバルが少ないので、市場は空いているという見方。",
+     "hl": [
+      "wide open",
+      "空いている"
+     ]
+    },
+    {
+     "en": "Others say small cars earn too little, and tariffs make it harder.",
+     "jp": "小さな車は利益が少なく、関税がさらに苦しくするという見方も。",
+     "hl": [
+      "earn too little",
+      "利益が少なく"
+     ]
+    },
+    {
+     "en": "Cox also notes that luxury cars keep gaining share.",
+     "jp": "コックスは、高級車のシェアが伸び続けているとも指摘しています。",
+     "hl": [
+      "luxury cars",
+      "高級車"
+     ]
+    },
+    {
+     "en": "The real question is: who is the car market for?",
+     "jp": "本当の問いは、車の市場は誰のためのものか、です。",
+     "hl": [
+      "who is the car market for",
+      "誰のためのもの"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "price point",
+      "jp": "価格帯",
+      "key": "price point",
+      "ex": "We need a lower price point for younger customers.",
+      "ex_jp": "若いお客様向けに、もっと低い価格帯が必要です。"
+     },
+     {
+      "en": "be priced out",
+      "jp": "高すぎて手が出なくなる",
+      "key": "priced out",
+      "ex": "Small clients are being priced out of this service.",
+      "ex_jp": "小さな取引先は、このサービスに手が出なくなっています。"
+     },
+     {
+      "en": "hold off on",
+      "jp": "〜を見送る・先送りする",
+      "key": "hold off on",
+      "ex": "Let's hold off on the decision until next quarter.",
+      "ex_jp": "決定は来四半期まで見送りましょう。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1
+    },
+    {
+     "en": "price point.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "price point",
+      ""
+     ],
+     "step": "say",
+     "ph": 0
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5
+    },
+    {
+     "en": "We need a lower price point for younger customers.",
+     "jp": "若いお客様向けに、もっと低い価格帯が必要です。",
+     "hl": [
+      "price point",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0
+    },
+    {
+     "en": "We need a lower price point for younger customers.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "price point",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0
+    },
+    {
+     "en": "be priced out.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "priced out",
+      ""
+     ],
+     "step": "say",
+     "ph": 1
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5
+    },
+    {
+     "en": "Small clients are being priced out of this service.",
+     "jp": "小さな取引先は、このサービスに手が出なくなっています。",
+     "hl": [
+      "priced out",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1
+    },
+    {
+     "en": "Small clients are being priced out of this service.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "priced out",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0
+    },
+    {
+     "en": "hold off on.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "hold off on",
+      ""
+     ],
+     "step": "say",
+     "ph": 2
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5
+    },
+    {
+     "en": "Let's hold off on the decision until next quarter.",
+     "jp": "決定は来四半期まで見送りましょう。",
+     "hl": [
+      "hold off on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2
+    },
+    {
+     "en": "Let's hold off on the decision until next quarter.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "hold off on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "price point",
+     "be priced out",
+     "hold off on"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "title": "The $51,000 Car|米国の新車が平均5万1千ドル。安い車が消えた【英語で学ぶ世界経済】",
+  "summary": "米国の新車の平均取引価格は2026年11月に51,091ドル(ケリー・ブルー・ブック/コックス・オートモーティブ)。過去最高だった10月をわずかに下回る水準で、定価(メーカー希望小売価格)の平均は過去最高の53,167ドルです。エドモンズによると、平均価格は2019年の37,310ドルから2025年には48,402ドルへ約30%上昇。3万ドル未満で売れた新車の割合は40%から15%へ、2万ドル以下はほぼゼロになりました。背景には、鉄やアルミへの関税などによるコスト高、大きな車の人気、利益の少ない小型車の撤退(ホンダ・フィット、トヨタ・ヤリスなど)があります。7年以上の長いローンは過去最高の22.9%、11月の新車販売は前年比7%減。一方、23,125ドルからのトヨタ・カローラは2026年1〜3月に販売を伸ばしました。日本で働く人への意味、「チャンスか、落とし穴か」の2つの見方まで、英語ナレーションと英日字幕で解説します。",
+  "phrases": [
+   [
+    "price point",
+    "価格帯"
+   ],
+   [
+    "be priced out",
+    "高すぎて手が出なくなる"
+   ],
+   [
+    "hold off on",
+    "〜を見送る・先送りする"
+   ]
+  ],
+  "sources": [
+   [
+    "Cox Automotive / Kelley Blue Book (2026-12-09): New-vehicle transaction prices hold near record in November, above $51,000",
+    "https://www.coxautoinc.com/insights/nov-2026-atp-report/"
+   ],
+   [
+    "Kelley Blue Book via PR Newswire (2026-12-10): November ATP report",
+    "https://www.prnewswire.com/news-releases/kelley-blue-book-report-new-vehicle-transaction-prices-hold-near-record-in-november-above-51-000-for-second-consecutive-month-302962691.html"
+   ],
+   [
+    "Edmunds (2026-06-24): The new car you could afford in 2019 probably costs $11,000 more today",
+    "https://www.edmunds.com/car-news/edmunds-insights-cheap-car-report-q2-2026.html"
+   ],
+   [
+    "NPR via OPB (2026-11-10): The average cost for a new vehicle in the U.S. hits a record high",
+    "https://www.opb.org/article/2026/11/10/the-average-cost-for-a-new-vehicle-in-the-u-s-hits-a-new-record/"
+   ],
+   [
+    "Autoblog (2026-04-07): Toyota overtakes Honda where it matters most right now: affordable cars",
+    "https://www.autoblog.com/news/toyota-vs-honda-budget-car-sales"
+   ],
+   [
+    "GoodCarBadCar (2026-12-11): New-car sticker prices set a record $53,167 in November",
+    "https://www.goodcarbadcar.net/new-car-prices-november-2026-atp-flat-51091-inventory-fed-hike/"
+   ]
+  ],
+  "tags": [
+   "新車価格",
+   "自動車",
+   "アメリカ経済",
+   "トヨタ",
+   "カローラ",
+   "ホンダ",
+   "関税",
+   "物価",
+   "自動車ローン",
+   "値上げ",
+   "経済ニュース",
+   "ビジネス英語",
+   "英語学習",
+   "英語リスニング",
+   "price point",
+   "US car prices 2026"
+  ],
+  "thumb": "studio/thumb/car-prices.jpg",
+  "short": {
+   "file": "short.mp4",
+   "title": "「高すぎて手が出ない」は英語で? 米国の新車が平均5万1千ドル #ビジネス英語 #shorts",
+   "ig_caption": "「高すぎて手が出ない」、英語で何と言う?\n\n✅ be priced out\n高すぎて手が出なくなる\n\n例文:Small clients are being priced out of this service.\n(小さな取引先は、このサービスに手が出なくなっています。)\n\n米国の新車の平均取引価格は51,091ドル(2026年11月、ケリー・ブルー・ブック)。2万ドル以下の新車はほぼ消えました。\n📌 保存して、次の会議前に見返そう\n▼ くわしい解説はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #新車 #自動車 #経済ニュース #英日字幕"
+  },
+  "carousel_caption": "米国の新車の平均取引価格は51,091ドル(2026年11月、ケリー・ブルー・ブック)。2019年の37,310ドル(エドモンズ)から大きく上がり、2万ドル以下の新車はほぼ消えました。一方で、手ごろなトヨタ・カローラは販売を伸ばしています。\n\nこのニュースから、会議で使える英語を3つ。\n\n1️⃣ price point\n価格帯\n\n2️⃣ be priced out\n高すぎて手が出なくなる\n\n3️⃣ hold off on\n〜を見送る・先送りする\n\n📌 保存して、次の会議の前に見返そう\n▼ 英語ナレーションの解説動画はプロフィールのYouTubeから\n\n#ビジネス英語 #英語学習 #英語リスニング #新車 #自動車 #経済ニュース #英語フレーズ"
+ },
+ "carousel": {
+  "cover": "米国の新車が<br><span style='color:#DE4A28'>平均5万1千ドル</span>",
+  "num": "$51,091",
+  "numSub": "米国の新車の平均取引価格(2026年11月)",
+  "src": "Source: Kelley Blue Book / Cox Automotive (Dec 9, 2026)",
+  "phrases": [
+   {
+    "en": "price point",
+    "jp": "価格帯",
+    "key": "price point",
+    "ex": "We need a lower price point for younger customers.",
+    "ex_jp": "若いお客様向けに、もっと低い価格帯が必要です。"
+   },
+   {
+    "en": "be priced out",
+    "jp": "高すぎて手が出なくなる",
+    "key": "priced out",
+    "ex": "Small clients are being priced out of this service.",
+    "ex_jp": "小さな取引先は、このサービスに手が出なくなっています。"
+   },
+   {
+    "en": "hold off on",
+    "jp": "〜を見送る・先送りする",
+    "key": "hold off on",
+    "ex": "Let's hold off on the decision until next quarter.",
+    "ex_jp": "決定は来四半期まで見送りましょう。"
+   }
+  ]
+ }
+}
