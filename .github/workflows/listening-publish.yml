@@ -6,7 +6,7 @@ name: Listening publish
 # A video in studio/listening/published.json is never uploaded twice. Change the request only after the owner's go.
 on:
   push:
-    branches: [main, claude/project-thread-79jcuy]
+    branches: [main, "claude/**"]
     paths: ["studio/listening/publish_request.json"]
 
 permissions:
@@ -22,12 +22,17 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: Is there a request? (deleting the file also triggers a run)
+        id: r
+        run: '[ -f studio/listening/publish_request.json ] && echo "go=1" >> "$GITHUB_OUTPUT" || echo "no request"'
       - name: Get the approved video
+        if: steps.r.outputs.go == '1'
         run: |
           slug=$(jq -r .slug studio/listening/publish_request.json)
           cat studio/listening/media/$slug/long.mp4.part* > /tmp/long.mp4
           ls -l /tmp/long.mp4
       - name: Publish
+        if: steps.r.outputs.go == '1'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
