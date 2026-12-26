@@ -38,39 +38,52 @@ function wave(n, v, t, col) {
 }
 
 const MAKE = {
-  meet(p) { // cold open and the full meeting
+  meet(p) { // the full meeting
     const g = gallery(p), sub = $(`<div class="sub" style="top:926px"><div class="e"></div><div class="j"></div></div>`, p), wv = $(`<div class="wave" style="top:925px"></div>`, p);
-    const ti = $(`<div style="position:absolute;left:0;right:0;top:922px;height:124px;display:flex;align-items:center;justify-content:center;font-size:60px;font-weight:800"></div>`, p);
     return (t, e) => {
       const v = voiceAt(t), L = v && TL.lines[v.line]; g.forEach(x => act(x, t, v, L && L.mood));
-      const cold = e.type === "cold";
-      put(ti, cold ? `<span>この会議、<span style="color:var(--red)">何割</span>聞き取れますか?</span>` : "");
-      wv.style.display = !cold && !e.subs ? "flex" : "none"; if (!cold) wave(wv, v, t);
+            wv.style.display = e.subs ? "none" : "flex"; wave(wv, v, t);
       let cur = null; if (e.subs) for (const b of e.beats) if (t >= b.start - .12) cur = b;
       sub.style.display = cur ? "block" : "none";
       if (cur) { const l = TL.lines[cur.line]; put(sub.children[0], l.words.map(w => w.s ? `<span style="color:var(--red)">${w.t}</span>` : `<span style="color:#77726A;font-weight:600">${w.t}</span>`).join(" ")); put(sub.children[1], l.jp); shrink(sub.children[0]); }
     };
   },
-  intro(p) {
-    const h = tile(p, "host", 60, 60, 780, 760, "250 20 740 680"), bx = $(`<div style="position:absolute;left:890px;top:60px;width:970px;height:760px"></div>`, p), sub = $(`<div class="sub" style="top:862px"><div class="e"></div><div class="j" style="font-size:44px;color:var(--ink)"></div></div>`, p);
-    const demo = TL.lines[17];
+  hook(p) {
+    const full = w => tile(p, w, 0, 0, 1920, 1080, "0 0 1240 697"), G = full("grace"), H = full("haru"), g = gallery(p);
+    for (const x of [G, H]) { x.n.style.borderRadius = 0; x.n.style.boxShadow = "none"; x.n.querySelector(".name").remove(); }
+    const paper = $(`<div style="position:absolute;inset:0;background:var(--paper)"></div>`, p), nina = tile(p, "host", 70, 700, 300, 300, "330 60 580 580"); nina.n.style.borderRadius = "50%";
+    const ov = $(`<div style="position:absolute;inset:0"></div>`, p), cap = $(`<div style="position:absolute;white-space:nowrap;font-weight:900"></div>`, p), wv = $(`<div class="wave" style="top:900px;background:#fff;border-radius:99px;padding:0 60px;height:130px;box-shadow:0 10px 30px rgba(0,0,0,.2)"></div>`, p);
+    const show = (n, on) => n.style.display = on ? (n === wv ? "flex" : "block") : "none", W = TL.hook.words;
+    const plate = (h, s, y, k, bg = "#fff", c = "var(--ink)") => `<div style="position:absolute;left:0;right:0;top:${y}px;text-align:center"><span style="display:inline-block;transform:scale(${(.7 + .3 * k).toFixed(3)});background:${bg};color:${c};font-size:${s}px;font-weight:900;line-height:1.25;padding:14px 54px 20px;border-radius:26px;box-shadow:0 14px 40px rgba(0,0,0,.22)">${h}</span></div>`;
     return (t, e) => {
-      let b = e.beats[0]; for (const x of e.beats) if (t >= x.start - .1) b = x;
-      const v = voiceAt(t); act(h, t, v && v.who === "host" ? v : null, "smile");
-      const first = e.beats.find(x => x.show === b.show).start, q = back((t - first + .1) / .5);
-      let html = "";
-      if (b.show === "ask") html = `<div style="padding-top:150px;transform:scale(${.9 + .1 * q});opacity:${cl(q)}"><div style="font-size:58px;font-weight:700">聞き取れないのは、</div><div style="font-size:104px;font-weight:900;line-height:1.35">耳のせい<br>では<span style="color:var(--red)">ない</span></div></div>`;
-      else if (b.show.startsWith("demo")) {
-        const S = b.show === "demo_strong", k = S ? out((t - first) / .7) : 0; let now = -1;
-        if (v && v.demo) v.words.forEach(([a], i) => { if (t - v.start >= a) now = i; });
-        const base = "font-weight:800;line-height:1.3;display:inline-block;margin-right:20px;";
-        html = `<div style="background:#fff;border-radius:30px;height:760px;padding:60px 56px;box-shadow:0 10px 30px rgba(60,45,20,.1)"><div style="font-size:32px;font-weight:700;color:var(--mute);margin-bottom:26px">${S ? "実際の聞こえ方" : "教科書の英語"}</div><div style="height:450px;margin-bottom:34px;display:flex;flex-wrap:wrap;align-items:baseline;align-content:center">${demo.words.map((w, i) => `<span style="${base}font-size:${w.s ? 78 + 22 * k : 78 - 36 * k}px;color:${S ? (w.s ? "var(--red)" : "#A39C90") : "var(--ink)"};${i === now ? "background:linear-gradient(transparent 62%,var(--yellow) 62%)" : ""}">${w.t}</span>`).join("")}</div><div style="font-size:36px;font-weight:700;opacity:${k}"><span style="color:var(--red)">強い語</span>は、<span style="color:#8A857C">弱い語</span>の約${TL.ratio}倍の長さ<span style="font-size:23px;color:var(--mute);font-weight:500;margin-left:14px">この動画の音声36文で計測</span></div></div>`;
-      } else {
-        const st = [["1", "字幕なし", "まず耳だけで"], ["2", "強い音だけ", "赤い単語を拾う"], ["3", "ゆっくり", "つぶれた音を確認"], ["4", "もう一度", "声に出してまねる"]];
-        html = `<div style="padding-top:20px">` + st.map((s, i) => { const a = back((t - first - .3 - i * .75) / .5); return `<div style="display:flex;align-items:center;gap:34px;background:#fff;border-radius:26px;padding:26px 36px;margin-bottom:24px;opacity:${cl(a)};transform:translateX(${(1 - a) * 80}px);box-shadow:0 8px 22px rgba(60,45,20,.08)"><span style="width:92px;height:92px;border-radius:50%;background:${i === 1 ? "var(--red)" : "var(--navy)"};color:#fff;font-size:52px;font-weight:900;display:flex;align-items:center;justify-content:center">${s[0]}</span><span style="font-size:56px;font-weight:900">${s[1]}</span><span style="font-size:34px;color:#6B665D;font-weight:600">${s[2]}</span></div>`; }).join("") + `</div>`;
+      let b = e.beats[0]; for (const x of e.beats) if (t >= x.start) b = x;
+      const first = e.beats.find(x => x.show === b.show).start, u = t - first, v = voiceAt(t), s = b.show, k = back(u / .32), card = ["reveal", "squeeze", "again"].includes(s);
+      show(G.n, s === "test"); show(H.n, s === "lettuce"); g.forEach(x => show(x.n, s === "stakes")); show(paper, card || s === "plan"); show(nina.n, card || s === "plan"); show(wv, s === "test");
+      if (s === "test") { act(G, t, v, "neutral"); wave(wv, v, t); G.n.firstChild.style.transform = `scale(${1 + .05 * u / 3})`; G.n.classList.remove("on"); }
+      if (s === "lettuce") { H.draw(t, { mood: "worry", look: 1.2 }); H.n.classList.remove("on"); }
+      if (s === "stakes") g.forEach(x => x.who === "haru" ? x.draw(t, { mood: "worry", look: Math.sin(t * 2.2) * 1.3 }) : act(x, t, v && v.who !== "host" ? v : null, "worry"));
+      if (card || s === "plan") act(nina, t, v && v.who === "host" ? v : null, "smile");
+      let h = "";
+      if (s === "test") h = plate(`この英語、<span style="color:var(--red)">聞き取れますか?</span>`, 104, 56, 1);
+      if (s === "lettuce") h = `<svg viewBox="0 0 1920 1080" style="position:absolute;inset:0"><g transform="translate(1440 330) scale(${k.toFixed(3)})"><ellipse rx="330" ry="235" fill="#fff"/><circle cx="-300" cy="200" r="38" fill="#fff"/><circle cx="-365" cy="258" r="21" fill="#fff"/><g transform="scale(2.05) rotate(${(Math.sin(t * 5) * 5).toFixed(1)})">${lettuce}</g></g></svg>` + `<div style="position:absolute;left:90px;top:250px;font-size:190px;font-weight:900;color:#fff;-webkit-text-stroke:26px #14161F;paint-order:stroke;transform:scale(${k.toFixed(3)}) rotate(-4deg)">レタス?</div>`;
+      if (card) {
+        const q = s === "reveal" ? 0 : s === "squeeze" ? out(u / .6) : 1; let now = -1; const lv = s === "again" && VO.filter(x => x.line === -1)[1];
+        if (lv && t >= lv.start && t < lv.end + .1) lv.words.forEach(([a], i) => { if (t - lv.start >= a) now = i; });
+        const n = s === "reveal" ? Math.floor(u / .11) : 99;
+        const row = (a, z) => `<div style="display:flex;justify-content:center;align-items:baseline;gap:30px;height:215px">${W.slice(a, z).map((w, i) => { i += a; return `<span style="visibility:${i <= n ? "visible" : "hidden"};font-weight:900;letter-spacing:-.02em;font-size:${w.s ? 118 + 62 * q : 118 - 62 * q}px;color:${q ? (w.s ? "var(--red)" : "#9A9388") : "var(--ink)"};${i === now ? "background:linear-gradient(transparent 60%,var(--yellow) 60%)" : ""}">${w.t}</span>`; }).join("")}</div>`;
+        h = `<div style="position:absolute;left:0;right:0;top:120px">${row(0, 5)}${row(5, 11)}</div>` + (q ? `<div style="position:absolute;left:0;right:0;top:572px;text-align:center;font-size:32px;font-weight:700;color:#6B665D;opacity:${q}">赤い単語は、灰色の単語の約${TL.ratio}倍の長さ<span style="font-size:24px;margin-left:16px">この動画の練習36文で計測</span></div>` : "");
       }
-      put(bx, html);
-      const l = b.en ? b : null; put(sub.children[0], l ? l.en : demo.en); put(sub.children[1], l ? l.jp : demo.jp); shrink(sub.children[0]);
+      if (s === "plan") {
+        const st = ["字幕なし", "強い音だけ", "ゆっくり", "もう一度"];
+        h = `<div style="position:absolute;left:0;right:0;top:90px;text-align:center;font-size:104px;font-weight:900;transform:scale(${(.8 + .2 * k).toFixed(3)})">会議まるごと <span style="color:var(--red);font-size:150px">36</span>問</div><div style="position:absolute;left:130px;right:130px;top:350px;display:flex;gap:26px">` + st.map((x, i) => { const a = back((u - .35 - i * .28) / .35); return `<div style="flex:1;background:#fff;border-radius:28px;padding:30px 0 34px;text-align:center;box-shadow:0 10px 26px rgba(60,45,20,.1);opacity:${cl(a)};transform:translateY(${((1 - a) * 60).toFixed(1)}px)"><div style="font-size:64px;font-weight:900;color:${i === 1 ? "var(--red)" : "var(--navy)"}">${i + 1}</div><div style="font-size:54px;font-weight:900">${x}</div></div>`; }).join("") + `</div>`;
+      }
+      put(ov, h);
+      // one big Japanese line, small English under it
+      const side = card || s === "plan";
+      if (b.jp) put(cap, `<div style="font-size:${side ? 58 : 62}px">${b.jp}</div><div style="font-size:36px;font-weight:600;opacity:.75;margin-top:8px">${b.en}</div>`);
+      else put(cap, s === "stakes" ? `<div style="font-size:68px">これが、<span style="color:var(--red)">ずっと</span>続きます</div>` : "");
+      show(cap, !!cap._h);
+      cap.style.cssText += side ? ";left:420px;right:60px;top:780px;text-align:left;color:var(--ink);background:none;transform:none;padding:0" : s === "stakes" ? ";left:0;right:0;top:918px;text-align:center;color:var(--ink);background:none;transform:none;padding:0" : ";right:auto;left:50%;top:880px;transform:translateX(-50%);text-align:center;color:var(--ink);background:#fff;border-radius:26px;padding:18px 54px";
     };
   },
   card(p) {
@@ -116,7 +129,7 @@ const MAKE = {
     };
   },
 };
-const KIND = { cold: "meet", full: "meet" };
+const KIND = { full: "meet" };
 window.load = tl => {
   TL = tl; VO = tl.voice; STAGE = document.getElementById("stage");
   for (const k of Object.keys(MAKE)) { const n = $(`<div class="view"></div>`); VIEWS[k] = { n, draw: MAKE[k](n) }; }
@@ -126,6 +139,6 @@ window.seek = t => {
   const e = TL.events.find(e => t < e.end) || TL.events.at(-1), k = KIND[e.type] || e.type;
   for (const x in VIEWS) VIEWS[x].n.style.display = x === k ? "block" : "none";
   VIEWS[k].draw(t, e);
-  const q = e.type === "q"; VIEWS[k].n.style.opacity = q || e.type === "cold" ? 1 : cl((t - e.start) / .25 + .15);
+  const q = e.type === "q"; VIEWS[k].n.style.opacity = q || e.type === "hook" ? 1 : cl((t - e.start) / .25 + .15);
   _bar.style.width = 1920 * t / TL.total + "px";
 };

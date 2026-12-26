@@ -43,8 +43,8 @@ def align(a, text):
 
 def synth(job):
     global _K
-    text, voice, lang, speed, models, cache = job
-    key = hashlib.sha1(json.dumps([text, voice, lang, speed]).encode()).hexdigest()[:16]
+    text, voice, lang, speed, ph, models, cache = job
+    key = hashlib.sha1(json.dumps([text, voice, lang, speed] + ([ph] if ph else [])).encode()).hexdigest()[:16]
     p = os.path.join(cache, key)
     if not os.path.exists(p + ".json"):
         if _K is None:
@@ -53,7 +53,7 @@ def synth(job):
             o = ort.SessionOptions(); o.intra_op_num_threads = 1
             _K = Kokoro.from_session(ort.InferenceSession(os.path.join(models, "kokoro.onnx"), o, providers=["CPUExecutionProvider"]),
                                      os.path.join(models, "voices.bin"))
-        a, _ = _K.create(text, voice=voice, speed=speed, lang=lang)
+        a, _ = _K.create(ph or text, voice=voice, speed=speed, lang=lang, is_phonemes=bool(ph))  # ph: hand-written connected speech
         nz = np.where(np.abs(a) > 0.006)[0]
         a = a[max(0, nz[0] - 480): nz[-1] + 1400].astype(np.float32)
         a *= 0.1 / np.sqrt(np.mean(a[np.abs(a) > 0.01] ** 2))
@@ -102,16 +102,16 @@ def main():
     cast, L, F = ep["cast"], ep["lines"], ep["finale"]
     plain = lambda l: l["en"].replace("*", "")
 
-    def job(who, text, slow=False):
+    def job(who, text, slow=False, ph=None):
         c = cast[who]
-        return (text, c["voice"], c["lang"], round(c["speed"] * SLOW, 3) if slow else c["speed"], a.models, cache)
-    host = [x["en"] for x in ep["intro"] if "en" in x] + [F["a"]["en"], F["b"]["en"]] + [x["en"] for x in F["out"]]
-    jobs = [job(l["who"], plain(l), s) for l in L for s in (False, True)] + [job("host", t) for t in host]
+        return (text, c["voice"], c["lang"], round(c["speed"] * SLOW, 3) if slow else c["speed"], ph, a.models, cache)
+    host = [x["en"] for x in ep["hook"]["beats"] if "en" in x] + [F["a"]["en"], F["b"]["en"]] + [x["en"] for x in F["out"]]
+    jobs = [job(l["who"], plain(l), s) for l in L for s in (False, True)] + [job("host", t) for t in host] + [job(ep["hook"]["line"]["who"], plain(ep["hook"]["line"]), ph=ep["hook"]["line"].get("ph"))]
     with cf.ProcessPoolExecutor(4) as ex:
-        paths = dict(zip([j[:4] for j in jobs], ex.map(synth, jobs)))
+        paths = dict(zip([j[:5] for j in jobs], ex.map(synth, jobs)))
 
-    def get(who, text, slow=False):
-        p = paths[job(who, text, slow)[:4]]
+    def get(who, text, slow=False, ph=None):
+        p = paths[job(who, text, slow, ph)[:5]]
         return sf.read(p + ".wav", dtype="float32")[0], json.load(open(p + ".json"))
     nat = [get(l["who"], plain(l)) for l in L]
     slow = [get(l["who"], plain(l), True) for l in L]
@@ -125,23 +125,29 @@ def main():
 
     def add(type, start, end, **kw):
         ev.append(dict(type=type, start=round(start, 3), end=round(end, 3), **kw))
-    # 1. cold open: the meeting at full speed, straight from the first frame
-    t = 0.25
-    beats = []
-    for i in ep["cold_open"]:
-        beats.append(dict(line=i, start=t)); t = say(L[i]["who"], nat[i], t, line=i) + .22
-    t += .25
-    add("cold", 0, t, beats=beats)
-    # 2. intro
-    s0, beats = t, []; t += .3
-    for x in ep["intro"]:
-        b = dict(x, start=round(t, 3))
-        t = say(L[x["line"]]["who"], nat[x["line"]], t + .25, line=x["line"], demo=1) + .5 if "line" in x else say("host", get("host", x["en"]), t) + .42
-        beats.append(dict(b, end=round(t, 3)))
-    t += .3
-    add("intro", s0, t, beats=beats); tracks.append((s0, music(t - s0, .013)))
+    # 1. hook: a listening test from the first frame, the reason, an early win, then what the viewer will get
+    H = ep["hook"]; hl = H["line"]; hc = get(hl["who"], plain(hl), ph=hl.get("ph"))
+    t, beats = 0.2, []
+    for x in H["beats"]:
+        b0 = t
+        if x.get("play") == "line":
+            t = say(hl["who"], hc, t + (.3 if x["show"] == "again" else 0), line=-1) + (.75 if x["show"] == "test" else .3)
+        elif "play" in x:
+            for i in x["play"]:
+                t = say(L[i]["who"], nat[i], t, line=i) + .12
+            t += .3
+        else:
+            t = say("host", get("host", x["en"]), t + .05) + .28 + x.get("gap", 0)
+        beats.append(dict(x, start=round(b0, 3), end=round(t, 3)))
+        if x["show"] == "lettuce":
+            tracks.append((b0, tone([523.3, 784], .4, .05)))
+    t += .5
+    add("hook", 0, t, beats=beats); s0 = next(x["start"] for x in beats if x["show"] == "stakes")
+    tracks.append((beats[1]["start"], music(s0 - beats[1]["start"], .011)))
+    # 2. chapters
+    chapters = [(0, "この英語、聞き取れますか?")]
     # 3. questions, grouped by scene
-    last, chapters = -1, [(0, "いまの会議、聞き取れましたか?"), (s0, "聞き取れない本当の理由")]
+    last = -1
     for i, l in enumerate(L):
         if l["s"] != last:
             last = l["s"]
@@ -187,7 +193,8 @@ def main():
     for n, v in (("strong", S), ("weak", W)):
         v = np.array(v); print(n, len(v), "mean sec %.3f  rms %.3f" % tuple(v.mean(0)))
     ratio = round(float(np.mean([x[0] for x in S]) / np.mean([x[0] for x in W])), 1)
-    json.dump(dict(total=round(t, 3), fps=FPS, ratio=ratio, cast=cast, scenes=ep["scenes"], lines=lines, events=ev, voice=voice),
+    hook = dict(hl, en=plain(hl), words=words_of(hl["en"]))
+    json.dump(dict(hook=hook, total=round(t, 3), fps=FPS, ratio=ratio, cast=cast, scenes=ep["scenes"], lines=lines, events=ev, voice=voice),
               open(os.path.join(out, "timeline.json"), "w", encoding="utf-8"), ensure_ascii=False)
     open(os.path.join(out, "chapters.txt"), "w", encoding="utf-8").write("\n".join(f"{int(s) // 60}:{int(s) % 60:02d} {n}" for s, n in chapters))
     print(f"total {t:.1f}s", len(ev), "events")

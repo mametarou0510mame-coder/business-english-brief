@@ -7,17 +7,21 @@
   "emma": {"name": "Emma", "role": "経理 / London", "voice": "bf_emma", "lang": "en-gb", "speed": 1.08},
   "haru": {"name": "Haru", "role": "開発 / Tokyo", "voice": "am_puck", "lang": "en-us", "speed": 1.05}
  },
- "cold_open": [18, 19, 20, 21],
- "intro": [
-  {"en": "How much of that did you catch?", "jp": "いまの会話、どれくらい聞き取れましたか?", "show": "ask"},
-  {"en": "If you missed most of it, there is nothing wrong with your ears.", "jp": "ほとんど聞き取れなくても、耳が悪いわけではありません。", "show": "ask"},
-  {"en": "In real meetings, people don't say every word clearly.", "jp": "実際の会議では、すべての単語がはっきり発音されるわけではないんです。", "show": "demo_all"},
-  {"en": "They stretch the important words, and squeeze all the others.", "jp": "大事な単語は長くはっきり。ほかの単語は短くつぶします。", "show": "demo_strong"},
-  {"line": 17, "show": "demo_strong"},
-  {"en": "So don't chase every word. Catch the strong ones first.", "jp": "だから、全部は追いかけない。まず「強い音」だけ拾いましょう。", "show": "demo_strong"},
-  {"en": "You'll hear each line four times. No subtitles, strong words only, slowly, and then at full speed.", "jp": "1つのセリフを4回聞きます。字幕なし → 強い音だけ → ゆっくり → もう一度。", "show": "steps"},
-  {"en": "At the end, you'll hear the whole meeting again. Let's go.", "jp": "最後に、会議をまるごと聞き直します。では、始めましょう。", "show": "steps"}
- ],
+ "hook": {
+  "line": {"who": "grace", "en": "Could you *let us *know by the *end of the *day?", "jp": "今日中に教えてもらえますか?", "ph": "kʊd ju lˈɛɾəs nˈoʊ baɪ ði ˈɛnd əvðə dˈeɪ?"},
+  "beats": [
+   {"show": "test", "play": "line"},
+   {"show": "lettuce", "en": "Did you hear \"lettuce\"?", "jp": "「レタス」って聞こえませんでしたか?", "gap": 0.75},
+   {"show": "reveal", "en": "It's just this. You know all of these words.", "jp": "正解はこれ。ぜんぶ、中学で習う単語です。", "gap": 0.6},
+   {"show": "squeeze", "en": "But English squeezes the small ones.", "jp": "でも英語は、小さな単語をギュッとつぶします。", "gap": 0.4},
+   {"show": "squeeze", "en": "So catch the big ones. Listen again.", "jp": "だから、大きい単語だけ拾えばいい。もう一度どうぞ。", "gap": 0.3},
+   {"show": "again", "play": "line"},
+   {"show": "again", "en": "Better, right?", "jp": "さっきより、聞こえませんか?"},
+   {"show": "stakes", "en": "Now try a real meeting.", "jp": "では、会議になるとどうでしょう?"},
+   {"show": "stakes", "play": [20, 21]},
+   {"show": "plan", "en": "We'll take it line by line. Then you'll hear it all, with no subtitles.", "jp": "1文ずつ練習。最後は、会議をまるごと字幕なしで。", "gap": 0.9}
+  ]
+ },
  "scenes": [
   {"title": "会議が始まる", "en": "Kicking off", "level": 1, "text": "新サービスの公開まで、あと少し。ハルにとって初めての英語の会議です。"},
   {"title": "進み具合と数字", "en": "Progress and numbers", "level": 2, "text": "予定どおり進んでいるのか。ハルに質問が集まります。"},

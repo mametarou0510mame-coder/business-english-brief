@@ -97,3 +97,7 @@ function person(who, svg) {
     k.teeth.setAttribute("y", y - 8); k.tongue.setAttribute("cy", y + sm + H * 1.02 + 2);
   };
 }
+
+// a frilly lettuce, 200 x 180, centred on 0,0
+const lettuce = (() => { const fr = (r, n, a, c, dy) => { let d = ""; for (let i = 0; i <= n * 6; i++) { const th = i / (n * 6) * Math.PI * 2, q = r + Math.sin(th * n) * a; d += (i ? "L" : "M") + (Math.cos(th) * q * 1.1).toFixed(1) + " " + (Math.sin(th) * q * .92 + dy).toFixed(1); } return `<path d="${d}Z" fill="${c}"/>`; };
+  return fr(86, 17, 7, "#4E9A3B", 4) + fr(74, 15, 7, "#6DB84A", 0) + fr(58, 13, 6, "#93D063", -4) + fr(41, 11, 5, "#B9E588", -7) + `<g fill="none" stroke="#DDF5B8" stroke-width="5" stroke-linecap="round"><path d="M0 74Q-4 20 0-22M-4 40Q-34 24-50-8M2 40Q34 22 50-10M-2 10Q-16-6-22-26M2 10Q16-6 22-26"/></g>`; })();
