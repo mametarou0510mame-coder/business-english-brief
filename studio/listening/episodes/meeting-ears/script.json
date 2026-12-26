@@ -1,0 +1,76 @@
+{
+ "title": "会議の英語耳",
+ "cast": {
+  "host": {"name": "Nina", "voice": "af_heart", "lang": "en-us", "speed": 0.96},
+  "grace": {"name": "Grace", "role": "リーダー / New York", "voice": "af_bella", "lang": "en-us", "speed": 1.08},
+  "ben": {"name": "Ben", "role": "営業 / Chicago", "voice": "am_michael", "lang": "en-us", "speed": 1.12},
+  "emma": {"name": "Emma", "role": "経理 / London", "voice": "bf_emma", "lang": "en-gb", "speed": 1.08},
+  "haru": {"name": "Haru", "role": "開発 / Tokyo", "voice": "am_puck", "lang": "en-us", "speed": 1.05}
+ },
+ "cold_open": [18, 19, 20, 21],
+ "intro": [
+  {"en": "How much of that did you catch?", "jp": "いまの会話、どれくらい聞き取れましたか?", "show": "ask"},
+  {"en": "If you missed most of it, there is nothing wrong with your ears.", "jp": "ほとんど聞き取れなくても、耳が悪いわけではありません。", "show": "ask"},
+  {"en": "In real meetings, people don't say every word clearly.", "jp": "実際の会議では、すべての単語がはっきり発音されるわけではないんです。", "show": "demo_all"},
+  {"en": "They stretch the important words, and squeeze all the others.", "jp": "大事な単語は長くはっきり。ほかの単語は短くつぶします。", "show": "demo_strong"},
+  {"line": 17, "show": "demo_strong"},
+  {"en": "So don't chase every word. Catch the strong ones first.", "jp": "だから、全部は追いかけない。まず「強い音」だけ拾いましょう。", "show": "demo_strong"},
+  {"en": "You'll hear each line four times. No subtitles, strong words only, slowly, and then at full speed.", "jp": "1つのセリフを4回聞きます。字幕なし → 強い音だけ → ゆっくり → もう一度。", "show": "steps"},
+  {"en": "At the end, you'll hear the whole meeting again. Let's go.", "jp": "最後に、会議をまるごと聞き直します。では、始めましょう。", "show": "steps"}
+ ],
+ "scenes": [
+  {"title": "会議が始まる", "en": "Kicking off", "level": 1, "text": "新サービスの公開まで、あと少し。ハルにとって初めての英語の会議です。"},
+  {"title": "進み具合と数字", "en": "Progress and numbers", "level": 2, "text": "予定どおり進んでいるのか。ハルに質問が集まります。"},
+  {"title": "意見がぶつかる", "en": "Pushing back", "level": 3, "text": "延期か、予算オーバーか。ハルは思いきって口をはさみます。"},
+  {"title": "まとめと宿題", "en": "Wrapping up", "level": 3, "text": "だれが、いつまでに、何をするのか。ここを聞きのがすと困ります。"}
+ ],
+ "lines": [
+  {"s": 0, "who": "grace", "mood": "smile", "en": "*Hi, *everyone. Can you *hear me *okay?", "jp": "みなさん、こんにちは。聞こえますか?", "ch": "こんにちは みなさん / 聞こえますか / 大丈夫に", "key": "Can you", "kana": "キャニュ"},
+  {"s": 0, "who": "ben", "mood": "smile", "en": "*Yep, *loud and *clear.", "jp": "はい、はっきり聞こえます。", "ch": "はい / 大きく はっきりと", "key": "loud and", "kana": "ラウダンド"},
+  {"s": 0, "who": "grace", "mood": "smile", "en": "*Great. Let's *get *started, since we've only got *half an *hour.", "jp": "では始めましょう。30分しかないので。", "ch": "いいですね / 始めましょう / 30分しかないので", "key": "half an hour", "kana": "ハファナワー"},
+  {"s": 0, "who": "emma", "mood": "worry", "en": "*Sorry, I'll have to *drop *off a bit *early today.", "jp": "すみません、今日は少し早めに抜けます。", "ch": "すみません / 抜けないといけません / 少し早めに 今日は", "key": "drop off a bit", "kana": "ドロッポファビッ"},
+  {"s": 0, "who": "grace", "mood": "smile", "en": "*No *problem. *Haru, could you *kick us *off?", "jp": "大丈夫です。ハル、最初に話してもらえますか?", "ch": "問題ありません / ハル / 口火を切ってもらえますか", "key": "kick us off", "kana": "キッカソフ"},
+  {"s": 0, "who": "haru", "mood": "neutral", "en": "*Sure. I'll *walk you through the *schedule *first.", "jp": "はい。まずスケジュールを順に説明します。", "ch": "はい / 順に説明します / スケジュールを まず", "key": "walk you through", "kana": "ウォーキュスルー"},
+  {"s": 0, "who": "ben", "mood": "neutral", "en": "Before you *start, can I *ask a *quick *question?", "jp": "始める前に、1つ質問してもいいですか?", "ch": "始める前に / 聞いてもいいですか / ちょっとした質問を", "key": "ask a", "kana": "アスカ"},
+  {"s": 0, "who": "haru", "mood": "smile", "en": "Of *course. *Go *ahead.", "jp": "もちろんです。どうぞ。", "ch": "もちろん / どうぞ", "key": "Of course", "kana": "ァヴコース"},
+  {"s": 0, "who": "ben", "mood": "worry", "en": "Are we *still on *track for the *March *launch?", "jp": "3月の公開に、まだ間に合いそうですか?", "ch": "まだ予定どおりですか / 3月の公開に向けて", "key": "still on", "kana": "スティロン"},
+
+  {"s": 1, "who": "haru", "mood": "worry", "en": "*Most of it is on *track, but *one *part is *late.", "jp": "ほとんどは予定どおりですが、1か所だけ遅れています。", "ch": "ほとんどは予定どおり / でも1か所が / 遅れています", "key": "Most of it is", "kana": "モウスタヴィティズ"},
+  {"s": 1, "who": "emma", "mood": "worry", "en": "How *late are we *talking about?", "jp": "どのくらいの遅れですか?", "ch": "どのくらい遅れて / という話ですか", "key": "late are we", "kana": "レイターウィ"},
+  {"s": 1, "who": "haru", "mood": "worry", "en": "About *two *weeks, because of the *payment *system.", "jp": "2週間ほどです。決済システムが原因で。", "ch": "約2週間 / 原因は / 決済システム", "key": "because of the", "kana": "ビコーザヴダ"},
+  {"s": 1, "who": "grace", "mood": "neutral", "en": "What's the *impact on the *budget?", "jp": "予算への影響は?", "ch": "影響は何ですか / 予算への", "key": "impact on the", "kana": "インパクトンダ"},
+  {"s": 1, "who": "emma", "mood": "worry", "en": "We're *already *ten *percent *over, so there's *not a *lot of *room.", "jp": "すでに10%超えているので、余裕はあまりありません。", "ch": "もう10%超えています / だから / 余裕はあまりない", "key": "not a lot of", "kana": "ノッタロットヴ"},
+  {"s": 1, "who": "ben", "mood": "neutral", "en": "So we can *either *cut the *scope or *push the *date *back.", "jp": "では、範囲をしぼるか、日程を遅らせるかですね。", "ch": "どちらかですね / 範囲をしぼるか / 日程を後ろにずらすか", "key": "scope or", "kana": "スコウポア"},
+  {"s": 1, "who": "grace", "mood": "neutral", "en": "What would you *recommend, *Haru?", "jp": "ハルのおすすめはどちらですか?", "ch": "何をすすめますか / ハル", "key": "What would you", "kana": "ワッウッデュ"},
+  {"s": 1, "who": "haru", "mood": "worry", "en": "I'd *like to *check with the *team and *get *back to you.", "jp": "チームに確認して、あらためてご連絡します。", "ch": "確認したいです チームに / そして 折り返します", "key": "get back to you", "kana": "ゲッバックトゥユ"},
+  {"s": 1, "who": "grace", "mood": "smile", "en": "*Fair *enough. Could you *let us *know by the *end of the *day?", "jp": "わかりました。今日中に教えてもらえますか?", "ch": "わかりました / 知らせてもらえますか / 今日の終わりまでに", "key": "end of the day", "kana": "エンダヴダデイ"},
+
+  {"s": 2, "who": "ben", "mood": "worry", "en": "To be *honest, I'm a bit *worried about the *customer *side.", "jp": "正直に言うと、お客様側が少し心配です。", "ch": "正直に言うと / 少し心配です / お客様の側が", "key": "worried about the", "kana": "ワリーダバウダ"},
+  {"s": 2, "who": "emma", "mood": "neutral", "en": "What do you *mean by *that?", "jp": "それは、どういう意味ですか?", "ch": "何を意味していますか / それで", "key": "What do you", "kana": "ワドゥユ"},
+  {"s": 2, "who": "ben", "mood": "worry", "en": "We've *already *told them it'd be *ready in *March.", "jp": "3月にはできると、もう伝えてしまったんです。", "ch": "もう伝えました 彼らに / できていると / 3月には", "key": "told them it'd be", "kana": "トウルデミドゥビ"},
+  {"s": 2, "who": "emma", "mood": "worry", "en": "I *see your *point, but we *can't just *throw *money at it.", "jp": "わかりますが、お金をかければ済む話ではありません。", "ch": "言いたいことはわかります / でも / ただお金をつぎこむことはできない", "key": "money at it", "kana": "マニアティッ"},
+  {"s": 2, "who": "grace", "mood": "neutral", "en": "Let's *take a *step *back for a *second.", "jp": "いったん、落ち着いて考え直しましょう。", "ch": "一歩 下がりましょう / 少しの間", "key": "take a step", "kana": "テイカステップ"},
+  {"s": 2, "who": "haru", "mood": "worry", "en": "*Sorry to *jump *in, but can I *add *something?", "jp": "口をはさんですみません。1つ付け加えてもいいですか?", "ch": "割りこんですみません / でも / 何か足してもいいですか", "key": "jump in", "kana": "ジャンピン"},
+  {"s": 2, "who": "grace", "mood": "smile", "en": "Of *course. What have you *got in *mind?", "jp": "もちろん。どんな考えですか?", "ch": "もちろん / 何がありますか / 頭の中に", "key": "got in mind", "kana": "ガッティンマイン"},
+  {"s": 2, "who": "haru", "mood": "neutral", "en": "What if we *launched *without the *payment *part *first?", "jp": "まず、決済の部分なしで公開するのはどうでしょう?", "ch": "もし公開したらどうでしょう / 決済の部分なしで / まず", "key": "What if we", "kana": "ワティフウィ"},
+  {"s": 2, "who": "ben", "mood": "smile", "en": "*Oh, that might *actually *work.", "jp": "お、それはいけるかもしれません。", "ch": "お / それは もしかすると本当に / うまくいくかも", "key": "might actually", "kana": "マイタクチュアリ"},
+
+  {"s": 3, "who": "emma", "mood": "smile", "en": "It'd *save us a *lot of *money, as *well.", "jp": "費用もかなり節約できますね。", "ch": "節約になります 私たちに / たくさんのお金を / そのうえ", "key": "save us a lot of", "kana": "セイヴァサロットヴ"},
+  {"s": 3, "who": "ben", "mood": "smile", "en": "I could *run it *by the *client this *afternoon.", "jp": "今日の午後、お客様に聞いてみます。", "ch": "意見を聞けます / お客様に / 今日の午後", "key": "run it by", "kana": "ラニッバイ"},
+  {"s": 3, "who": "grace", "mood": "smile", "en": "*Perfect. So, *Ben, you'll *talk to the *client.", "jp": "いいですね。ではベンが、お客様と話す。", "ch": "完璧です / ではベン / お客様と話してください", "key": "talk to the", "kana": "トークトゥダ"},
+  {"s": 3, "who": "grace", "mood": "smile", "en": "And *Haru, can you *send us an *updated *plan?", "jp": "ハルは、更新した計画を送ってもらえますか?", "ch": "そしてハル / 送ってもらえますか / 更新した計画を", "key": "send us an", "kana": "センダサン"},
+  {"s": 3, "who": "haru", "mood": "smile", "en": "Will *do. I'll *have it *ready by *tomorrow *morning.", "jp": "承知しました。明日の朝までに用意します。", "ch": "やります / 用意しておきます / 明日の朝までに", "key": "have it ready", "kana": "ハヴィッレディ"},
+  {"s": 3, "who": "emma", "mood": "smile", "en": "*Sorry, I've got to *run. *Thanks for *sorting that *out.", "jp": "すみません、もう行かないと。解決してくれてありがとう。", "ch": "すみません / 行かないと / ありがとう 解決してくれて", "key": "got to run", "kana": "ゴットゥラン"},
+  {"s": 3, "who": "grace", "mood": "neutral", "en": "*Thanks, *Emma. Is there *anything *else we *need to *cover?", "jp": "ありがとう、エマ。ほかに話すことはありますか?", "ch": "ありがとう エマ / ほかに何かありますか / 話す必要があること", "key": "need to", "kana": "ニードゥ"},
+  {"s": 3, "who": "ben", "mood": "smile", "en": "*Nope, I *think we're *good.", "jp": "いえ、大丈夫だと思います。", "ch": "いいえ / 思います / 私たちは大丈夫だと", "key": "think we're", "kana": "スィンクワ"},
+  {"s": 3, "who": "grace", "mood": "smile", "en": "*Great *job, *Haru. *Talk to you all *next *week.", "jp": "ハル、すばらしかったです。みなさん、また来週。", "ch": "よくできました ハル / みなさんと話しましょう / 来週", "key": "Talk to you all", "kana": "トークトゥユオール"}
+ ],
+ "finale": {
+  "a": {"en": "Now, here is the whole meeting. No subtitles. Just follow the strong words.", "jp": "では、会議をまるごと聞きます。字幕なし。強い音だけ追いかけてください。"},
+  "b": {"en": "One last time, with subtitles.", "jp": "最後にもう一度。今度は字幕つきです。"},
+  "out": [
+   {"en": "How many of the thirty-six lines did you catch?", "jp": "36問のうち、いくつ聞き取れましたか?"},
+   {"en": "Write your score in the comments, and come back tomorrow. You'll hear more.", "jp": "点数をコメントに残して、明日もう一度。きっと、もっと聞こえます。"}
+  ]
+ }
+}

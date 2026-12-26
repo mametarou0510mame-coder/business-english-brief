@@ -1,0 +1,16 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}#t{position:relative;width:1280px;height:720px;background:radial-gradient(circle at 78% 45%,#3A1713,#0E0D12 62%);overflow:hidden;font-family:"Noto Sans CJK JP";font-weight:900;color:#fff;font-feature-settings:"palt"}
+svg{position:absolute;left:640px;top:0;width:700px;height:720px}
+.l{position:absolute;white-space:nowrap;letter-spacing:-.02em;paint-order:stroke;-webkit-text-stroke:14px #0E0D12}
+.w{position:absolute;display:flex;gap:10px;align-items:center;left:30px;top:300px;height:200px;opacity:.0}
+</style><div id="t"><svg id="p" viewBox="250 40 740 660" preserveAspectRatio="xMidYMid slice"></svg>
+<div class="l" style="left:44px;top:26px;font-size:92px">英語の会議が</div>
+<div class="l" style="left:40px;top:138px;font-size:158px;color:#FFD84D">聞こえない</div>
+<div class="l" style="left:44px;top:352px;font-size:104px">本当の<span style="color:#FF5A3C">理由</span></div>
+<div style="position:absolute;left:44px;top:530px;height:142px;background:#fff;color:#0E0D12;border-radius:20px;padding:0 32px;display:flex;align-items:center;gap:22px;font-size:60px;letter-spacing:-.02em">会議まるごと<span style="color:#D9472B;font-size:104px;font-family:Inter;font-weight:900">36<span style="font-size:62px;font-family:'Noto Sans CJK JP'">問</span></span></div>
+</div><script src="../../people.js"></script><script>
+const s=document.getElementById("p");const d=person("haru",s);d(1.2,{mood:"worry",look:-1.4});
+// no room behind the face on a thumbnail, one worried face only
+s.querySelector("g").remove();s.querySelector("rect").remove();s.lastElementChild.remove();
+s.insertAdjacentHTML("beforeend",`<g transform="translate(748 196)"><path d="M0-40c22 34 32 50 32 68a32 32 0 01-64 0c0-18 10-34 32-68z" fill="#7CC7F2" stroke="#fff" stroke-width="7"/></g>`);
+</script></html>
