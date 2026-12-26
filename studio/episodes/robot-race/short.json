@@ -1,0 +1,124 @@
+{
+ "title": "Five Million Robots (short)",
+ "tts": "kokoro",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "portrait": {
+  "head": "<div class='q'><b>後れをとる</b>、英語で?</div><div class='e'>lag behind</div>"
+ },
+ "scenes": [
+  {
+   "id": "gap",
+   "chapter": "",
+   "vis": {
+    "type": "versus",
+    "title": "Japan's share of the world market",
+    "title_jp": "日本メーカーの世界シェア",
+    "left": {
+     "title": "Factory robots",
+     "jp": "産業用ロボット",
+     "value": "~70%",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Service robots",
+     "jp": "サービスロボット",
+     "value": "10%+",
+     "color": "red"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "Japanese makers hold about 70 percent of the factory robot market.",
+     "jp": "産業用ロボットは、日本メーカーが約7割。",
+     "hl": [
+      "70 percent",
+      "約7割"
+     ]
+    },
+    {
+     "en": "But in service robots, it is only a little over 10 percent.",
+     "jp": "でもサービスロボットでは、1割強だけ。",
+     "hl": [
+      "10 percent",
+      "1割強"
+     ]
+    },
+    {
+     "en": "Outside the factory, Japan lags behind.",
+     "jp": "工場の外では、日本は後れをとっています。",
+     "hl": [
+      "lags behind",
+      "後れをとって"
+     ]
+    },
+    {
+     "en": "Lag behind means to move more slowly than others.",
+     "jp": "lag behind は「他より遅れる、後れをとる」。",
+     "hl": [
+      "Lag behind",
+      "後れをとる"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "humanoid",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Humanoid robots shipped",
+    "value": 38000,
+    "suffix": "+",
+    "tag": "Jan–Sep 2026",
+    "sub": "人型ロボットの世界出荷台数(2026年1〜9月)",
+    "src": "Source: Counterpoint Research (Dec 2026)",
+    "art": "humanoid",
+    "num_at": 0,
+    "tag_at": 0
+   },
+   "beats": [
+    {
+     "en": "Over 38,000 humanoid robots shipped in nine months.",
+     "jp": "人型ロボットは、9か月で3万8千台超を出荷。",
+     "hl": [
+      "38,000",
+      "3万8千台"
+     ]
+    },
+    {
+     "en": "At work: We can't afford to lag behind our competitors.",
+     "jp": "仕事なら「競合に後れをとるわけにはいかない」。",
+     "hl": [
+      "lag behind",
+      "後れをとる"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "Who wins the robot race?",
+    "jp": "ロボット競争、勝つのは誰?",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Can Japan catch up? Watch the full video.",
+     "jp": "日本は巻き返せる? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ]
+}

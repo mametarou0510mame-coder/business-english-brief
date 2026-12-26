@@ -518,6 +518,8 @@ SCENES.bigstat = (root, v) => {
   if (v.art === "coal") extra = coalArt(svg, 1400, 560);
   if (v.art === "tariffcar") extra = tariffCarArt(svg, 1400, 560, v.art_from, v.art_to, v.art_at);
   if (v.art === "merge") extra = mergeArt(svg, 1400, 560, v.art_at);
+  if (v.art === "robotarm") extra = robotArmArt(svg, 1400, 560);
+  if (v.art === "humanoid") extra = humanoidArt(svg, 1400, 540);
   if (v.art === "loan") extra = loanArt(svg, 1400, 520, v.art_at);
   if (v.art === "pricecar") extra = priceCarArt(svg, 1400, 560, v.art_from, v.art_to, v.art_at);
   const kick = div(root, "left:190px;top:170px;font:800 30px Inter;letter-spacing:.12em;color:#8E8E96", (v.kicker || "").toUpperCase());
@@ -1834,5 +1836,66 @@ function loanArt(svg, ox, oy, at = 1) {
     const p = E.clamp((ts - c(at)) / 2.1) * 7;
     blocks.forEach((b, k) => b.setAttribute("fill", k < p ? (k >= 5 ? "#DE4A28" : "#FFD27A") : "#E1E4EA"));
     yrs.textContent = p > 0 ? `${Math.min(7, Math.ceil(p))} years` : "";
+  } };
+}
+
+// robotarm: a factory robot arm that keeps moving boxes from a stand onto a pallet
+function robotArmArt(svg, ox, oy) {
+  const g = E.el("g", { opacity: 0 }, svg);
+  E.el("ellipse", { cx: ox, cy: oy + 190, rx: 380, ry: 36, fill: "#000", opacity: .07 }, g);
+  const box = (x, y, p) => { const b = E.el("g", { transform: `translate(${x},${y})` }, p);
+    E.el("rect", { x: -45, y: 0, width: 90, height: 80, rx: 8, fill: "#FFD27A", stroke: "#1A365D", "stroke-width": 5 }, b);
+    E.el("rect", { x: -10, y: 0, width: 20, height: 34, fill: "#E88A3C" }, b); return b; };
+  [-250, 250].forEach(dx => E.el("rect", { x: ox + dx - 90, y: oy + 140, width: 180, height: 44, rx: 8, fill: "#C9CDD6", stroke: "#1A365D", "stroke-width": 5 }, g));
+  const src = box(ox - 250, oy + 60, g), dst = box(ox + 250, oy + 60, g), held = box(0, 0, g);
+  E.el("path", { d: `M${ox - 90},${oy + 184} L${ox - 60},${oy + 90} L${ox + 60},${oy + 90} L${ox + 90},${oy + 184} Z`, fill: "#1A365D" }, g);
+  const seg = (w, col) => E.el("line", { stroke: col, "stroke-width": w, "stroke-linecap": "round" }, g);
+  const o1 = seg(66, "#1A365D"), u1 = seg(54, "#DE4A28"), o2 = seg(52, "#1A365D"), u2 = seg(40, "#DE4A28");
+  const joints = [40, 32, 22].map(r => E.el("circle", { r, fill: "#fff", stroke: "#1A365D", "stroke-width": 7 }, g));
+  const grip = E.el("path", { d: "M-40,46 L-40,22 L40,22 L40,46 M0,0 L0,22", fill: "none", stroke: "#1A365D", "stroke-width": 11, "stroke-linecap": "round", "stroke-linejoin": "round" }, g);
+  const set = (l, a, b) => { l.setAttribute("x1", a[0]); l.setAttribute("y1", a[1]); l.setAttribute("x2", b[0]); l.setAttribute("y2", b[1]); };
+  const S = [ox, oy + 60], L1 = 240, L2 = 230;
+  // hand path over one cycle: [phase, x, y]; it picks at 0.15 and drops at 0.55
+  const K = [[0, -250, -90], [.15, -250, 18], [.28, -190, -150], [.42, 190, -150], [.55, 250, 18], [.68, 190, -150], [1, -250, -90]];
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    const q = (ts / 4) % 1;
+    let i = 0; while (i < K.length - 2 && q > K[i + 1][0]) i++;
+    const p = E.easeIO((q - K[i][0]) / (K[i + 1][0] - K[i][0]));
+    const H = [ox + E.lerp(K[i][1], K[i + 1][1], p), oy + E.lerp(K[i][2], K[i + 1][2], p)];
+    const dx = H[0] - S[0], dy = H[1] - S[1], d = Math.min(L1 + L2 - 1, Math.hypot(dx, dy));
+    const a = Math.atan2(dy, dx), k = Math.acos((L1 * L1 + d * d - L2 * L2) / (2 * L1 * d));
+    const e1 = [S[0] + L1 * Math.cos(a - k), S[1] + L1 * Math.sin(a - k)], e2 = [S[0] + L1 * Math.cos(a + k), S[1] + L1 * Math.sin(a + k)];
+    const J = e1[1] < e2[1] ? e1 : e2;                 // elbow always up
+    set(o1, S, J); set(u1, S, J); set(o2, J, H); set(u2, J, H);
+    [S, J, H].forEach((c, n) => { joints[n].setAttribute("cx", c[0]); joints[n].setAttribute("cy", c[1]); });
+    grip.setAttribute("transform", `translate(${H[0]},${H[1]})`);
+    const carry = q > .15 && q < .55;
+    held.setAttribute("opacity", carry ? 1 : 0); held.setAttribute("transform", `translate(${H[0]},${H[1] + 42})`);
+    src.setAttribute("opacity", q <= .15 ? 1 : E.ease((q - .6) / .15));
+    dst.setAttribute("opacity", q >= .55 ? 1 - E.ease((q - .88) / .1) : 0);
+  } };
+}
+
+// humanoid: a human-shaped robot that waves; its eyes blink
+function humanoidArt(svg, ox, oy) {
+  const g = E.el("g", { opacity: 0 }, svg), N = "#1A365D", W = "#fff";
+  E.el("ellipse", { cx: ox, cy: oy + 262, rx: 230, ry: 28, fill: "#000", opacity: .07 }, g);
+  const r = (x, y, w, h, rx, fill, p = g) => E.el("rect", { x: ox + x, y: oy + y, width: w, height: h, rx, fill, stroke: N, "stroke-width": 6 }, p);
+  [-72, 16].forEach(x => { r(x, 90, 56, 130, 22, "#DCE6F2"); r(x - 10, 206, 76, 46, 18, N); });
+  const arm = side => { const a = E.el("g", {}, g); r(side < 0 ? -158 : 106, -100, 52, 116, 24, "#DCE6F2", a);
+    const f = E.el("g", {}, a); r(side < 0 ? -154 : 110, 0, 44, 110, 20, W, f); E.el("circle", { cx: ox + side * 132, cy: oy + 122, r: 26, fill: N }, f); return { a, f }; };
+  arm(-1); const R = arm(1);
+  r(-110, -120, 220, 230, 44, W); r(-60, -70, 120, 76, 16, "#DCE6F2");
+  E.el("text", { x: ox, y: oy - 16, "text-anchor": "middle", "font-size": 46, "font-weight": 900, fill: "#DE4A28", "font-family": "Inter" }, g).textContent = "AI";
+  r(-24, -150, 48, 36, 8, "#C9CDD6");
+  const head = E.el("g", {}, g); r(-88, -300, 176, 156, 56, W, head); r(-66, -262, 132, 74, 32, N, head);
+  const eyes = [-30, 30].map(x => E.el("ellipse", { cx: ox + x, cy: oy - 225, rx: 11, ry: 14, fill: "#FFD27A" }, head));
+  return { update(ts) {
+    g.setAttribute("opacity", E.ease(ts / 0.5));
+    R.a.setAttribute("transform", `rotate(${-62 * E.easeIO((ts - .6) / .8)},${ox + 132},${oy - 84})`);
+    R.f.setAttribute("transform", `rotate(${E.easeIO((ts - .6) / .8) * (-72 + 16 * Math.sin(ts * 4))},${ox + 132},${oy + 8})`);
+    head.setAttribute("transform", `rotate(${3 * Math.sin(ts * 1.6)},${ox},${oy - 140})`);
+    const b = ts % 3.2 > 3.05 ? 2 : 14; eyes.forEach(e => e.setAttribute("ry", b));
   } };
 }
