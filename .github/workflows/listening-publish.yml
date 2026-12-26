@@ -1,0 +1,43 @@
+name: Listening publish
+
+# Publishes one 会議の英語耳 video on YouTube when studio/listening/publish_request.json changes.
+# The mp4 is over GitHub's 100 MB file limit, so it sits in studio/listening/media/<slug>/long.mp4.part* on the working
+# branch only: delete the parts after publishing and squash-merge, so they never reach main.
+# A video in studio/listening/published.json is never uploaded twice. Change the request only after the owner's go.
+on:
+  push:
+    branches: [main, claude/project-thread-79jcuy]
+    paths: ["studio/listening/publish_request.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: listening-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the approved video
+        run: |
+          slug=$(jq -r .slug studio/listening/publish_request.json)
+          cat studio/listening/media/$slug/long.mp4.part* > /tmp/long.mp4
+          ls -l /tmp/long.mp4
+      - name: Publish
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python studio/listening/publish.py studio/listening/publish_request.json /tmp/long.mp4 2> err.txt || { cat err.txt; echo "::error title=listening::$(tail -c 700 err.txt | tr '\n' ' ')"; exit 1; }
+      - name: Save state
+        if: always()
+        run: |
+          [ -f studio/listening/published.json ] || exit 0
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add studio/listening/published.json && git diff --cached --quiet && exit 0
+          git commit -qm "listening: published state" && for i in 1 2 3; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done; exit 1
