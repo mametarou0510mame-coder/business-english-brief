@@ -1,0 +1,1109 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "US fast-food spending, 6 months after a GLP-1 start",
+    "value": 8,
+    "prefix": "−",
+    "suffix": "%",
+    "tag": "Groceries −5.3%",
+    "sub": "GLP-1薬を始めた家庭のファストフード支出",
+    "src": "Source: Cornell University study (Journal of Marketing Research), Dec 2025",
+    "art": "burger",
+    "num_at": 4,
+    "tag_at": 5
+   },
+   "beats": [
+    {
+     "en": "A new kind of medicine is changing what people eat.",
+     "jp": "新しいタイプの薬が、人々の食べるものを変えています。",
+     "hl": [
+      "changing what people eat",
+      "食べるものを変えて"
+     ],
+     "start": 0.6,
+     "end": 3.538,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "GLP-1 drugs copy a gut hormone that tells the brain you're full.",
+     "jp": "GLP-1薬は、満腹を脳に伝える腸のホルモンをまねる薬です。",
+     "hl": [
+      "you're full",
+      "満腹"
+     ],
+     "start": 4.188,
+     "end": 8.328,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "Brand names include Ozempic, Wegovy and Mounjaro.",
+     "jp": "オゼンピック、ウゴービ、マンジャロなどの名前で売られています。",
+     "hl": [
+      "Ozempic",
+      "オゼンピック"
+     ],
+     "start": 8.978,
+     "end": 12.158,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "Picture a US home where someone starts a GLP-1 weight-loss drug.",
+     "jp": "米国で、家族の誰かがGLP-1という減量薬を使い始めたとします。",
+     "hl": [
+      "GLP-1",
+      "GLP-1"
+     ],
+     "start": 12.808,
+     "end": 17.008,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "Within six months, its fast-food spending drops about 8 percent.",
+     "jp": "6か月以内に、その家庭のファストフード支出は約8%減ります。",
+     "hl": [
+      "8 percent",
+      "約8%"
+     ],
+     "start": 17.658,
+     "end": 21.58,
+     "audio": "00_04.wav"
+    },
+    {
+     "en": "Grocery spending falls 5.3 percent, a Cornell University study found.",
+     "jp": "食料品の支出も5.3%減ると、米コーネル大学の研究は示しました。",
+     "hl": [
+      "5.3 percent",
+      "5.3%"
+     ],
+     "start": 22.23,
+     "end": 27.516,
+     "audio": "00_05.wav"
+    },
+    {
+     "en": "Today: how weight-loss drugs are changing the food business.",
+     "jp": "今日のテーマは、減量薬が食品ビジネスをどう変えているか。",
+     "hl": [
+      "food business",
+      "食品ビジネス"
+     ],
+     "start": 28.166,
+     "end": 31.203,
+     "audio": "00_06.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 32.203
+  },
+  {
+   "id": "what",
+   "chapter": "HOW MANY USERS?",
+   "vis": {
+    "type": "versus",
+    "title": "US households with a GLP-1 user",
+    "title_jp": "GLP-1薬の利用者がいる米国の世帯",
+    "left": {
+     "title": "Late 2023",
+     "jp": "2023年後半",
+     "value": "~11%",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Mid-2024",
+     "jp": "2024年半ば",
+     "value": "16%+",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "How many people use them?",
+     "jp": "どれくらいの人が使っているのでしょうか。",
+     "hl": [
+      "How many",
+      "どれくらい"
+     ],
+     "start": 32.803,
+     "end": 34.094,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "In late 2023, about 11 percent of US households had a user.",
+     "jp": "2023年後半、利用者がいる米国の世帯は約11%でした。",
+     "hl": [
+      "11 percent",
+      "約11%"
+     ],
+     "start": 34.744,
+     "end": 39.636,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "By mid-2024, it was more than 16 percent.",
+     "jp": "2024年半ばには、16%を超えました。",
+     "hl": [
+      "16 percent",
+      "16%"
+     ],
+     "start": 40.286,
+     "end": 43.767,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "AFP now puts the number of American users at around 40 million.",
+     "jp": "AFP通信によると、米国の利用者は今や約4,000万人です。",
+     "hl": [
+      "40 million",
+      "4,000万人"
+     ],
+     "start": 44.417,
+     "end": 49.036,
+     "audio": "01_03.wav"
+    }
+   ],
+   "start": 32.203,
+   "end": 50.036
+  },
+  {
+   "id": "boom",
+   "chapter": "A BOOM FOR DRUG MAKERS",
+   "vis": {
+    "type": "bars",
+    "title": "Eli Lilly: sales of its two GLP-1 drugs (US$ billion, Jul–Sep)",
+    "title_jp": "イーライリリーのGLP-1薬2品の売上(7〜9月期、10億ドル)",
+    "items": [
+     {
+      "label": "Mounjaro '25",
+      "value": 6.5,
+      "display": "$6.5bn",
+      "color": "muted"
+     },
+     {
+      "label": "Mounjaro '26",
+      "value": 10.7,
+      "display": "$10.7bn",
+      "color": "red"
+     },
+     {
+      "label": "Zepbound '25",
+      "value": 3.6,
+      "display": "$3.6bn",
+      "color": "muted"
+     },
+     {
+      "label": "Zepbound '26",
+      "value": 5.4,
+      "display": "$5.4bn",
+      "color": "navy"
+     }
+    ],
+    "note": "Source: Eli Lilly Q3 2026 results (Oct 29, 2026)",
+    "at": [
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "For drug makers, this is a boom.",
+     "jp": "製薬会社にとっては、大きな追い風です。",
+     "hl": [
+      "a boom",
+      "追い風"
+     ],
+     "start": 50.636,
+     "end": 52.456,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "Eli Lilly's sales rose 39 percent last quarter, to $24.4 billion.",
+     "jp": "イーライリリーの7〜9月期の売上は39%増え、244億ドルに。",
+     "hl": [
+      "39 percent",
+      "39%"
+     ],
+     "start": 53.106,
+     "end": 59.412,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "Mounjaro alone brought in $10.7 billion, up 65 percent.",
+     "jp": "マンジャロだけで107億ドル。65%の増加です。",
+     "hl": [
+      "$10.7 billion",
+      "107億ドル"
+     ],
+     "start": 60.062,
+     "end": 65.014,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "Zepbound, its obesity brand, added $5.4 billion.",
+     "jp": "肥満症向けのゼップバウンドは、54億ドルを加えました。",
+     "hl": [
+      "$5.4 billion",
+      "54億ドル"
+     ],
+     "start": 65.664,
+     "end": 70.086,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "Lilly now expects $91 to 92 billion in sales this year.",
+     "jp": "リリーは今年の売上を910億〜920億ドルと見込んでいます。",
+     "hl": [
+      "$91 to 92 billion",
+      "910億〜920億ドル"
+     ],
+     "start": 70.736,
+     "end": 75.612,
+     "audio": "02_04.wav"
+    }
+   ],
+   "start": 50.036,
+   "end": 76.612
+  },
+  {
+   "id": "basket",
+   "chapter": "WHAT PEOPLE BUY LESS",
+   "vis": {
+    "type": "bars",
+    "title": "Drop in spending within 6 months of a GLP-1 start (%)",
+    "title_jp": "GLP-1薬を始めてから6か月以内の支出の減り方(%)",
+    "items": [
+     {
+      "label": "Savory snacks",
+      "value": 10,
+      "display": "−10%",
+      "color": "red"
+     },
+     {
+      "label": "Fast food",
+      "value": 8,
+      "display": "−8%",
+      "color": "red"
+     },
+     {
+      "label": "All groceries",
+      "value": 5.3,
+      "display": "−5.3%",
+      "color": "navy"
+     }
+    ],
+    "note": "Source: Cornell University (Hristakeva & Liaukonyte), ~150,000 US households, Numerator data",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "So what do these households buy less of?",
+     "jp": "では、こうした家庭は何を買わなくなるのでしょうか。",
+     "hl": [
+      "buy less",
+      "買わなくなる"
+     ],
+     "start": 77.212,
+     "end": 79.219,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "Savory snacks like chips fall about 10 percent.",
+     "jp": "ポテトチップスなどのスナック菓子は約10%減。",
+     "hl": [
+      "10 percent",
+      "約10%"
+     ],
+     "start": 79.869,
+     "end": 82.373,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "Fast food drops about 8 percent.",
+     "jp": "ファストフードは約8%減ります。",
+     "hl": [
+      "8 percent",
+      "約8%"
+     ],
+     "start": 83.023,
+     "end": 84.804,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "Overall grocery spending falls 5.3 percent.",
+     "jp": "食料品全体では5.3%減です。",
+     "hl": [
+      "5.3 percent",
+      "5.3%"
+     ],
+     "start": 85.454,
+     "end": 88.852,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "Sweets, baked goods and cookies also fall sharply.",
+     "jp": "お菓子や焼き菓子、クッキーも大きく減ります。",
+     "hl": [
+      "fall sharply",
+      "大きく減り"
+     ],
+     "start": 89.502,
+     "end": 92.47,
+     "audio": "03_04.wav"
+    },
+    {
+     "en": "But yogurt, fresh fruit and nutrition bars go up.",
+     "jp": "一方で、ヨーグルトや果物、栄養バーは増えます。",
+     "hl": [
+      "go up",
+      "増えます"
+     ],
+     "start": 93.12,
+     "end": 95.873,
+     "audio": "03_05.wav"
+    }
+   ],
+   "start": 76.612,
+   "end": 96.873
+  },
+  {
+   "id": "menus",
+   "chapter": "FAST FOOD ADAPTS",
+   "vis": {
+    "type": "cards",
+    "title": "How US chains are adapting",
+    "title_jp": "米国のチェーンの対応",
+    "items": [
+     {
+      "title": "McDonald's",
+      "jp": "マクドナルド",
+      "value": "Protein",
+      "note": "+ portion flexibility",
+      "color": "red"
+     },
+     {
+      "title": "KFC",
+      "jp": "ケンタッキー",
+      "value": "Snack size",
+      "note": "'snackable' portions",
+      "color": "amber"
+     },
+     {
+      "title": "Burger King",
+      "jp": "バーガーキング",
+      "value": "Mini Whopper",
+      "note": "bite-sized test",
+      "color": "navy"
+     },
+     {
+      "title": "Shake Shack",
+      "jp": "シェイク・シャック",
+      "value": "No bun",
+      "note": "lettuce-wrapped patties",
+      "color": "green"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Fast-food chains are already adapting.",
+     "jp": "ファストフード各社は、すでに対応を始めています。",
+     "hl": [
+      "adapting",
+      "対応"
+     ],
+     "start": 97.473,
+     "end": 99.541,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "McDonald's plans protein-rich items and more flexible portion sizes.",
+     "jp": "マクドナルドは、高たんぱくの商品や選べる量を打ち出します。",
+     "hl": [
+      "portion sizes",
+      "量"
+     ],
+     "start": 100.191,
+     "end": 104.609,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "KFC now sells smaller, snack-sized portions.",
+     "jp": "ケンタッキーは、小さなスナックサイズを売っています。",
+     "hl": [
+      "snack-sized",
+      "スナックサイズ"
+     ],
+     "start": 105.259,
+     "end": 108.388,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "Burger King is testing a bite-sized Whopper.",
+     "jp": "バーガーキングは、一口サイズのワッパーを試しています。",
+     "hl": [
+      "bite-sized",
+      "一口サイズ"
+     ],
+     "start": 109.037,
+     "end": 111.523,
+     "audio": "04_03.wav"
+    },
+    {
+     "en": "Shake Shack offers beef patties wrapped in lettuce instead of a bun.",
+     "jp": "シェイク・シャックは、パンの代わりにレタスで包んだパティを出しています。",
+     "hl": [
+      "instead of a bun",
+      "パンの代わり"
+     ],
+     "start": 112.173,
+     "end": 115.846,
+     "audio": "04_04.wav"
+    },
+    {
+     "en": "Smaller bites and more protein are the new selling points.",
+     "jp": "小さめの量と、たんぱく質の多さが新しい売りです。",
+     "hl": [
+      "selling points",
+      "売り"
+     ],
+     "start": 116.496,
+     "end": 119.678,
+     "audio": "04_05.wav"
+    }
+   ],
+   "start": 96.873,
+   "end": 120.678
+  },
+  {
+   "id": "quote",
+   "chapter": "THE END OF 'MAXI'",
+   "vis": {
+    "type": "quote",
+    "text": "…everything maxi. Now the volume is over.",
+    "jp": "何でも特大。でも、量の時代は終わった",
+    "by": "Sandrine Doppler, food industry analyst, to AFP (Dec 2026)"
+   },
+   "beats": [
+    {
+     "en": "For decades, fast food sold bigger fries, bigger drinks and bigger burgers.",
+     "jp": "何十年も、ファストフードは大きなポテト、大きな飲み物、大きなバーガーを売ってきました。",
+     "hl": [
+      "bigger",
+      "大きな"
+     ],
+     "start": 121.278,
+     "end": 125.969,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "One food analyst told AFP that era is ending.",
+     "jp": "ある食品アナリストはAFPに、その時代は終わりつつあると話しました。",
+     "hl": [
+      "era is ending",
+      "時代は終わり"
+     ],
+     "start": 126.619,
+     "end": 129.849,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "In her words, now the volume is over.",
+     "jp": "彼女の言葉では「量の時代は終わった」。",
+     "hl": [
+      "the volume is over",
+      "量の時代は終わった"
+     ],
+     "start": 130.499,
+     "end": 132.719,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "Companies may need to sell less food, but better food.",
+     "jp": "企業は、量は少なくても質の高い食べ物を売る必要があるかもしれません。",
+     "hl": [
+      "less food, but better",
+      "量は少なくても質の高い"
+     ],
+     "start": 133.369,
+     "end": 136.437,
+     "audio": "05_03.wav"
+    }
+   ],
+   "start": 120.678,
+   "end": 137.437
+  },
+  {
+   "id": "japan",
+   "chapter": "AND JAPAN?",
+   "vis": {
+    "type": "map",
+    "title": "GLP-1 drugs: fast spread vs careful approach",
+    "title_jp": "GLP-1薬:急速に広がる米国、慎重な日本",
+    "markers": [
+     {
+      "label": "US: ~40M users (AFP)",
+      "jp": "米国",
+      "lat": 39,
+      "lon": -98,
+      "color": "red"
+     },
+     {
+      "label": "Japan: strict rules",
+      "jp": "日本",
+      "lat": 36,
+      "lon": 138,
+      "color": "navy",
+      "dx": -330,
+      "dy": -70
+     }
+    ],
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "What about Japan?",
+     "jp": "では、日本はどうでしょうか。",
+     "hl": [
+      "Japan",
+      "日本"
+     ],
+     "start": 138.037,
+     "end": 139.043,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "In the US, the drugs spread fast, with TV ads everywhere.",
+     "jp": "米国では、テレビCMも多く、急速に広がりました。",
+     "hl": [
+      "spread fast",
+      "急速に広がり"
+     ],
+     "start": 139.693,
+     "end": 143.465,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "In Japan, insurance covers obesity treatment only under strict conditions.",
+     "jp": "日本では、肥満症の治療が保険の対象になるのは厳しい条件のときだけです。",
+     "hl": [
+      "strict conditions",
+      "厳しい条件"
+     ],
+     "start": 144.115,
+     "end": 148.992,
+     "audio": "06_02.wav"
+    },
+    {
+     "en": "The health ministry warns against using diabetes drugs just to lose weight.",
+     "jp": "厚生労働省は、糖尿病の薬をやせる目的だけで使わないよう呼びかけています。",
+     "hl": [
+      "warns against",
+      "呼びかけて"
+     ],
+     "start": 149.642,
+     "end": 154.261,
+     "audio": "06_03.wav"
+    },
+    {
+     "en": "A Marubeni research report calls Japan's spread somewhat conservative.",
+     "jp": "丸紅経済研究所のレポートは、日本での広がりを「やや保守的」としています。",
+     "hl": [
+      "conservative",
+      "保守的"
+     ],
+     "start": 154.911,
+     "end": 159.527,
+     "audio": "06_04.wav"
+    }
+   ],
+   "start": 137.437,
+   "end": 160.527
+  },
+  {
+   "id": "meaning",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What it means at work",
+    "title_jp": "仕事で考えたいこと",
+    "items": [
+     {
+      "title": "Watch US sales",
+      "jp": "米国事業の数字を見る",
+      "color": "navy"
+     },
+     {
+      "title": "Smaller sizes",
+      "jp": "小さいサイズを用意",
+      "color": "amber"
+     },
+     {
+      "title": "More protein",
+      "jp": "たんぱく質・健康軸",
+      "color": "green"
+     },
+     {
+      "title": "Track the shift",
+      "jp": "変化を早くつかむ",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く人にとって、どんな意味があるでしょうか。",
+     "hl": [
+      "working in Japan",
+      "日本で働く人"
+     ],
+     "start": 161.127,
+     "end": 163.466,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "If your company sells food in the US, watch those numbers closely.",
+     "jp": "米国で食品を売る会社なら、その数字をよく見ておきましょう。",
+     "hl": [
+      "watch those numbers",
+      "数字をよく見て"
+     ],
+     "start": 164.116,
+     "end": 168.043,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "Smaller sizes and snack packs may sell better than big ones.",
+     "jp": "大きいサイズより、小さいサイズや小分けが売れるかもしれません。",
+     "hl": [
+      "Smaller sizes",
+      "小さいサイズ"
+     ],
+     "start": 168.693,
+     "end": 172.329,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "Protein, yogurt and fruit are growing categories.",
+     "jp": "たんぱく質やヨーグルト、果物は伸びている分野です。",
+     "hl": [
+      "growing categories",
+      "伸びている分野"
+     ],
+     "start": 172.979,
+     "end": 175.849,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "And the same shift could reach Japan later, so track it early.",
+     "jp": "同じ変化が、いずれ日本に来るかもしれません。早めにつかみましょう。",
+     "hl": [
+      "track it early",
+      "早めにつかみ"
+     ],
+     "start": 176.499,
+     "end": 179.858,
+     "audio": "07_04.wav"
+    }
+   ],
+   "start": 160.527,
+   "end": 180.858
+  },
+  {
+   "id": "other",
+   "chapter": "THE OTHER SIDE",
+   "vis": {
+    "type": "cards",
+    "title": "The other side",
+    "title_jp": "別の見方",
+    "items": [
+     {
+      "title": "Still loyal",
+      "jp": "今も来店",
+      "value": "84%",
+      "note": "of US GLP-1 households still eat at McDonald's (McDonald's)",
+      "color": "navy"
+     },
+     {
+      "title": "Some users stop",
+      "jp": "やめる人も",
+      "value": "~1/3",
+      "note": "stopped during the Cornell study",
+      "color": "amber"
+     },
+     {
+      "title": "Marketing?",
+      "jp": "宣伝だけ?",
+      "value": "Protein",
+      "note": "a dietitian calls it 'a shrewd marketing tactic'",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "But there's another side to the story.",
+     "jp": "でも、別の見方もあります。",
+     "hl": [
+      "another side",
+      "別の見方"
+     ],
+     "start": 181.458,
+     "end": 183.175,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "McDonald's says 84 percent of US households with a user still eat there.",
+     "jp": "マクドナルドによると、利用者のいる米国の世帯の84%は今も来店しています。",
+     "hl": [
+      "84 percent",
+      "84%"
+     ],
+     "start": 183.825,
+     "end": 188.72,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "About a third of users in the Cornell study stopped taking the drugs.",
+     "jp": "コーネル大学の研究では、利用者の約3分の1が途中でやめました。",
+     "hl": [
+      "a third",
+      "約3分の1"
+     ],
+     "start": 189.37,
+     "end": 193.179,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "After that, their shopping became slightly less healthy again.",
+     "jp": "やめた後、買い物は少し不健康な方向に戻りました。",
+     "hl": [
+      "less healthy",
+      "不健康"
+     ],
+     "start": 193.829,
+     "end": 196.964,
+     "audio": "08_03.wav"
+    },
+    {
+     "en": "And one dietitian calls the new protein menus a shrewd marketing tactic.",
+     "jp": "ある栄養士は、新しい高たんぱくメニューを「抜け目ない宣伝戦略」と呼びます。",
+     "hl": [
+      "marketing tactic",
+      "宣伝戦略"
+     ],
+     "start": 197.614,
+     "end": 202.274,
+     "audio": "08_04.wav"
+    },
+    {
+     "en": "So the shift is real, but its size is still uncertain.",
+     "jp": "変化は本物ですが、その大きさはまだわかりません。",
+     "hl": [
+      "still uncertain",
+      "まだわかりません"
+     ],
+     "start": 202.924,
+     "end": 205.94,
+     "audio": "08_05.wav"
+    }
+   ],
+   "start": 180.858,
+   "end": 206.94
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "cut back on",
+      "jp": "〜を減らす・控える",
+      "key": "cutting back on",
+      "ex": "Customers are cutting back on snacks and sweet drinks.",
+      "ex_jp": "お客様は、お菓子や甘い飲み物を控えています。"
+     },
+     {
+      "en": "adapt to",
+      "jp": "〜に合わせて変える・適応する",
+      "key": "adapt",
+      "ex": "We need to adapt our menu to new customer habits.",
+      "ex_jp": "お客様の新しい習慣に合わせて、メニューを変える必要があります。"
+     },
+     {
+      "en": "a shift in demand",
+      "jp": "需要の変化",
+      "key": "shift in demand",
+      "ex": "We're seeing a shift in demand toward smaller sizes.",
+      "ex_jp": "小さいサイズへの需要の変化が見えています。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 207.54,
+     "end": 209.282,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "cut back on.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "cut back on",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 209.932,
+     "end": 210.728,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 211.378,
+     "end": 213.878,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "Customers are cutting back on snacks and sweet drinks.",
+     "jp": "お客様は、お菓子や甘い飲み物を控えています。",
+     "hl": [
+      "cutting back on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 214.528,
+     "end": 217.346,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "Customers are cutting back on snacks and sweet drinks.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "cutting back on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 217.996,
+     "end": 220.814,
+     "audio": "09_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 221.464,
+     "end": 224.464,
+     "audio": "09_05.wav"
+    },
+    {
+     "en": "adapt to.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "adapt to",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 225.114,
+     "end": 225.901,
+     "audio": "09_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 226.551,
+     "end": 229.051,
+     "audio": "09_07.wav"
+    },
+    {
+     "en": "We need to adapt our menu to new customer habits.",
+     "jp": "お客様の新しい習慣に合わせて、メニューを変える必要があります。",
+     "hl": [
+      "adapt",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 229.701,
+     "end": 232.712,
+     "audio": "09_08.wav"
+    },
+    {
+     "en": "We need to adapt our menu to new customer habits.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "adapt",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 233.362,
+     "end": 236.372,
+     "audio": "09_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 237.022,
+     "end": 240.022,
+     "audio": "09_10.wav"
+    },
+    {
+     "en": "a shift in demand.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "a shift in demand",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 240.672,
+     "end": 241.702,
+     "audio": "09_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 242.352,
+     "end": 244.852,
+     "audio": "09_12.wav"
+    },
+    {
+     "en": "We're seeing a shift in demand toward smaller sizes.",
+     "jp": "小さいサイズへの需要の変化が見えています。",
+     "hl": [
+      "shift in demand",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 245.502,
+     "end": 248.436,
+     "audio": "09_13.wav"
+    },
+    {
+     "en": "We're seeing a shift in demand toward smaller sizes.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "shift in demand",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 249.086,
+     "end": 252.02,
+     "audio": "09_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 252.67,
+     "end": 255.67,
+     "audio": "09_15.wav"
+    }
+   ],
+   "start": 206.94,
+   "end": 256.67
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "cut back on",
+     "adapt to",
+     "a shift in demand"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 257.27,
+     "end": 260.244,
+     "audio": "10_00.wav"
+    }
+   ],
+   "start": 256.67,
+   "end": 261.244
+  }
+ ],
+ "total": 261.244,
+ "portrait": null
+}

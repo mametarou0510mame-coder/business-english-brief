@@ -1,0 +1,1174 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Global M&A in 2026",
+    "value": 5.61,
+    "decimals": 2,
+    "prefix": "$",
+    "suffix": "tn",
+    "tag": "+9%",
+    "sub": "2026年の世界のM&A(合併・買収)の総額",
+    "src": "Source: Mergermarket (data to Dec 15, 2026)",
+    "art": "merge",
+    "art_at": 3,
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "This year, companies spent a fortune buying other companies.",
+     "jp": "今年、企業はほかの企業を買うのに巨額を使いました。",
+     "hl": [
+      "buying other companies",
+      "ほかの企業を買う"
+     ],
+     "start": 0.6,
+     "end": 3.828,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "Global M&A reached 5.61 trillion dollars, according to Mergermarket.",
+     "jp": "世界のM&Aは5.61兆ドル。マージャーマーケットの集計です。",
+     "hl": [
+      "5.61 trillion dollars",
+      "5.61兆ドル"
+     ],
+     "start": 4.478,
+     "end": 9.788,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "That is up 9 percent from last year.",
+     "jp": "去年より9%多い金額です。",
+     "hl": [
+      "9 percent",
+      "9%"
+     ],
+     "start": 10.438,
+     "end": 12.454,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "And much of that money went into a few giant deals.",
+     "jp": "しかも、その多くが一部の超大型案件に向かいました。",
+     "hl": [
+      "giant deals",
+      "超大型案件"
+     ],
+     "start": 13.104,
+     "end": 15.732,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "Today: why companies are buying, and what it means for Japan.",
+     "jp": "今日は、なぜ企業は買うのか、そして日本への意味を見ます。",
+     "hl": [
+      "why companies are buying",
+      "なぜ企業は買うのか"
+     ],
+     "start": 16.382,
+     "end": 19.834,
+     "audio": "00_04.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 20.834
+  },
+  {
+   "id": "record",
+   "chapter": "A RECORD?",
+   "vis": {
+    "type": "bars",
+    "title": "Global M&A value ($ trillion)",
+    "title_jp": "世界のM&A総額(兆ドル)",
+    "items": [
+     {
+      "label": "2021",
+      "value": 6.0,
+      "display": "$6.0tn",
+      "color": "muted"
+     },
+     {
+      "label": "2025",
+      "value": 5.15,
+      "display": "~$5.1tn",
+      "color": "navy"
+     },
+     {
+      "label": "2026",
+      "value": 5.61,
+      "display": "$5.61tn",
+      "color": "red"
+     }
+    ],
+    "note": "Source: Mergermarket. 2025 calculated from the +9% change.",
+    "at": [
+     1,
+     3,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Is this a record? Not quite.",
+     "jp": "過去最高でしょうか? 実は、少し届きません。",
+     "hl": [
+      "Not quite",
+      "少し届きません"
+     ],
+     "start": 21.434,
+     "end": 23.143,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "The all-time high is still 2021, at about 6 trillion dollars.",
+     "jp": "過去最高は今も2021年、約6兆ドルです。",
+     "hl": [
+      "all-time high",
+      "過去最高"
+     ],
+     "start": 23.793,
+     "end": 28.129,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "Back then, interest rates were near zero and money was cheap.",
+     "jp": "当時は金利がほぼゼロで、お金を借りやすい時代でした。",
+     "hl": [
+      "near zero",
+      "ほぼゼロ"
+     ],
+     "start": 28.779,
+     "end": 32.278,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "This year, rates are much higher, but companies kept buying.",
+     "jp": "今年は金利がずっと高いのに、企業は買い続けました。",
+     "hl": [
+      "kept buying",
+      "買い続けました"
+     ],
+     "start": 32.928,
+     "end": 36.212,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "Bain and Company counts it differently and sees a 16 percent jump.",
+     "jp": "ベイン・アンド・カンパニーの集計では、16%の増加です。",
+     "hl": [
+      "16 percent",
+      "16%"
+     ],
+     "start": 36.862,
+     "end": 41.096,
+     "audio": "01_04.wav"
+    }
+   ],
+   "start": 20.834,
+   "end": 42.096
+  },
+  {
+   "id": "mega",
+   "chapter": "FEWER, BIGGER",
+   "vis": {
+    "type": "cards",
+    "title": "Fewer deals, bigger deals",
+    "title_jp": "件数は減り、1件が大きくなった",
+    "items": [
+     {
+      "title": "All deals",
+      "jp": "案件の総数",
+      "value": "41,868",
+      "note": "−5% vs 2025",
+      "color": "navy"
+     },
+     {
+      "title": "Megadeals",
+      "jp": "超大型案件",
+      "value": "77",
+      "note": "worth $1.91tn",
+      "color": "red"
+     },
+     {
+      "title": "Megadeal share",
+      "jp": "金額に占める割合",
+      "value": "~1/3",
+      "note": "of total value",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Here is the strange part.",
+     "jp": "ここが不思議なところです。",
+     "hl": [
+      "strange part",
+      "不思議なところ"
+     ],
+     "start": 42.696,
+     "end": 43.975,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "The number of deals actually fell 5 percent, to about 42,000.",
+     "jp": "案件の数は、実は5%減って約4万2千件。",
+     "hl": [
+      "fell 5 percent",
+      "5%減って"
+     ],
+     "start": 44.625,
+     "end": 49.035,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "But just 77 megadeals added up to 1.91 trillion dollars.",
+     "jp": "でも、わずか77件の超大型案件で1.91兆ドル。",
+     "hl": [
+      "77 megadeals",
+      "77件の超大型案件"
+     ],
+     "start": 49.685,
+     "end": 54.329,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "That is about one third of all the money.",
+     "jp": "全体の金額の、およそ3分の1です。",
+     "hl": [
+      "one third",
+      "3分の1"
+     ],
+     "start": 54.979,
+     "end": 56.906,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "So, fewer deals, but much bigger ones.",
+     "jp": "件数は減り、1件ずつが大きくなったのです。",
+     "hl": [
+      "much bigger",
+      "大きくなった"
+     ],
+     "start": 57.556,
+     "end": 59.679,
+     "audio": "02_04.wav"
+    }
+   ],
+   "start": 42.096,
+   "end": 60.679
+  },
+  {
+   "id": "why",
+   "chapter": "WHY BUY?",
+   "vis": {
+    "type": "flow",
+    "title": "Why buy instead of build?",
+    "title_jp": "なぜ自分で作らず、買うのか",
+    "items": [
+     {
+      "title": "Speed",
+      "jp": "時間を買う",
+      "color": "navy"
+     },
+     {
+      "title": "AI",
+      "jp": "技術・人材・設備",
+      "color": "navy"
+     },
+     {
+      "title": "Power",
+      "jp": "電力を確保する",
+      "color": "navy"
+     },
+     {
+      "title": "Scale",
+      "jp": "規模で勝つ",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "So why are companies buying, not building?",
+     "jp": "では、なぜ自分で作らずに買うのでしょう。",
+     "hl": [
+      "buying, not building",
+      "作らずに買う"
+     ],
+     "start": 61.279,
+     "end": 63.461,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "First, speed. Buying a company is faster than starting from zero.",
+     "jp": "まず速さ。ゼロから始めるより、買うほうが早い。",
+     "hl": [
+      "speed",
+      "速さ"
+     ],
+     "start": 64.111,
+     "end": 68.244,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "Second, AI. Firms want the technology, the people, and the data centers.",
+     "jp": "次にAI。技術も、人材も、データセンターもほしい。",
+     "hl": [
+      "AI",
+      "AI"
+     ],
+     "start": 68.894,
+     "end": 73.583,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "Third, power. AI data centers need huge amounts of electricity.",
+     "jp": "3つ目は電力。AIのデータセンターは大量の電気を使います。",
+     "hl": [
+      "power",
+      "電力"
+     ],
+     "start": 74.233,
+     "end": 78.456,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "And fourth, scale. Bigger firms can spread costs over more customers.",
+     "jp": "そして規模。大きな会社は、コストを多くの顧客で分けられます。",
+     "hl": [
+      "scale",
+      "規模"
+     ],
+     "start": 79.106,
+     "end": 83.57,
+     "audio": "03_04.wav"
+    }
+   ],
+   "start": 60.679,
+   "end": 84.57
+  },
+  {
+   "id": "ai",
+   "chapter": "THE AI FACTOR",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "AI-related deals in 2026",
+    "value": 466,
+    "prefix": "$",
+    "suffix": "bn",
+    "tag": "14%",
+    "sub": "AI関連のM&A(事業会社による買収額の14%)",
+    "src": "Source: Bain & Company (Dec 2026, data to Nov 15)",
+    "art": "chip",
+    "num_at": 0,
+    "tag_at": 1
+   },
+   "beats": [
+    {
+     "en": "Bain counted 466 billion dollars of AI-related deals.",
+     "jp": "ベインの集計では、AI関連の買収は4,660億ドル。",
+     "hl": [
+      "466 billion dollars",
+      "4,660億ドル"
+     ],
+     "start": 85.17,
+     "end": 89.697,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "That is 14 percent of the money in strategic deals.",
+     "jp": "事業会社による買収の金額の14%にあたります。",
+     "hl": [
+      "14 percent",
+      "14%"
+     ],
+     "start": 90.347,
+     "end": 93.495,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "Bain says AI infrastructure is the most common reason.",
+     "jp": "ベインによると、最も多い理由はAIのインフラです。",
+     "hl": [
+      "AI infrastructure",
+      "AIのインフラ"
+     ],
+     "start": 94.145,
+     "end": 97.633,
+     "audio": "04_02.wav"
+    }
+   ],
+   "start": 84.57,
+   "end": 98.633
+  },
+  {
+   "id": "grid",
+   "chapter": "AI MEETS POWER",
+   "vis": {
+    "type": "versus",
+    "title": "A $67 billion power deal",
+    "title_jp": "670億ドルの電力会社の買収(2026年5月発表)",
+    "left": {
+     "title": "NextEra",
+     "jp": "ネクステラ(買う側)",
+     "value": "Buyer",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Dominion",
+     "jp": "ドミニオン(買われる側)",
+     "value": "$67bn",
+     "color": "red"
+    },
+    "at": [
+     1,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "Here is one example from May.",
+     "jp": "5月の例を見てみましょう。",
+     "hl": [
+      "one example",
+      "例"
+     ],
+     "start": 99.233,
+     "end": 100.821,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "US power company NextEra agreed to buy Dominion Energy for 67 billion dollars.",
+     "jp": "米電力大手ネクステラが、ドミニオン・エナジーを670億ドルで買収することで合意。",
+     "hl": [
+      "67 billion dollars",
+      "670億ドル"
+     ],
+     "start": 101.471,
+     "end": 107.638,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "Fortune called it the largest energy deal this century.",
+     "jp": "フォーチュン誌は、今世紀最大のエネルギー買収と報じました。",
+     "hl": [
+      "largest energy deal",
+      "最大のエネルギー買収"
+     ],
+     "start": 108.288,
+     "end": 111.291,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "The reason is power demand from AI data centers.",
+     "jp": "背景には、AIデータセンターの電力需要があります。",
+     "hl": [
+      "power demand",
+      "電力需要"
+     ],
+     "start": 111.941,
+     "end": 114.914,
+     "audio": "05_03.wav"
+    }
+   ],
+   "start": 98.633,
+   "end": 115.914
+  },
+  {
+   "id": "quote",
+   "chapter": "IN THEIR WORDS",
+   "vis": {
+    "type": "quote",
+    "text": "The demand for electricity is increasing unlike anything we've seen in generations.",
+    "jp": "電力需要は、何世代も見たことのない勢いで増えている。",
+    "by": "John Ketchum, NextEra CEO (May 2026, via Fortune)"
+   },
+   "beats": [
+    {
+     "en": "NextEra's chief executive explained the deal this way.",
+     "jp": "ネクステラのCEOは、買収をこう説明しました。",
+     "hl": [
+      "chief executive",
+      "CEO"
+     ],
+     "start": 116.514,
+     "end": 119.733,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "Buying is the fastest way to get bigger and meet that demand.",
+     "jp": "需要に応えて大きくなるには、買うのが一番早いというわけです。",
+     "hl": [
+      "fastest way",
+      "一番早い"
+     ],
+     "start": 120.383,
+     "end": 123.95,
+     "audio": "06_01.wav"
+    }
+   ],
+   "start": 115.914,
+   "end": 124.95
+  },
+  {
+   "id": "abroad",
+   "chapter": "JAPAN BUYS ABROAD",
+   "vis": {
+    "type": "map",
+    "title": "Japanese buyers go abroad",
+    "title_jp": "海外で大きく買う日本企業",
+    "markers": [
+     {
+      "label": "Japan",
+      "jp": "日本",
+      "lat": 36,
+      "lon": 138,
+      "color": "red"
+     },
+     {
+      "label": "Air Lease",
+      "jp": "米・航空機リース",
+      "lat": 34.1,
+      "lon": -118.4,
+      "color": "navy",
+      "dx": -40,
+      "dy": -20
+     },
+     {
+      "label": "Aethon",
+      "jp": "米・天然ガス",
+      "lat": 32.8,
+      "lon": -96.8,
+      "color": "navy",
+      "dy": 60
+     },
+     {
+      "label": "Imperial Brands",
+      "jp": "英・たばこ",
+      "lat": 51.5,
+      "lon": -2.6,
+      "color": "amber",
+      "dx": -60,
+      "dy": -20
+     }
+    ],
+    "arcs": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "at": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "arc_at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Japanese companies are also buying big abroad.",
+     "jp": "日本企業も、海外で大きな買い物をしています。",
+     "hl": [
+      "buying big abroad",
+      "海外で大きな買い物"
+     ],
+     "start": 125.55,
+     "end": 128.446,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "A Sumitomo-led group agreed to buy US aircraft lessor Air Lease for 27.5 billion dollars.",
+     "jp": "住友系の企業連合は、米航空機リースのエアリースを275億ドルで買収へ。",
+     "hl": [
+      "27.5 billion dollars",
+      "275億ドル"
+     ],
+     "start": 129.096,
+     "end": 136.346,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "Mitsubishi Corporation agreed to buy US gas company Aethon for 7.5 billion dollars.",
+     "jp": "三菱商事は、米ガス会社エーソンを75億ドルで買収へ。",
+     "hl": [
+      "7.5 billion dollars",
+      "75億ドル"
+     ],
+     "start": 136.996,
+     "end": 143.908,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "In December, Japan Tobacco and Altria joined forces to bid for Imperial Brands.",
+     "jp": "12月には、JTと米アルトリアが手を組み、英インペリアル・ブランズに買収を提案。",
+     "hl": [
+      "joined forces",
+      "手を組み"
+     ],
+     "start": 144.558,
+     "end": 149.849,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "Reuters reported that Imperial's board rejected it as too low.",
+     "jp": "ロイターによると、インペリアルの取締役会は「安すぎる」と拒否しました。",
+     "hl": [
+      "rejected",
+      "拒否"
+     ],
+     "start": 150.499,
+     "end": 154.155,
+     "audio": "07_04.wav"
+    },
+    {
+     "en": "Under UK rules, Altria must make a firm offer or walk away by December 24.",
+     "jp": "英国のルールで、アルトリアは12月24日までに正式提案か撤退かを決めます。",
+     "hl": [
+      "walk away",
+      "撤退"
+     ],
+     "start": 154.805,
+     "end": 160.551,
+     "audio": "07_05.wav"
+    }
+   ],
+   "start": 124.95,
+   "end": 161.551
+  },
+  {
+   "id": "home",
+   "chapter": "AT HOME",
+   "vis": {
+    "type": "versus",
+    "title": "Two different markets in 2026",
+    "title_jp": "2026年、世界と日本で逆の動き",
+    "left": {
+     "title": "World",
+     "jp": "世界のM&A",
+     "value": "+9%",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Japan",
+     "jp": "日本のM&A",
+     "value": "−36%",
+     "color": "red"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "But inside Japan, the picture is very different.",
+     "jp": "ところが日本国内では、様子がまったく違います。",
+     "hl": [
+      "very different",
+      "まったく違います"
+     ],
+     "start": 162.151,
+     "end": 165.052,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "Mergermarket says M&A in Japan fell 36 percent this year.",
+     "jp": "マージャーマーケットによると、日本のM&Aは今年36%減りました。",
+     "hl": [
+      "fell 36 percent",
+      "36%減り"
+     ],
+     "start": 165.702,
+     "end": 170.367,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "Bain says domestic deals in Japan and China dried up.",
+     "jp": "ベインは、日本と中国で国内の再編が止まったと見ています。",
+     "hl": [
+      "dried up",
+      "止まった"
+     ],
+     "start": 171.017,
+     "end": 174.394,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "Big buys abroad, but fewer deals at home.",
+     "jp": "海外では大きく買い、国内の案件は減っている。",
+     "hl": [
+      "fewer deals at home",
+      "国内の案件は減って"
+     ],
+     "start": 175.044,
+     "end": 177.368,
+     "audio": "08_03.wav"
+    }
+   ],
+   "start": 161.551,
+   "end": 178.368
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR US",
+   "vis": {
+    "type": "cards",
+    "title": "What it means for you",
+    "title_jp": "私たちへの意味",
+    "items": [
+     {
+      "title": "If you buy",
+      "jp": "会社が買う側なら",
+      "value": "Integration",
+      "note": "merging teams in English",
+      "color": "navy"
+     },
+     {
+      "title": "If you are bought",
+      "jp": "会社が買われる側なら",
+      "value": "New owner",
+      "note": "new rules and reports",
+      "color": "red"
+     },
+     {
+      "title": "Skill in demand",
+      "jp": "求められる力",
+      "value": "Numbers",
+      "note": "explain them in English",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く私たちにとって、どんな意味があるでしょう。",
+     "hl": [
+      "working in Japan",
+      "日本で働く"
+     ],
+     "start": 178.968,
+     "end": 181.306,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "If your company buys abroad, you may join integration meetings in English.",
+     "jp": "会社が海外企業を買えば、英語での統合会議に出ることになるかもしれません。",
+     "hl": [
+      "integration meetings",
+      "統合会議"
+     ],
+     "start": 181.956,
+     "end": 186.26,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "If your company is bought, you may report to a new owner overseas.",
+     "jp": "会社が買われれば、海外の新しい親会社に報告することになるかもしれません。",
+     "hl": [
+      "new owner",
+      "新しい親会社"
+     ],
+     "start": 186.91,
+     "end": 190.535,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "Either way, explaining numbers clearly in English becomes a real skill.",
+     "jp": "どちらでも、数字を英語でわかりやすく説明する力が武器になります。",
+     "hl": [
+      "explaining numbers",
+      "数字を説明する"
+     ],
+     "start": 191.185,
+     "end": 195.213,
+     "audio": "09_03.wav"
+    }
+   ],
+   "start": 178.368,
+   "end": 196.213
+  },
+  {
+   "id": "views",
+   "chapter": "TWO VIEWS",
+   "vis": {
+    "type": "versus",
+    "title": "Smart move or costly bet?",
+    "title_jp": "賢い一手か、高くつく賭けか",
+    "left": {
+     "title": "Smart move",
+     "jp": "成長への近道",
+     "value": "Fast",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Costly bet",
+     "jp": "高値づかみの危険",
+     "value": "Risky",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Not everyone thinks this boom is healthy.",
+     "jp": "このブームを健全だと思わない人もいます。",
+     "hl": [
+      "healthy",
+      "健全"
+     ],
+     "start": 196.813,
+     "end": 198.885,
+     "audio": "10_00.wav"
+    },
+    {
+     "en": "Supporters say buying is the fastest way to grow in the AI era.",
+     "jp": "賛成派は、AI時代に成長する一番の近道だと言います。",
+     "hl": [
+      "fastest way to grow",
+      "成長する一番の近道"
+     ],
+     "start": 199.535,
+     "end": 203.284,
+     "audio": "10_01.wav"
+    },
+    {
+     "en": "Critics say big deals often cost too much and are hard to combine.",
+     "jp": "批判的な人は、大型買収は高くつき、統合も難しいと言います。",
+     "hl": [
+      "cost too much",
+      "高くつき"
+     ],
+     "start": 203.934,
+     "end": 207.847,
+     "audio": "10_02.wav"
+    },
+    {
+     "en": "Axios noted that a few giant deals may hide a quieter market.",
+     "jp": "アクシオスは、一部の巨大案件が市場の停滞を隠しているかもしれないと指摘。",
+     "hl": [
+      "quieter market",
+      "市場の停滞"
+     ],
+     "start": 208.497,
+     "end": 212.411,
+     "audio": "10_03.wav"
+    },
+    {
+     "en": "The real test is not the deal, but what happens after it.",
+     "jp": "本当の勝負は買収そのものではなく、その後です。",
+     "hl": [
+      "what happens after",
+      "その後"
+     ],
+     "start": 213.061,
+     "end": 216.263,
+     "audio": "10_04.wav"
+    }
+   ],
+   "start": 196.213,
+   "end": 217.263
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "join forces",
+      "jp": "手を組む",
+      "key": "join forces",
+      "ex": "Let's join forces with the sales team on this launch.",
+      "ex_jp": "この新商品の発売は、営業チームと手を組みましょう。"
+     },
+     {
+      "en": "walk away",
+      "jp": "(交渉から)手を引く",
+      "key": "walk away",
+      "ex": "If they raise the price again, we should walk away.",
+      "ex_jp": "また値上げしてくるなら、手を引くべきです。"
+     },
+     {
+      "en": "scale up",
+      "jp": "規模を拡大する",
+      "key": "scale up",
+      "ex": "We need to scale up production before spring.",
+      "ex_jp": "春までに生産の規模を拡大する必要があります。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 217.863,
+     "end": 219.608,
+     "audio": "11_00.wav"
+    },
+    {
+     "en": "join forces.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "join forces",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 220.258,
+     "end": 221.202,
+     "audio": "11_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 221.852,
+     "end": 224.352,
+     "audio": "11_02.wav"
+    },
+    {
+     "en": "Let's join forces with the sales team on this launch.",
+     "jp": "この新商品の発売は、営業チームと手を組みましょう。",
+     "hl": [
+      "join forces",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 225.002,
+     "end": 227.619,
+     "audio": "11_03.wav"
+    },
+    {
+     "en": "Let's join forces with the sales team on this launch.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "join forces",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 228.269,
+     "end": 230.886,
+     "audio": "11_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 231.536,
+     "end": 234.536,
+     "audio": "11_05.wav"
+    },
+    {
+     "en": "walk away.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "walk away",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 235.186,
+     "end": 235.904,
+     "audio": "11_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 236.554,
+     "end": 239.054,
+     "audio": "11_07.wav"
+    },
+    {
+     "en": "If they raise the price again, we should walk away.",
+     "jp": "また値上げしてくるなら、手を引くべきです。",
+     "hl": [
+      "walk away",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 239.704,
+     "end": 242.246,
+     "audio": "11_08.wav"
+    },
+    {
+     "en": "If they raise the price again, we should walk away.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "walk away",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 242.896,
+     "end": 245.439,
+     "audio": "11_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 246.089,
+     "end": 249.089,
+     "audio": "11_10.wav"
+    },
+    {
+     "en": "scale up.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "scale up",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 249.739,
+     "end": 250.423,
+     "audio": "11_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 251.073,
+     "end": 253.573,
+     "audio": "11_12.wav"
+    },
+    {
+     "en": "We need to scale up production before spring.",
+     "jp": "春までに生産の規模を拡大する必要があります。",
+     "hl": [
+      "scale up",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 254.223,
+     "end": 256.466,
+     "audio": "11_13.wav"
+    },
+    {
+     "en": "We need to scale up production before spring.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "scale up",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 257.116,
+     "end": 259.359,
+     "audio": "11_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 260.009,
+     "end": 263.009,
+     "audio": "11_15.wav"
+    }
+   ],
+   "start": 217.263,
+   "end": 264.009
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "join forces",
+     "walk away",
+     "scale up"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 264.609,
+     "end": 267.583,
+     "audio": "12_00.wav"
+    }
+   ],
+   "start": 264.009,
+   "end": 268.583
+  }
+ ],
+ "total": 268.583,
+ "portrait": null
+}

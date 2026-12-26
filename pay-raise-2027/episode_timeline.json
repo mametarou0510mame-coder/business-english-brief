@@ -1,0 +1,1024 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Rengo's pay-raise target for 2027",
+    "value": 6,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "%",
+    "tag": "at least 5%",
+    "sub": "連合の2027年春闘の要求目安(定期昇給分を含む)",
+    "src": "Source: Rengo 2027 shunto policy (Dec 2, 2026)",
+    "art": "payslip",
+    "art_label": "2027",
+    "num_at": 2,
+    "tag_at": 3
+   },
+   "beats": [
+    {
+     "en": "Every spring, Japanese companies and unions talk about pay.",
+     "jp": "毎年春、日本の会社と労働組合は給料について話し合います。",
+     "hl": [
+      "talk about pay",
+      "給料について話し合う"
+     ],
+     "start": 0.6,
+     "end": 4.281,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "It's called shunto, the spring wage talks.",
+     "jp": "「春闘」、春の賃金交渉です。",
+     "hl": [
+      "spring wage talks",
+      "春の賃金交渉"
+     ],
+     "start": 4.931,
+     "end": 7.344,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "For 2027, Japan's biggest union group is asking for around 6%.",
+     "jp": "2027年、日本最大の労働組合の団体は、6%前後を求めています。",
+     "hl": [
+      "around 6%",
+      "6%前後"
+     ],
+     "start": 7.994,
+     "end": 13.322,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "And it calls 5% the minimum line.",
+     "jp": "そして、5%を「最低ライン」と呼んでいます。",
+     "hl": [
+      "minimum line",
+      "最低ライン"
+     ],
+     "start": 13.972,
+     "end": 16.174,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "Today: why Japan is pushing pay up, and who can keep up.",
+     "jp": "今日は、なぜ日本が賃上げを進めるのか、誰がついていけるのかの話です。",
+     "hl": [
+      "pushing pay up",
+      "賃上げを進める"
+     ],
+     "start": 16.824,
+     "end": 20.233,
+     "audio": "00_04.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 21.233
+  },
+  {
+   "id": "demand",
+   "chapter": "WHAT THEY WANT",
+   "vis": {
+    "type": "cards",
+    "title": "Rengo's 2027 demands",
+    "title_jp": "連合の2027年春闘の方針",
+    "items": [
+     {
+      "title": "Total raise",
+      "jp": "賃上げ全体",
+      "value": "6%",
+      "note": "at least 5%",
+      "color": "red"
+     },
+     {
+      "title": "Base pay",
+      "jp": "ベースアップ",
+      "value": "4%",
+      "note": "at least 3%",
+      "color": "navy"
+     },
+     {
+      "title": "Small firms",
+      "jp": "中小の組合",
+      "value": "6%+",
+      "note": "and ¥20,000 or more",
+      "color": "navy"
+     },
+     {
+      "title": "Part-timers",
+      "jp": "有期・パート",
+      "value": "¥1,500",
+      "note": "per hour, at 5 years' experience",
+      "color": "green"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Rengo decided its plan on December 2.",
+     "jp": "連合は、12月2日に方針を決めました。",
+     "hl": [
+      "December 2",
+      "12月2日"
+     ],
+     "start": 21.833,
+     "end": 24.322,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "The total raise target is around 6%, including regular step-ups.",
+     "jp": "定期昇給分を含む賃上げ全体で、6%前後が目安です。",
+     "hl": [
+      "regular step-ups",
+      "定期昇給分"
+     ],
+     "start": 24.972,
+     "end": 29.531,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "The base pay part alone is around 4%.",
+     "jp": "ベースアップ分だけでは、4%前後です。",
+     "hl": [
+      "base pay",
+      "ベースアップ"
+     ],
+     "start": 30.181,
+     "end": 32.8,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "Unions at smaller firms should ask for 6% and at least 20,000 yen.",
+     "jp": "中小の組合は、6%以上かつ2万円以上を求めます。",
+     "hl": [
+      "smaller firms",
+      "中小"
+     ],
+     "start": 33.45,
+     "end": 38.314,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "For part-time workers, the goal is 1,500 yen an hour.",
+     "jp": "パートなどの働き手には、時給1,500円を目指します。",
+     "hl": [
+      "1,500 yen",
+      "1,500円"
+     ],
+     "start": 38.964,
+     "end": 43.11,
+     "audio": "01_04.wav"
+    }
+   ],
+   "start": 21.233,
+   "end": 44.11
+  },
+  {
+   "id": "history",
+   "chapter": "WHERE WE ARE",
+   "vis": {
+    "type": "bars",
+    "title": "Average pay raise in shunto (%)",
+    "title_jp": "春闘の賃上げ率(連合の最終集計・%)",
+    "items": [
+     {
+      "label": "2025",
+      "value": 5.25,
+      "display": "5.25%",
+      "color": "navy"
+     },
+     {
+      "label": "2026",
+      "value": 5.01,
+      "display": "5.01%",
+      "color": "navy"
+     },
+     {
+      "label": "2027 target",
+      "value": 6.0,
+      "display": "6%",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ],
+    "note": "Source: Rengo final tallies via Jiji Press; 2027 = Rengo target"
+   },
+   "beats": [
+    {
+     "en": "How big were recent raises?",
+     "jp": "最近の賃上げは、どのくらいだったのでしょう?",
+     "hl": [
+      "recent raises",
+      "最近の賃上げ"
+     ],
+     "start": 44.71,
+     "end": 46.277,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "In 2025, the average raise was 5.25%.",
+     "jp": "2025年の平均の賃上げ率は、5.25%でした。",
+     "hl": [
+      "5.25%",
+      "5.25%"
+     ],
+     "start": 46.927,
+     "end": 51.218,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "In 2026, it was 5.01%, the third year in a row above 5%.",
+     "jp": "2026年は5.01%。3年連続の5%超えです。",
+     "hl": [
+      "third year in a row",
+      "3年連続"
+     ],
+     "start": 51.868,
+     "end": 58.208,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "Now unions want to go higher, to around 6%.",
+     "jp": "今、組合はさらに高い6%前後を目指しています。",
+     "hl": [
+      "go higher",
+      "さらに高い"
+     ],
+     "start": 58.858,
+     "end": 61.963,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "But at small firms, the 2026 raise was only 4.69%.",
+     "jp": "でも中小では、2026年の賃上げは4.69%にとどまりました。",
+     "hl": [
+      "small firms",
+      "中小"
+     ],
+     "start": 62.613,
+     "end": 67.768,
+     "audio": "02_04.wav"
+    }
+   ],
+   "start": 44.11,
+   "end": 68.768
+  },
+  {
+   "id": "share",
+   "chapter": "NOT EVERYONE",
+   "vis": {
+    "type": "share",
+    "title": "Unions that won a 5% raise in 2026",
+    "title_jp": "2026年に5%以上を勝ち取った組合",
+    "n": 100,
+    "k": 43,
+    "unit": "%",
+    "label": "of unions",
+    "sub": "5%以上の賃上げに届いた組合の割合",
+    "at": [
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "Here is the problem.",
+     "jp": "ここに問題があります。",
+     "hl": [
+      "problem",
+      "問題"
+     ],
+     "start": 69.368,
+     "end": 70.473,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "In 2026, only 43% of unions reached a 5% raise.",
+     "jp": "2026年に5%以上の賃上げに届いた組合は、43%だけでした。",
+     "hl": [
+      "only 43%",
+      "43%だけ"
+     ],
+     "start": 71.123,
+     "end": 76.55,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "More than half did not, Rengo says.",
+     "jp": "連合によると、半分以上は届きませんでした。",
+     "hl": [
+      "More than half",
+      "半分以上"
+     ],
+     "start": 77.2,
+     "end": 79.107,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "Big companies often can pay more, but many small firms find it harder.",
+     "jp": "大企業は多く払えることが多いですが、多くの中小企業には難しいのです。",
+     "hl": [
+      "find it harder",
+      "難しい"
+     ],
+     "start": 79.757,
+     "end": 83.86,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "So the gap between big and small companies is a key issue.",
+     "jp": "だから、大企業と中小企業の差が大きな課題です。",
+     "hl": [
+      "the gap",
+      "差"
+     ],
+     "start": 84.51,
+     "end": 87.849,
+     "audio": "03_04.wav"
+    }
+   ],
+   "start": 68.768,
+   "end": 88.849
+  },
+  {
+   "id": "why",
+   "chapter": "WHY 6%",
+   "vis": {
+    "type": "flow",
+    "title": "Rengo's logic",
+    "title_jp": "連合の考え方",
+    "items": [
+     {
+      "title": "Prices rise about 2%",
+      "jp": "物価が2%前後上がる",
+      "color": "navy"
+     },
+     {
+      "title": "Pay must beat prices",
+      "jp": "賃金が物価を上回る",
+      "color": "navy"
+     },
+     {
+      "title": "Real wages +1% a year",
+      "jp": "実質賃金を年1%上げる",
+      "color": "green"
+     },
+     {
+      "title": "People spend more",
+      "jp": "消費が増える",
+      "color": "red"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why does Rengo want so much?",
+     "jp": "なぜ連合は、これほど求めるのでしょう?",
+     "hl": [
+      "so much",
+      "これほど"
+     ],
+     "start": 89.449,
+     "end": 91.046,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Its plan assumes prices keep rising about 2% a year.",
+     "jp": "方針は、物価が年2%前後上がり続けると想定しています。",
+     "hl": [
+      "about 2%",
+      "2%前後"
+     ],
+     "start": 91.696,
+     "end": 95.227,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "Pay has to rise faster than prices, or people get poorer.",
+     "jp": "給料が物価より速く上がらないと、暮らしは苦しくなります。",
+     "hl": [
+      "faster than prices",
+      "物価より速く"
+     ],
+     "start": 95.877,
+     "end": 99.41,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "The goal is to keep real wages rising by 1% a year.",
+     "jp": "目標は、実質賃金を毎年1%ずつ上げ続けることです。",
+     "hl": [
+      "real wages",
+      "実質賃金"
+     ],
+     "start": 100.06,
+     "end": 103.809,
+     "audio": "04_03.wav"
+    },
+    {
+     "en": "If people feel richer, they spend more, and the economy grows.",
+     "jp": "豊かになったと感じれば消費が増え、経済が成長します。",
+     "hl": [
+      "spend more",
+      "消費が増え"
+     ],
+     "start": 104.459,
+     "end": 108.003,
+     "audio": "04_04.wav"
+    }
+   ],
+   "start": 88.849,
+   "end": 109.003
+  },
+  {
+   "id": "real",
+   "chapter": "IS IT WORKING?",
+   "vis": {
+    "type": "versus",
+    "title": "Japan, September 2026 (vs a year earlier)",
+    "title_jp": "日本 2026年9月(前年同月比)",
+    "left": {
+     "title": "Pay",
+     "jp": "名目賃金(現金給与総額)",
+     "value": "+4.4%",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Real pay",
+     "jp": "実質賃金",
+     "value": "+2.0%",
+     "color": "green"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Is it working?",
+     "jp": "うまくいっているのでしょうか?",
+     "hl": [
+      "working",
+      "うまくいって"
+     ],
+     "start": 109.603,
+     "end": 110.445,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "In September, average pay was up 4.4% from a year earlier.",
+     "jp": "9月の平均の給料は、前の年より4.4%増えました。",
+     "hl": [
+      "4.4%",
+      "4.4%"
+     ],
+     "start": 111.095,
+     "end": 115.521,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "After prices, real wages were up 2.0%.",
+     "jp": "物価の影響を除いた実質賃金は、2.0%増えました。",
+     "hl": [
+      "real wages",
+      "実質賃金"
+     ],
+     "start": 116.171,
+     "end": 119.029,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "In 2025, real wages were negative for most of the year.",
+     "jp": "2025年は、実質賃金がほとんどの月でマイナスでした。",
+     "hl": [
+      "negative",
+      "マイナス"
+     ],
+     "start": 119.679,
+     "end": 123.621,
+     "audio": "05_03.wav"
+    },
+    {
+     "en": "So, for now, pay is beating prices, government data show.",
+     "jp": "政府の統計では、今のところ給料が物価を上回っています。",
+     "hl": [
+      "beating prices",
+      "物価を上回って"
+     ],
+     "start": 124.271,
+     "end": 127.587,
+     "audio": "05_04.wav"
+    }
+   ],
+   "start": 109.003,
+   "end": 128.587
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "What to watch at work",
+    "title_jp": "職場で注目すること",
+    "items": [
+     {
+      "title": "Talks peak mid-March",
+      "jp": "3月中旬が山場",
+      "color": "navy"
+     },
+     {
+      "title": "Price talks with clients",
+      "jp": "取引先との価格交渉",
+      "color": "amber"
+     },
+     {
+      "title": "Hiring gets harder",
+      "jp": "採用がより難しく",
+      "color": "red"
+     },
+     {
+      "title": "Pay = investment",
+      "jp": "賃上げは人への投資",
+      "color": "green"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for your work?",
+     "jp": "あなたの仕事には、どんな意味があるでしょう?",
+     "hl": [
+      "your work",
+      "あなたの仕事"
+     ],
+     "start": 129.187,
+     "end": 130.633,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "Rengo expects big companies' answers to peak around March 16 to 18.",
+     "jp": "連合は、大企業の回答の山場を3月16〜18日ごろと見ています。",
+     "hl": [
+      "March 16 to 18",
+      "3月16日から18日"
+     ],
+     "start": 131.283,
+     "end": 135.993,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "Suppliers may ask you to accept higher prices, to pay for raises.",
+     "jp": "取引先から、賃上げのための値上げを求められるかもしれません。",
+     "hl": [
+      "higher prices",
+      "値上げ"
+     ],
+     "start": 136.643,
+     "end": 140.8,
+     "audio": "06_02.wav"
+    },
+    {
+     "en": "If you hire, expect starting pay to keep rising.",
+     "jp": "採用するなら、初任給は上がり続けると考えましょう。",
+     "hl": [
+      "starting pay",
+      "初任給"
+     ],
+     "start": 141.45,
+     "end": 144.336,
+     "audio": "06_03.wav"
+    },
+    {
+     "en": "Keidanren's draft plan for 2027 talks about pay as an investment in people.",
+     "jp": "経団連の2027年に向けた案は、賃上げを「人への投資」としています。",
+     "hl": [
+      "investment in people",
+      "人への投資"
+     ],
+     "start": 144.986,
+     "end": 150.628,
+     "audio": "06_04.wav"
+    }
+   ],
+   "start": 128.587,
+   "end": 151.628
+  },
+  {
+   "id": "quote",
+   "chapter": "THE OTHER VIEW",
+   "vis": {
+    "type": "quote",
+    "text": "More than half of unions did not reach 5%.",
+    "jp": "「半分以上の組合が、5%に届いていない」",
+    "by": "Akira Nindo, Rengo deputy general secretary (via JILPT, translated)"
+   },
+   "beats": [
+    {
+     "en": "Not everyone thinks 6% is realistic.",
+     "jp": "6%が現実的だと、誰もが思っているわけではありません。",
+     "hl": [
+      "realistic",
+      "現実的"
+     ],
+     "start": 152.228,
+     "end": 154.843,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "Even Rengo admits more than half of unions missed 5% this year.",
+     "jp": "連合自身も、今年は半分以上の組合が5%に届かなかったと認めています。",
+     "hl": [
+      "missed 5%",
+      "5%に届かなかった"
+     ],
+     "start": 155.493,
+     "end": 159.718,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "Small-firm unions got 4.69% in 2026, far short of their 6% target.",
+     "jp": "中小の組合は2026年に4.69%で、目標の6%に大きく届きませんでした。",
+     "hl": [
+      "far short",
+      "大きく届きません"
+     ],
+     "start": 160.368,
+     "end": 166.857,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "And households still spend a smaller share of income than before the pandemic.",
+     "jp": "そして家計は、コロナ前より収入のうち使う割合が小さいままです。",
+     "hl": [
+      "smaller share",
+      "割合が小さい"
+     ],
+     "start": 167.507,
+     "end": 172.02,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "A higher target does not guarantee higher pay for everyone.",
+     "jp": "高い目標が、全員の給料アップを約束するわけではありません。",
+     "hl": [
+      "does not guarantee",
+      "約束するわけではない"
+     ],
+     "start": 172.67,
+     "end": 176.043,
+     "audio": "07_04.wav"
+    }
+   ],
+   "start": 151.628,
+   "end": 177.043
+  },
+  {
+   "id": "views",
+   "chapter": "TWO VIEWS",
+   "vis": {
+    "type": "versus",
+    "title": "Two ways to see it",
+    "title_jp": "2つの見方",
+    "left": {
+     "title": "Hopeful view",
+     "jp": "期待する見方",
+     "value": "Momentum",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Worried view",
+     "jp": "心配する見方",
+     "value": "Gap",
+     "color": "red"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "The hopeful view: three years above 5% show that change is real.",
+     "jp": "期待する見方:3年連続の5%超えは、変化が本物だという証拠です。",
+     "hl": [
+      "change is real",
+      "変化が本物"
+     ],
+     "start": 177.643,
+     "end": 181.784,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "The worried view: small firms and part-timers may fall further behind.",
+     "jp": "心配する見方:中小企業やパートが、さらに取り残されるかもしれません。",
+     "hl": [
+      "fall further behind",
+      "さらに取り残され"
+     ],
+     "start": 182.434,
+     "end": 186.46,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "Both sides agree on one thing: raises must reach smaller companies.",
+     "jp": "両者が一致するのは、賃上げが中小企業まで届くべきだという点です。",
+     "hl": [
+      "reach smaller companies",
+      "中小企業まで届く"
+     ],
+     "start": 187.11,
+     "end": 191.216,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "Watch the first answers in mid-March.",
+     "jp": "3月中旬の最初の回答に注目です。",
+     "hl": [
+      "first answers",
+      "最初の回答"
+     ],
+     "start": 191.866,
+     "end": 193.837,
+     "audio": "08_03.wav"
+    }
+   ],
+   "start": 177.043,
+   "end": 194.837
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "put on the table",
+      "jp": "(案などを)提示する",
+      "key": "on the table",
+      "ex": "The union put a 6% pay raise on the table.",
+      "ex_jp": "組合は、6%の賃上げを提示しました。"
+     },
+     {
+      "en": "across the board",
+      "jp": "全体的に・一律に",
+      "key": "across the board",
+      "ex": "We plan to raise salaries across the board next year.",
+      "ex_jp": "来年は、全社一律で給料を上げる予定です。"
+     },
+     {
+      "en": "bridge the gap",
+      "jp": "差を埋める",
+      "key": "bridge the gap",
+      "ex": "We must bridge the gap between our pay and the market.",
+      "ex_jp": "当社の給与と市場水準の差を、埋めなければなりません。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 195.437,
+     "end": 197.183,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "put on the table.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "put on the table",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 197.833,
+     "end": 198.716,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 199.366,
+     "end": 201.866,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "The union put a 6% pay raise on the table.",
+     "jp": "組合は、6%の賃上げを提示しました。",
+     "hl": [
+      "on the table",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 202.516,
+     "end": 205.281,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "The union put a 6% pay raise on the table.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "on the table",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 205.931,
+     "end": 208.697,
+     "audio": "09_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 209.347,
+     "end": 212.347,
+     "audio": "09_05.wav"
+    },
+    {
+     "en": "across the board.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "across the board",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 212.997,
+     "end": 213.944,
+     "audio": "09_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 214.594,
+     "end": 217.094,
+     "audio": "09_07.wav"
+    },
+    {
+     "en": "We plan to raise salaries across the board next year.",
+     "jp": "来年は、全社一律で給料を上げる予定です。",
+     "hl": [
+      "across the board",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 217.744,
+     "end": 220.512,
+     "audio": "09_08.wav"
+    },
+    {
+     "en": "We plan to raise salaries across the board next year.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "across the board",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 221.162,
+     "end": 223.93,
+     "audio": "09_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 224.58,
+     "end": 227.58,
+     "audio": "09_10.wav"
+    },
+    {
+     "en": "bridge the gap.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "bridge the gap",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 228.23,
+     "end": 229.11,
+     "audio": "09_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 229.76,
+     "end": 232.26,
+     "audio": "09_12.wav"
+    },
+    {
+     "en": "We must bridge the gap between our pay and the market.",
+     "jp": "当社の給与と市場水準の差を、埋めなければなりません。",
+     "hl": [
+      "bridge the gap",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 232.91,
+     "end": 235.565,
+     "audio": "09_13.wav"
+    },
+    {
+     "en": "We must bridge the gap between our pay and the market.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "bridge the gap",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 236.215,
+     "end": 238.87,
+     "audio": "09_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 239.52,
+     "end": 242.52,
+     "audio": "09_15.wav"
+    }
+   ],
+   "start": 194.837,
+   "end": 243.52
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "put on the table",
+     "across the board",
+     "bridge the gap"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 244.12,
+     "end": 247.094,
+     "audio": "10_00.wav"
+    }
+   ],
+   "start": 243.52,
+   "end": 248.094
+  }
+ ],
+ "total": 248.094,
+ "portrait": null
+}

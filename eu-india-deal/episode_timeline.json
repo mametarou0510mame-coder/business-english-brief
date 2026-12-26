@@ -1,0 +1,1346 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "India's tariff on EU cars",
+    "value": 110,
+    "suffix": "%",
+    "tag": "→ 10%",
+    "sub": "EU製の車にかかるインドの関税(最大)",
+    "src": "Source: Council of the EU (Dec 2026)",
+    "art": "tariffcar",
+    "art_from": "110%",
+    "art_to": "10%",
+    "art_at": 3,
+    "num_at": 1,
+    "tag_at": 3
+   },
+   "beats": [
+    {
+     "en": "Imagine selling a European car in India.",
+     "jp": "欧州の車を、インドで売るとしましょう。",
+     "hl": [
+      "European car",
+      "欧州の車"
+     ],
+     "start": 0.6,
+     "end": 3.003,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "Today, the import tariff can be as high as 110 percent.",
+     "jp": "今は、輸入関税が最大110%にもなります。",
+     "hl": [
+      "110 percent",
+      "110%"
+     ],
+     "start": 3.653,
+     "end": 7.731,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "That more than doubles the cost at the border.",
+     "jp": "国境を越えるだけで、コストが2倍以上になります。",
+     "hl": [
+      "more than doubles",
+      "2倍以上"
+     ],
+     "start": 8.381,
+     "end": 10.496,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "A new trade deal cuts it to 10 percent.",
+     "jp": "新しい貿易協定で、これが10%に下がります。",
+     "hl": [
+      "10 percent",
+      "10%"
+     ],
+     "start": 11.146,
+     "end": 13.492,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "On December 16, the EU and India signed it in Brussels.",
+     "jp": "12月16日、EUとインドがブリュッセルで署名しました。",
+     "hl": [
+      "signed",
+      "署名"
+     ],
+     "start": 14.142,
+     "end": 18.021,
+     "audio": "00_04.wav"
+    },
+    {
+     "en": "Today: what changes, who wins, and what it means for Japan.",
+     "jp": "今日は、何が変わるか、誰が得をするか、日本への意味を見ます。",
+     "hl": [
+      "who wins",
+      "誰が得をする"
+     ],
+     "start": 18.671,
+     "end": 22.177,
+     "audio": "00_05.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 23.177
+  },
+  {
+   "id": "size",
+   "chapter": "HOW BIG?",
+   "vis": {
+    "type": "cards",
+    "title": "How big is this deal?",
+    "title_jp": "この協定の大きさ",
+    "items": [
+     {
+      "title": "Trade a year",
+      "jp": "年間の貿易額",
+      "value": "€180B",
+      "note": "goods + services",
+      "color": "red"
+     },
+     {
+      "title": "World population",
+      "jp": "世界の人口",
+      "value": "~25%",
+      "note": "EU + India",
+      "color": "navy"
+     },
+     {
+      "title": "World GDP",
+      "jp": "世界のGDP",
+      "value": "~1/4",
+      "note": "EU + India",
+      "color": "navy"
+     },
+     {
+      "title": "World trade",
+      "jp": "世界の貿易",
+      "value": "~1/5",
+      "note": "EU + India",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "First, how big is this deal?",
+     "jp": "まず、この協定はどれくらい大きいのでしょう?",
+     "hl": [
+      "how big",
+      "どれくらい大きい"
+     ],
+     "start": 23.777,
+     "end": 25.294,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "Trade between the two is worth about 180 billion euros a year.",
+     "jp": "両者の貿易は、年間約1,800億ユーロです。",
+     "hl": [
+      "180 billion euros",
+      "1,800億ユーロ"
+     ],
+     "start": 25.944,
+     "end": 30.535,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "Together, they have about a quarter of the world's people.",
+     "jp": "合わせると、世界の人口の約4分の1です。",
+     "hl": [
+      "a quarter",
+      "4分の1"
+     ],
+     "start": 31.185,
+     "end": 33.918,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "They also make close to a quarter of world GDP.",
+     "jp": "世界のGDPの4分の1近くも占めます。",
+     "hl": [
+      "world GDP",
+      "世界のGDP"
+     ],
+     "start": 34.568,
+     "end": 37.338,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "And almost one-fifth of world trade.",
+     "jp": "そして、世界の貿易の5分の1近くです。",
+     "hl": [
+      "one-fifth",
+      "5分の1"
+     ],
+     "start": 37.988,
+     "end": 39.884,
+     "audio": "01_04.wav"
+    }
+   ],
+   "start": 23.177,
+   "end": 40.884
+  },
+  {
+   "id": "map",
+   "chapter": "TWO GIANTS",
+   "vis": {
+    "type": "map",
+    "title": "Europe and India connect",
+    "title_jp": "欧州とインドがつながる",
+    "markers": [
+     {
+      "label": "EU",
+      "jp": "ブリュッセル",
+      "lat": 50.8,
+      "lon": 4.4,
+      "color": "navy",
+      "dx": -120,
+      "dy": -20
+     },
+     {
+      "label": "India",
+      "jp": "インド",
+      "lat": 28.6,
+      "lon": 77.2,
+      "color": "red"
+     },
+     {
+      "label": "Japan",
+      "jp": "日本",
+      "lat": 36,
+      "lon": 138,
+      "color": "muted",
+      "dy": 60
+     }
+    ],
+    "arcs": [
+     [
+      0,
+      1
+     ]
+    ],
+    "at": [
+     0,
+     1,
+     3
+    ],
+    "arc_at": [
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "On one side is the European Union, with 27 countries.",
+     "jp": "一方は、27か国からなる欧州連合(EU)。",
+     "hl": [
+      "27 countries",
+      "27か国"
+     ],
+     "start": 41.484,
+     "end": 45.392,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "On the other is India, the world's most populous country.",
+     "jp": "もう一方は、世界で最も人口の多い国、インドです。",
+     "hl": [
+      "most populous",
+      "最も人口の多い"
+     ],
+     "start": 46.042,
+     "end": 49.396,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "Talks ended in January, and the deal was signed in December.",
+     "jp": "交渉は1月にまとまり、12月に署名されました。",
+     "hl": [
+      "signed in December",
+      "12月に署名"
+     ],
+     "start": 50.046,
+     "end": 53.666,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "Japan already has trade deals with both of them.",
+     "jp": "日本は、すでに両方と貿易協定を結んでいます。",
+     "hl": [
+      "trade deals with both",
+      "両方と貿易協定"
+     ],
+     "start": 54.316,
+     "end": 56.978,
+     "audio": "02_03.wav"
+    }
+   ],
+   "start": 40.884,
+   "end": 57.978
+  },
+  {
+   "id": "before",
+   "chapter": "WHAT INDIA OPENS",
+   "vis": {
+    "type": "bars",
+    "title": "India's tariffs on EU goods today (max, %)",
+    "title_jp": "EU製品へのインドの関税:今(最大、%)",
+    "items": [
+     {
+      "label": "Wine",
+      "value": 150,
+      "display": "150%",
+      "color": "red"
+     },
+     {
+      "label": "Spirits",
+      "value": 150,
+      "display": "150%",
+      "color": "red"
+     },
+     {
+      "label": "Cars",
+      "value": 110,
+      "display": "110%",
+      "color": "red"
+     },
+     {
+      "label": "Machinery",
+      "value": 44,
+      "display": "44%",
+      "color": "navy"
+     },
+     {
+      "label": "Chemicals",
+      "value": 22,
+      "display": "22%",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     1,
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "So, what does India open up?",
+     "jp": "では、インドは何を開くのでしょう?",
+     "hl": [
+      "open up",
+      "開く"
+     ],
+     "start": 58.578,
+     "end": 60.185,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "Today, European wine and spirits can face tariffs of up to 150 percent.",
+     "jp": "今、欧州のワインや蒸留酒には最大150%の関税がかかります。",
+     "hl": [
+      "150 percent",
+      "150%"
+     ],
+     "start": 60.835,
+     "end": 66.053,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "Cars, as we saw, up to 110 percent.",
+     "jp": "車は、先ほど見たとおり最大110%です。",
+     "hl": [
+      "110 percent",
+      "110%"
+     ],
+     "start": 66.703,
+     "end": 69.706,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "Machinery faces up to 44 percent, and chemicals up to 22.",
+     "jp": "機械は最大44%、化学品は最大22%です。",
+     "hl": [
+      "Machinery",
+      "機械"
+     ],
+     "start": 70.356,
+     "end": 74.872,
+     "audio": "03_03.wav"
+    }
+   ],
+   "start": 57.978,
+   "end": 75.872
+  },
+  {
+   "id": "after",
+   "chapter": "THE NEW RATES",
+   "vis": {
+    "type": "cards",
+    "title": "India's tariffs after the deal",
+    "title_jp": "協定後のインドの関税",
+    "items": [
+     {
+      "title": "Machinery",
+      "jp": "機械",
+      "value": "0%",
+      "note": "from up to 44%",
+      "color": "green"
+     },
+     {
+      "title": "Chemicals",
+      "jp": "化学品",
+      "value": "0%",
+      "note": "from up to 22%",
+      "color": "green"
+     },
+     {
+      "title": "Wine",
+      "jp": "ワイン",
+      "value": "20–30%",
+      "note": "from 150%",
+      "color": "navy"
+     },
+     {
+      "title": "Spirits",
+      "jp": "蒸留酒",
+      "value": "40%",
+      "note": "from up to 150%",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     0,
+     0,
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Tariffs on machinery and chemicals go to zero.",
+     "jp": "機械と化学品の関税はゼロになります。",
+     "hl": [
+      "go to zero",
+      "ゼロ"
+     ],
+     "start": 76.472,
+     "end": 79.164,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Wine drops to 20 to 30 percent.",
+     "jp": "ワインは20〜30%に下がります。",
+     "hl": [
+      "20 to 30 percent",
+      "20〜30%"
+     ],
+     "start": 79.814,
+     "end": 82.185,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "Spirits drop to 40 percent.",
+     "jp": "蒸留酒は40%に下がります。",
+     "hl": [
+      "40 percent",
+      "40%"
+     ],
+     "start": 82.835,
+     "end": 84.605,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "But not all cuts happen at once. Some take up to ten years.",
+     "jp": "ただし、一度に下がるわけではなく、最長10年かかるものもあります。",
+     "hl": [
+      "up to ten years",
+      "最長10年"
+     ],
+     "start": 85.255,
+     "end": 88.719,
+     "audio": "04_03.wav"
+    }
+   ],
+   "start": 75.872,
+   "end": 89.719
+  },
+  {
+   "id": "cars",
+   "chapter": "CARS",
+   "vis": {
+    "type": "versus",
+    "title": "Cars: a big cut, with a cap",
+    "title_jp": "車:大幅な引き下げ、ただし上限つき",
+    "left": {
+     "title": "Before",
+     "jp": "これまで(最大)",
+     "value": "110%",
+     "color": "red"
+    },
+    "right": {
+     "title": "After",
+     "jp": "年25万台まで",
+     "value": "10%",
+     "color": "navy"
+    },
+    "at": [
+     0,
+     0
+    ]
+   },
+   "beats": [
+    {
+     "en": "The tariff falls from up to 110 percent to just 10.",
+     "jp": "関税は最大110%から、わずか10%へ。",
+     "hl": [
+      "just 10",
+      "わずか10%"
+     ],
+     "start": 90.319,
+     "end": 93.809,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "But only for 250,000 cars a year.",
+     "jp": "ただし、対象は年25万台までです。",
+     "hl": [
+      "250,000 cars",
+      "25万台"
+     ],
+     "start": 94.459,
+     "end": 97.29,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "A limit like this is called a quota.",
+     "jp": "このような上限を「クオータ(輸入枠)」と呼びます。",
+     "hl": [
+      "quota",
+      "クオータ"
+     ],
+     "start": 97.94,
+     "end": 99.831,
+     "audio": "05_02.wav"
+    }
+   ],
+   "start": 89.719,
+   "end": 100.831
+  },
+  {
+   "id": "india",
+   "chapter": "WHAT INDIA GETS",
+   "vis": {
+    "type": "cards",
+    "title": "What India gets in Europe",
+    "title_jp": "インドが欧州で得るもの",
+    "items": [
+     {
+      "title": "Textiles & clothes",
+      "jp": "繊維・衣料",
+      "value": "0%",
+      "note": "from up to 12%",
+      "color": "green"
+     },
+     {
+      "title": "Leather",
+      "jp": "皮革製品",
+      "value": "0%",
+      "note": "from up to 17%",
+      "color": "green"
+     },
+     {
+      "title": "Seafood",
+      "jp": "水産物",
+      "value": "Better access",
+      "note": "duties were up to 26%",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "India wins too.",
+     "jp": "インドにも得があります。",
+     "hl": [
+      "wins too",
+      "得があります"
+     ],
+     "start": 101.431,
+     "end": 102.433,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "The EU removes all tariffs on Indian textiles and clothing.",
+     "jp": "EUは、インドの繊維・衣料の関税をすべてなくします。",
+     "hl": [
+      "textiles and clothing",
+      "繊維・衣料"
+     ],
+     "start": 103.083,
+     "end": 106.661,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "Leather goods also go to zero.",
+     "jp": "皮革製品もゼロになります。",
+     "hl": [
+      "Leather goods",
+      "皮革製品"
+     ],
+     "start": 107.311,
+     "end": 109.237,
+     "audio": "06_02.wav"
+    },
+    {
+     "en": "Indian seafood gets better access to Europe.",
+     "jp": "インドの水産物は、欧州に売りやすくなります。",
+     "hl": [
+      "better access",
+      "売りやすく"
+     ],
+     "start": 109.887,
+     "end": 112.534,
+     "audio": "06_03.wav"
+    }
+   ],
+   "start": 100.831,
+   "end": 113.534
+  },
+  {
+   "id": "money",
+   "chapter": "THE MONEY",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Duties EU exporters save each year",
+    "prefix": "€",
+    "value": 4,
+    "suffix": "B",
+    "tag": "EU exports +54% by 2037",
+    "sub": "EU企業の関税負担が毎年約40億ユーロ減る",
+    "src": "Source: Council of the EU; European Commission estimate",
+    "art": "ship",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "What is the deal worth in money?",
+     "jp": "お金にすると、どれくらいの価値でしょう?",
+     "hl": [
+      "worth in money",
+      "お金にすると"
+     ],
+     "start": 114.134,
+     "end": 115.653,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "EU exporters expect to save about 4 billion euros a year in duties.",
+     "jp": "EUの輸出企業は、関税を年約40億ユーロ節約できる見込みです。",
+     "hl": [
+      "4 billion euros",
+      "40億ユーロ"
+     ],
+     "start": 116.303,
+     "end": 120.896,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "The Commission expects EU exports to India to rise 54 percent by 2037.",
+     "jp": "欧州委員会は、インドへの輸出が2037年までに54%増えると見ています。",
+     "hl": [
+      "54 percent",
+      "54%"
+     ],
+     "start": 121.546,
+     "end": 127.614,
+     "audio": "07_02.wav"
+    }
+   ],
+   "start": 113.534,
+   "end": 128.614
+  },
+  {
+   "id": "carveouts",
+   "chapter": "LEFT OUT",
+   "vis": {
+    "type": "versus",
+    "title": "What stays protected",
+    "title_jp": "守られたままの品目",
+    "left": {
+     "title": "EU keeps tariffs",
+     "jp": "EUが守る:牛肉・砂糖・コメ・鶏肉",
+     "value": "Beef",
+     "color": "navy"
+    },
+    "right": {
+     "title": "India keeps tariffs",
+     "jp": "インドが守る:乳製品・穀物・鶏肉",
+     "value": "Dairy",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Some sensitive goods are left out of the deal.",
+     "jp": "一部の「守りたい品目」は、協定から外されています。",
+     "hl": [
+      "left out",
+      "外されて"
+     ],
+     "start": 129.214,
+     "end": 131.637,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "The EU keeps its tariffs on beef, sugar, rice and chicken.",
+     "jp": "EUは、牛肉・砂糖・コメ・鶏肉の関税を維持します。",
+     "hl": [
+      "beef, sugar, rice",
+      "牛肉・砂糖・コメ"
+     ],
+     "start": 132.287,
+     "end": 136.03,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "India keeps its dairy market closed and protects cereals and poultry.",
+     "jp": "インドは乳製品の市場を開かず、穀物や鶏肉も守ります。",
+     "hl": [
+      "dairy market",
+      "乳製品の市場"
+     ],
+     "start": 136.68,
+     "end": 140.95,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "These exceptions are often called carve-outs.",
+     "jp": "こうした例外は「カーブアウト」と呼ばれます。",
+     "hl": [
+      "carve-outs",
+      "カーブアウト"
+     ],
+     "start": 141.6,
+     "end": 143.981,
+     "audio": "08_03.wav"
+    }
+   ],
+   "start": 128.614,
+   "end": 144.981
+  },
+  {
+   "id": "next",
+   "chapter": "WHAT HAPPENS NEXT",
+   "vis": {
+    "type": "flow",
+    "title": "From signing to lower prices",
+    "title_jp": "署名から値下がりまで",
+    "items": [
+     {
+      "title": "Signed",
+      "jp": "署名(2026年12月16日)",
+      "color": "navy"
+     },
+     {
+      "title": "EU Parliament vote",
+      "jp": "欧州議会の承認",
+      "color": "navy"
+     },
+     {
+      "title": "Cuts begin",
+      "jp": "関税下げ開始(2027年半ばの見通し)",
+      "color": "navy"
+     },
+     {
+      "title": "Phase-in",
+      "jp": "最長10年で段階的に",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Nothing changes yet.",
+     "jp": "まだ何も変わっていません。",
+     "hl": [
+      "Nothing changes yet",
+      "まだ何も変わって"
+     ],
+     "start": 145.581,
+     "end": 146.851,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "The deal was signed on December 16.",
+     "jp": "協定は12月16日に署名されました。",
+     "hl": [
+      "signed",
+      "署名"
+     ],
+     "start": 147.501,
+     "end": 149.554,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "Next, the European Parliament has to approve it.",
+     "jp": "次に、欧州議会の承認が必要です。",
+     "hl": [
+      "approve",
+      "承認"
+     ],
+     "start": 150.204,
+     "end": 152.953,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "India's commerce secretary expects tariff cuts to start by mid-2027.",
+     "jp": "インドの商工次官は、2027年半ばまでに関税下げが始まる見通しを示しています。",
+     "hl": [
+      "mid-2027",
+      "2027年半ば"
+     ],
+     "start": 153.603,
+     "end": 158.911,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "Then many cuts phase in over five to ten years.",
+     "jp": "その後、多くの引き下げが5〜10年かけて段階的に進みます。",
+     "hl": [
+      "phase in",
+      "段階的に進み"
+     ],
+     "start": 159.561,
+     "end": 162.175,
+     "audio": "09_04.wav"
+    }
+   ],
+   "start": 144.981,
+   "end": 163.175
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR JAPAN",
+   "vis": {
+    "type": "cards",
+    "title": "What it means for Japan",
+    "title_jp": "日本への意味",
+    "items": [
+     {
+      "title": "Tougher rivals",
+      "jp": "インドで欧州車と競争",
+      "value": "Cars",
+      "color": "red"
+     },
+     {
+      "title": "A new route",
+      "jp": "インド拠点から欧州へ",
+      "value": "→ EU",
+      "color": "green"
+     },
+     {
+      "title": "Deals in place",
+      "jp": "日EU・日印の協定",
+      "value": "EPA",
+      "color": "navy"
+     },
+     {
+      "title": "Supply chains",
+      "jp": "作る場所と売る場所",
+      "value": "Plan",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for Japan?",
+     "jp": "日本にとっての意味は?",
+     "hl": [
+      "Japan",
+      "日本"
+     ],
+     "start": 163.775,
+     "end": 165.24,
+     "audio": "10_00.wav"
+    },
+    {
+     "en": "Japanese brands like Suzuki, Toyota and Honda build cars in India.",
+     "jp": "スズキ、トヨタ、ホンダなど日本のメーカーは、インドで車を作っています。",
+     "hl": [
+      "build cars in India",
+      "インドで車を作って"
+     ],
+     "start": 165.89,
+     "end": 170.32,
+     "audio": "10_01.wav"
+    },
+    {
+     "en": "Cheaper European cars will compete harder with them there.",
+     "jp": "安くなる欧州車と、インドで競争が激しくなります。",
+     "hl": [
+      "compete harder",
+      "競争が激しく"
+     ],
+     "start": 170.97,
+     "end": 174.059,
+     "audio": "10_02.wav"
+    },
+    {
+     "en": "But Japanese factories in India could also sell to Europe more cheaply.",
+     "jp": "一方、日本企業のインド工場から欧州へ、安く売れる可能性もあります。",
+     "hl": [
+      "sell to Europe",
+      "欧州へ売れる"
+     ],
+     "start": 174.709,
+     "end": 178.988,
+     "audio": "10_03.wav"
+    },
+    {
+     "en": "Japan has had deals with the EU since 2019, and with India since 2011.",
+     "jp": "日本は、EUとは2019年から、インドとは2011年から協定があります。",
+     "hl": [
+      "since 2019",
+      "2019年から"
+     ],
+     "start": 179.638,
+     "end": 184.781,
+     "audio": "10_04.wav"
+    },
+    {
+     "en": "So the real question is supply chains: where to build, and where to sell.",
+     "jp": "本当の問いはサプライチェーン。どこで作り、どこで売るかです。",
+     "hl": [
+      "supply chains",
+      "サプライチェーン"
+     ],
+     "start": 185.431,
+     "end": 189.318,
+     "audio": "10_05.wav"
+    }
+   ],
+   "start": 163.175,
+   "end": 190.318
+  },
+  {
+   "id": "quote",
+   "chapter": "THE EU'S VIEW",
+   "vis": {
+    "type": "quote",
+    "text": "…no time to waste in unlocking its benefits for our citizens and businesses.",
+    "jp": "…市民と企業のために恩恵を引き出すのに、無駄にする時間はない。",
+    "by": "Ursula von der Leyen, European Commission President (Dec 2026)"
+   },
+   "beats": [
+    {
+     "en": "EU chief Ursula von der Leyen said there is no time to waste.",
+     "jp": "EUのフォンデアライエン委員長は「無駄にする時間はない」と述べました。",
+     "hl": [
+      "no time to waste",
+      "無駄にする時間はない"
+     ],
+     "start": 190.918,
+     "end": 194.732,
+     "audio": "11_00.wav"
+    },
+    {
+     "en": "She wants people and companies to feel the benefits quickly.",
+     "jp": "人々や企業に、早く恩恵を届けたいという考えです。",
+     "hl": [
+      "feel the benefits",
+      "恩恵を届けたい"
+     ],
+     "start": 195.382,
+     "end": 198.522,
+     "audio": "11_01.wav"
+    }
+   ],
+   "start": 190.318,
+   "end": 199.522
+  },
+  {
+   "id": "views",
+   "chapter": "TWO VIEWS",
+   "vis": {
+    "type": "versus",
+    "title": "Game changer or slow burn?",
+    "title_jp": "大転換か、ゆっくり効くだけか",
+    "left": {
+     "title": "Game changer",
+     "jp": "大きな転換点",
+     "value": "Big",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Slow burn",
+     "jp": "効果は遅く限定的",
+     "value": "Slow",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "There are two ways to see this deal.",
+     "jp": "この協定には、2つの見方があります。",
+     "hl": [
+      "two ways",
+      "2つの見方"
+     ],
+     "start": 200.122,
+     "end": 201.81,
+     "audio": "12_00.wav"
+    },
+    {
+     "en": "One view: it opens a huge market and spreads trade risk.",
+     "jp": "1つ目:巨大な市場が開き、貿易のリスクも分散できる。",
+     "hl": [
+      "spreads trade risk",
+      "リスクも分散"
+     ],
+     "start": 202.46,
+     "end": 205.855,
+     "audio": "12_01.wav"
+    },
+    {
+     "en": "The other view: the gains will be slow and limited.",
+     "jp": "もう1つ:効果は遅く、限られている。",
+     "hl": [
+      "slow and limited",
+      "遅く、限られて"
+     ],
+     "start": 206.505,
+     "end": 209.296,
+     "audio": "12_02.wav"
+    },
+    {
+     "en": "Car quotas, long phase-ins and farm carve-outs shrink the deal.",
+     "jp": "車の輸入枠、長い移行期間、農産品の例外が中身を小さくする。",
+     "hl": [
+      "carve-outs",
+      "例外"
+     ],
+     "start": 209.946,
+     "end": 213.48,
+     "audio": "12_03.wav"
+    },
+    {
+     "en": "And the EU's carbon border tax still applies to Indian steel.",
+     "jp": "さらに、EUの炭素国境調整措置は、インドの鉄鋼にもそのままかかります。",
+     "hl": [
+      "carbon border tax",
+      "炭素国境調整措置"
+     ],
+     "start": 214.13,
+     "end": 217.76,
+     "audio": "12_04.wav"
+    }
+   ],
+   "start": 199.522,
+   "end": 218.76
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "strike a deal",
+      "jp": "合意をまとめる",
+      "key": "strike a deal",
+      "ex": "We need to strike a deal with the supplier this week.",
+      "ex_jp": "今週中に仕入れ先と合意をまとめる必要があります。"
+     },
+     {
+      "en": "phase in",
+      "jp": "段階的に導入する",
+      "key": "phase in",
+      "ex": "We'll phase in the new system over six months.",
+      "ex_jp": "新システムは半年かけて段階的に導入します。"
+     },
+     {
+      "en": "carve out",
+      "jp": "(例外として)除外する",
+      "key": "carve out",
+      "ex": "Can we carve out the Osaka office from this rule?",
+      "ex_jp": "大阪オフィスは、このルールの対象外にできますか?"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 219.36,
+     "end": 221.105,
+     "audio": "13_00.wav"
+    },
+    {
+     "en": "strike a deal.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "strike a deal",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 221.755,
+     "end": 222.578,
+     "audio": "13_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 223.228,
+     "end": 225.728,
+     "audio": "13_02.wav"
+    },
+    {
+     "en": "We need to strike a deal with the supplier this week.",
+     "jp": "今週中に仕入れ先と合意をまとめる必要があります。",
+     "hl": [
+      "strike a deal",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 226.378,
+     "end": 228.943,
+     "audio": "13_03.wav"
+    },
+    {
+     "en": "We need to strike a deal with the supplier this week.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "strike a deal",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 229.593,
+     "end": 232.156,
+     "audio": "13_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 232.806,
+     "end": 235.806,
+     "audio": "13_05.wav"
+    },
+    {
+     "en": "phase in.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "phase in",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 236.456,
+     "end": 237.096,
+     "audio": "13_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 237.746,
+     "end": 240.246,
+     "audio": "13_07.wav"
+    },
+    {
+     "en": "We'll phase in the new system over six months.",
+     "jp": "新システムは半年かけて段階的に導入します。",
+     "hl": [
+      "phase in",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 240.896,
+     "end": 243.299,
+     "audio": "13_08.wav"
+    },
+    {
+     "en": "We'll phase in the new system over six months.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "phase in",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 243.949,
+     "end": 246.353,
+     "audio": "13_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 247.003,
+     "end": 250.003,
+     "audio": "13_10.wav"
+    },
+    {
+     "en": "carve out.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "carve out",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 250.653,
+     "end": 251.304,
+     "audio": "13_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 251.954,
+     "end": 254.454,
+     "audio": "13_12.wav"
+    },
+    {
+     "en": "Can we carve out the Osaka office from this rule?",
+     "jp": "大阪オフィスは、このルールの対象外にできますか?",
+     "hl": [
+      "carve out",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 255.104,
+     "end": 257.546,
+     "audio": "13_13.wav"
+    },
+    {
+     "en": "Can we carve out the Osaka office from this rule?",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "carve out",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 258.196,
+     "end": 260.633,
+     "audio": "13_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 261.283,
+     "end": 264.283,
+     "audio": "13_15.wav"
+    }
+   ],
+   "start": 218.76,
+   "end": 265.283
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "strike a deal",
+     "phase in",
+     "carve out"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 265.883,
+     "end": 268.857,
+     "audio": "14_00.wav"
+    }
+   ],
+   "start": 265.283,
+   "end": 269.857
+  }
+ ],
+ "total": 269.857,
+ "portrait": null
+}

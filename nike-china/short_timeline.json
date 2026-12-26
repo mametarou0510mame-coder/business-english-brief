@@ -1,0 +1,151 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Nike's sales in Greater China, Sep–Nov 2026",
+    "value": 32,
+    "decimals": 0,
+    "prefix": "−",
+    "suffix": "%",
+    "tag": "10 quarters of decline",
+    "sub": "中華圏の売上(前年比・為替の影響除く)",
+    "src": "Source: Nike results via Reuters (Dec 17, 2026)",
+    "art": "sneaker",
+    "art_label": "CHINA",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "Nike is one of the most famous brands in the world.",
+     "jp": "ナイキは、世界で最も有名なブランドの1つ。",
+     "hl": [
+      "famous brands",
+      "有名なブランド"
+     ],
+     "start": 0.6,
+     "end": 3.265,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "But its sales in China just fell 32%.",
+     "jp": "でも、中国での売上が32%も減りました。",
+     "hl": [
+      "fell 32%",
+      "32%"
+     ],
+     "start": 3.915,
+     "end": 6.931,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "That's ten quarters of decline in a row.",
+     "jp": "これで10四半期連続の減少です。",
+     "hl": [
+      "ten quarters",
+      "10四半期連続"
+     ],
+     "start": 7.581,
+     "end": 9.568,
+     "audio": "00_02.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 10.568
+  },
+  {
+   "id": "why",
+   "chapter": "",
+   "vis": {
+    "type": "versus",
+    "title": "Sales growth, 2026",
+    "title_jp": "売上の伸び(2026年)",
+    "left": {
+     "title": "Nike (Sep–Nov)",
+     "jp": "ナイキ 9〜11月",
+     "value": "−11%",
+     "color": "red"
+    },
+    "right": {
+     "title": "Asics (Jan–Sep)",
+     "jp": "アシックス 1〜9月",
+     "value": "+28.8%",
+     "color": "green"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "Local brands like Anta are taking its share.",
+     "jp": "アンタのような地元ブランドに、シェアを奪われています。",
+     "hl": [
+      "taking its share",
+      "シェアを奪われ"
+     ],
+     "start": 11.168,
+     "end": 13.586,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "Meanwhile, Japan's Asics grew sales almost 29%.",
+     "jp": "一方、日本のアシックスは売上を約29%伸ばしました。",
+     "hl": [
+      "Asics",
+      "アシックス"
+     ],
+     "start": 14.236,
+     "end": 17.808,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "At work: We are losing ground to cheaper local rivals.",
+     "jp": "仕事なら「安い地元の競合に、押されています」。",
+     "hl": [
+      "losing ground to",
+      "押されて"
+     ],
+     "start": 18.458,
+     "end": 21.652,
+     "audio": "01_02.wav"
+    }
+   ],
+   "start": 10.568,
+   "end": 22.652
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "Nike loses ground in China.",
+    "jp": "ナイキの中国売上32%減",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Why is Nike struggling? Watch the full video.",
+     "jp": "なぜナイキは苦戦している? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ],
+     "start": 23.252,
+     "end": 25.902,
+     "audio": "02_00.wav"
+    }
+   ],
+   "start": 22.652,
+   "end": 26.902
+  }
+ ],
+ "total": 26.902,
+ "portrait": {
+  "head": "<div class='q'>地元の競合に<br>「<b>押されている</b>」英語で?</div><div class='e'>lose ground to</div>"
+ }
+}

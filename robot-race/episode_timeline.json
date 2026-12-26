@@ -1,0 +1,994 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Robots working in factories",
+    "value": 5,
+    "suffix": " million",
+    "tag": "Record high",
+    "sub": "世界の工場で動く産業用ロボット(2025年)",
+    "src": "Source: International Federation of Robotics, World Robotics 2026",
+    "art": "robotarm",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "How many robots work in the world's factories?",
+     "jp": "世界の工場で、ロボットは何台働いているでしょう?",
+     "hl": [
+      "robots",
+      "ロボット"
+     ],
+     "start": 0.6,
+     "end": 3.028,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "The answer is about five million, a new record.",
+     "jp": "答えは約500万台。過去最高です。",
+     "hl": [
+      "five million",
+      "500万台"
+     ],
+     "start": 3.678,
+     "end": 6.494,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "That is more than double the number seven years earlier.",
+     "jp": "7年前の2倍を超えました。",
+     "hl": [
+      "more than double",
+      "2倍を超え"
+     ],
+     "start": 7.144,
+     "end": 9.808,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "Today: who is winning the robot race, and can Japan catch up?",
+     "jp": "今日は、ロボット競争で誰が勝っているのか、日本は巻き返せるのかを見ます。",
+     "hl": [
+      "robot race",
+      "ロボット競争"
+     ],
+     "start": 10.458,
+     "end": 13.94,
+     "audio": "00_03.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 14.94
+  },
+  {
+   "id": "growth",
+   "chapter": "HOW FAST?",
+   "vis": {
+    "type": "bars",
+    "title": "New factory robots per year",
+    "title_jp": "1年に新しく導入される産業用ロボット",
+    "items": [
+     {
+      "label": "2025",
+      "value": 603000,
+      "display": "603,000",
+      "color": "navy"
+     },
+     {
+      "label": "2026 (forecast)",
+      "value": 655000,
+      "display": "655,000",
+      "color": "amber"
+     },
+     {
+      "label": "2029 (forecast)",
+      "value": 806000,
+      "display": "806,000",
+      "color": "red"
+     }
+    ],
+    "note": "Source: International Federation of Robotics, World Robotics 2026",
+    "at": [
+     0,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "In 2025, factories added 603,000 new robots.",
+     "jp": "2025年、工場には60万3千台が新しく入りました。",
+     "hl": [
+      "603,000",
+      "60万3千台"
+     ],
+     "start": 15.54,
+     "end": 20.2,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "That was the first year above 600,000.",
+     "jp": "60万台を超えたのは初めてです。",
+     "hl": [
+      "first year",
+      "初めて"
+     ],
+     "start": 20.85,
+     "end": 23.798,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "The International Federation of Robotics expects 655,000 this year.",
+     "jp": "国際ロボット連盟は、今年は65万5千台になるとの見通しです。",
+     "hl": [
+      "655,000",
+      "65万5千台"
+     ],
+     "start": 24.448,
+     "end": 29.929,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "By 2029, it expects more than 800,000 a year.",
+     "jp": "2029年には、年80万台を超える見通しです。",
+     "hl": [
+      "more than 800,000",
+      "80万台を超える"
+     ],
+     "start": 30.579,
+     "end": 34.605,
+     "audio": "01_03.wav"
+    }
+   ],
+   "start": 14.94,
+   "end": 35.605
+  },
+  {
+   "id": "rank",
+   "chapter": "WHO BUYS THEM?",
+   "vis": {
+    "type": "bars",
+    "title": "New factory robots in 2025, by country",
+    "title_jp": "国別の新規導入台数(2025年)",
+    "items": [
+     {
+      "label": "China",
+      "value": 354000,
+      "display": "354,000",
+      "color": "red"
+     },
+     {
+      "label": "US",
+      "value": 38500,
+      "display": "38,500",
+      "color": "navy"
+     },
+     {
+      "label": "Japan",
+      "value": 36219,
+      "display": "36,219",
+      "color": "amber"
+     },
+     {
+      "label": "Korea",
+      "value": 30000,
+      "display": "30,000",
+      "color": "muted"
+     },
+     {
+      "label": "Germany",
+      "value": 24800,
+      "display": "24,800",
+      "color": "muted"
+     }
+    ],
+    "note": "Source: International Federation of Robotics, World Robotics 2026 (US, Korea, Germany: rounded)",
+    "at": [
+     0,
+     2,
+     2,
+     4,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "One country is far ahead. China installed 354,000 robots in 2025.",
+     "jp": "1つの国が大きくリード。中国は2025年に35万4千台を導入しました。",
+     "hl": [
+      "China",
+      "中国"
+     ],
+     "start": 36.205,
+     "end": 42.958,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "That is 59 percent of the world total.",
+     "jp": "世界全体の59%にあたります。",
+     "hl": [
+      "59 percent",
+      "59%"
+     ],
+     "start": 43.608,
+     "end": 45.956,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "Japan fell 19 percent, to about 36,000.",
+     "jp": "日本は19%減って、約3万6千台。",
+     "hl": [
+      "fell 19 percent",
+      "19%減"
+     ],
+     "start": 46.606,
+     "end": 50.162,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "The US passed Japan and took second place.",
+     "jp": "アメリカが日本を抜いて、2位になりました。",
+     "hl": [
+      "second place",
+      "2位"
+     ],
+     "start": 50.812,
+     "end": 53.268,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "And in China, 55 percent of new robots came from Chinese makers.",
+     "jp": "しかも中国では、新しいロボットの55%が中国メーカー製です。",
+     "hl": [
+      "Chinese makers",
+      "中国メーカー"
+     ],
+     "start": 53.918,
+     "end": 58.547,
+     "audio": "02_04.wav"
+    }
+   ],
+   "start": 35.605,
+   "end": 59.547
+  },
+  {
+   "id": "shift",
+   "chapter": "WHAT IS CHANGING?",
+   "vis": {
+    "type": "flow",
+    "title": "From fixed moves to physical AI",
+    "title_jp": "決まった動きから「フィジカルAI」へ",
+    "items": [
+     {
+      "title": "Fixed moves",
+      "jp": "決めた動きを繰り返す",
+      "color": "navy"
+     },
+     {
+      "title": "See and decide",
+      "jp": "AIが見て判断する",
+      "color": "navy"
+     },
+     {
+      "title": "New places",
+      "jp": "店・倉庫・建設現場へ",
+      "color": "red"
+     }
+    ],
+    "at": [
+     0,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "The robots themselves are changing, too.",
+     "jp": "ロボットそのものも変わりつつあります。",
+     "hl": [
+      "changing",
+      "変わりつつ"
+     ],
+     "start": 60.147,
+     "end": 62.118,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "Traditional factory robots repeat the same move, again and again.",
+     "jp": "従来の工場ロボットは、同じ動きを何度も繰り返します。",
+     "hl": [
+      "same move",
+      "同じ動き"
+     ],
+     "start": 62.768,
+     "end": 66.719,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "With AI, a robot can look around and decide what to do.",
+     "jp": "AIがあれば、ロボットが周りを見て、どう動くかを決められます。",
+     "hl": [
+      "decide",
+      "決められ"
+     ],
+     "start": 67.369,
+     "end": 70.744,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "People call this physical AI. It can take robots out of the factory.",
+     "jp": "これが「フィジカルAI」。ロボットが工場の外へ出ていきます。",
+     "hl": [
+      "physical AI",
+      "フィジカルAI"
+     ],
+     "start": 71.394,
+     "end": 75.533,
+     "audio": "03_03.wav"
+    }
+   ],
+   "start": 59.547,
+   "end": 76.532
+  },
+  {
+   "id": "humanoid",
+   "chapter": "HUMAN-SHAPED ROBOTS",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Humanoid robots shipped",
+    "value": 38000,
+    "suffix": "+",
+    "tag": "Jan–Sep 2026",
+    "sub": "人型ロボットの世界出荷台数(2026年1〜9月)",
+    "src": "Source: Counterpoint Research (Dec 2026)",
+    "art": "humanoid",
+    "num_at": 1,
+    "tag_at": 1
+   },
+   "beats": [
+    {
+     "en": "The most famous example is the humanoid, a robot shaped like a person.",
+     "jp": "いちばん有名なのは、人の形をした「ヒューマノイド」です。",
+     "hl": [
+      "humanoid",
+      "ヒューマノイド"
+     ],
+     "start": 77.132,
+     "end": 81.463,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Counterpoint Research counted more than 38,000 shipments from January to September.",
+     "jp": "カウンターポイント社によると、1〜9月の出荷は3万8千台超。",
+     "hl": [
+      "38,000",
+      "3万8千台"
+     ],
+     "start": 82.113,
+     "end": 87.981,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "The top five makers in the third quarter were all Chinese.",
+     "jp": "7〜9月の上位5社は、すべて中国企業でした。",
+     "hl": [
+      "all Chinese",
+      "すべて中国企業"
+     ],
+     "start": 88.631,
+     "end": 91.898,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "Most of the recent growth came from places like theme parks and shops.",
+     "jp": "最近の伸びの多くは、テーマパークや店舗などでの利用です。",
+     "hl": [
+      "theme parks and shops",
+      "テーマパークや店舗"
+     ],
+     "start": 92.548,
+     "end": 96.538,
+     "audio": "04_03.wav"
+    }
+   ],
+   "start": 76.532,
+   "end": 97.538
+  },
+  {
+   "id": "gap",
+   "chapter": "JAPAN'S STRENGTH AND GAP",
+   "vis": {
+    "type": "versus",
+    "title": "Japan's share of the world market",
+    "title_jp": "日本メーカーの世界シェア",
+    "left": {
+     "title": "Factory robots",
+     "jp": "産業用ロボット",
+     "value": "~70%",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Service robots",
+     "jp": "サービスロボット",
+     "value": "10%+",
+     "color": "red"
+    },
+    "at": [
+     0,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "So where does Japan stand?",
+     "jp": "では、日本はどの位置にいるのでしょう。",
+     "hl": [
+      "Japan",
+      "日本"
+     ],
+     "start": 98.138,
+     "end": 99.432,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "In factory robots, Japanese makers hold about 70 percent, says a government paper.",
+     "jp": "政府資料によると、産業用ロボットでは日本メーカーが約7割を占めます。",
+     "hl": [
+      "about 70 percent",
+      "約7割"
+     ],
+     "start": 100.082,
+     "end": 105.641,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "But in service robots, their share is only a little over 10 percent.",
+     "jp": "ところがサービスロボットでは、1割強にとどまります。",
+     "hl": [
+      "a little over 10 percent",
+      "1割強"
+     ],
+     "start": 106.29,
+     "end": 110.197,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "Japan is strong in hardware, but it lags behind outside the factory.",
+     "jp": "日本は機械に強い一方、工場の外では後れをとっています。",
+     "hl": [
+      "lags behind",
+      "後れをとって"
+     ],
+     "start": 110.847,
+     "end": 114.949,
+     "audio": "05_03.wav"
+    }
+   ],
+   "start": 97.538,
+   "end": 115.949
+  },
+  {
+   "id": "plan",
+   "chapter": "JAPAN'S PLAN",
+   "vis": {
+    "type": "cards",
+    "title": "Japan's robot plan for 2030",
+    "title_jp": "日本政府のロボット計画",
+    "items": [
+     {
+      "title": "Robots in use",
+      "jp": "国内で動くAIロボット",
+      "value": "350,000",
+      "note": "target for 2030",
+      "color": "red"
+     },
+     {
+      "title": "Global sales",
+      "jp": "世界市場での売上",
+      "value": "¥2 trillion+",
+      "note": "about 30% of the market",
+      "color": "navy"
+     },
+     {
+      "title": "Investment",
+      "jp": "官民の投資額",
+      "value": "¥4.6 trillion",
+      "note": "over five years",
+      "color": "navy"
+     }
+    ],
+    "at": [
+     0,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "On December 25, Japan's cabinet approved a new growth plan.",
+     "jp": "12月25日、政府は新しい成長計画を閣議決定しました。",
+     "hl": [
+      "growth plan",
+      "成長計画"
+     ],
+     "start": 116.549,
+     "end": 120.711,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "The goal is to roll out 350,000 AI robots in Japan by 2030.",
+     "jp": "目標は、2030年までに国内でAIロボット35万台を展開することです。",
+     "hl": [
+      "roll out",
+      "展開する"
+     ],
+     "start": 121.361,
+     "end": 127.251,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "It also wants about 30 percent of the world market, over two trillion yen.",
+     "jp": "世界市場の約3割、2兆円超の獲得もめざします。",
+     "hl": [
+      "30 percent",
+      "約3割"
+     ],
+     "start": 127.901,
+     "end": 132.389,
+     "audio": "06_02.wav"
+    },
+    {
+     "en": "The plan puts 4.6 trillion yen into this field, mostly from companies.",
+     "jp": "この分野への投資は4.6兆円。多くは民間の資金です。",
+     "hl": [
+      "4.6 trillion yen",
+      "4.6兆円"
+     ],
+     "start": 133.039,
+     "end": 137.658,
+     "audio": "06_03.wav"
+    }
+   ],
+   "start": 115.949,
+   "end": 138.658
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR US",
+   "vis": {
+    "type": "cards",
+    "title": "What it means for you",
+    "title_jp": "私たちへの意味",
+    "items": [
+     {
+      "title": "Factories",
+      "jp": "工場",
+      "value": "Data",
+      "note": "your know-how has value",
+      "color": "navy"
+     },
+     {
+      "title": "Shops, logistics",
+      "jp": "店舗・物流",
+      "value": "Tasks",
+      "note": "which ones to hand over?",
+      "color": "navy"
+     },
+     {
+      "title": "Any business",
+      "jp": "どんな仕事でも",
+      "value": "Mixed team",
+      "note": "plan work with robots",
+      "color": "red"
+     }
+    ],
+    "at": [
+     0,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for people working in Japan?",
+     "jp": "日本で働く私たちにとって、どんな意味があるでしょう。",
+     "hl": [
+      "working in Japan",
+      "日本で働く"
+     ],
+     "start": 139.258,
+     "end": 141.596,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "In factories, skilled work can become training data. Your know-how has value.",
+     "jp": "工場では、熟練の技がAIの学習データになります。現場のノウハウに価値が出ます。",
+     "hl": [
+      "know-how",
+      "ノウハウ"
+     ],
+     "start": 142.246,
+     "end": 146.838,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "In shops and warehouses, start by asking which tasks a robot could do.",
+     "jp": "店舗や倉庫では、どの作業を任せられるかを考えることから始まります。",
+     "hl": [
+      "which tasks",
+      "どの作業"
+     ],
+     "start": 147.488,
+     "end": 151.785,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "And more of us may need to plan work for people and robots together.",
+     "jp": "人とロボットが一緒に働く前提で、仕事を組み立てる場面が増えるかもしれません。",
+     "hl": [
+      "people and robots",
+      "人とロボット"
+     ],
+     "start": 152.435,
+     "end": 156.005,
+     "audio": "07_03.wav"
+    }
+   ],
+   "start": 138.658,
+   "end": 157.005
+  },
+  {
+   "id": "views",
+   "chapter": "THE OTHER VIEW",
+   "vis": {
+    "type": "bars",
+    "title": "Humanoid shipments in 2027: forecast cut",
+    "title_jp": "2027年の人型ロボット出荷予測が下方修正",
+    "items": [
+     {
+      "label": "August forecast",
+      "value": 130000,
+      "display": "~130,000",
+      "color": "muted"
+     },
+     {
+      "label": "December forecast",
+      "value": 88300,
+      "display": "88,300",
+      "color": "red"
+     }
+    ],
+    "note": "Source: Smart Analytics Global, via HumanoidMegaHub (Dec 11, 2026)",
+    "at": [
+     0,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "But not everyone expects a fast boom.",
+     "jp": "ただし、急速な普及には慎重な見方もあります。",
+     "hl": [
+      "fast boom",
+      "急速な普及"
+     ],
+     "start": 157.605,
+     "end": 159.698,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "In August, one research firm's outlook pointed to about 130,000 humanoids in 2027.",
+     "jp": "ある調査会社の8月の予測では、2027年の人型は約13万台でした。",
+     "hl": [
+      "130,000",
+      "約13万台"
+     ],
+     "start": 160.348,
+     "end": 167.733,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "In December, it cut that to about 88,000.",
+     "jp": "12月には、約8万8千台に引き下げました。",
+     "hl": [
+      "cut",
+      "引き下げ"
+     ],
+     "start": 168.383,
+     "end": 171.405,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "In factories and warehouses, most humanoid projects are still at the proof of concept stage.",
+     "jp": "工場や倉庫では、人型の多くがまだ「概念実証」の段階です。",
+     "hl": [
+      "proof of concept",
+      "概念実証"
+     ],
+     "start": 172.055,
+     "end": 177.62,
+     "audio": "08_03.wav"
+    },
+    {
+     "en": "The real question is not how many robots, but what they can really do.",
+     "jp": "本当の問いは、台数ではなく、実際に何ができるかです。",
+     "hl": [
+      "what they can really do",
+      "何ができるか"
+     ],
+     "start": 178.27,
+     "end": 182.127,
+     "audio": "08_04.wav"
+    }
+   ],
+   "start": 157.005,
+   "end": 183.127
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "lag behind",
+      "jp": "後れをとる",
+      "key": "lag behind",
+      "ex": "We can't afford to lag behind our competitors.",
+      "ex_jp": "競合に後れをとるわけにはいきません。"
+     },
+     {
+      "en": "proof of concept",
+      "jp": "概念実証(PoC)・試験導入",
+      "key": "proof of concept",
+      "ex": "Let's start with a small proof of concept.",
+      "ex_jp": "まずは小さな試験導入から始めましょう。"
+     },
+     {
+      "en": "roll out",
+      "jp": "(本格的に)展開する・導入する",
+      "key": "roll out",
+      "ex": "We plan to roll out the new system in April.",
+      "ex_jp": "新しいシステムは4月に展開する予定です。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 183.727,
+     "end": 185.473,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "lag behind.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "lag behind",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 186.123,
+     "end": 186.992,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 187.642,
+     "end": 190.142,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "We can't afford to lag behind our competitors.",
+     "jp": "競合に後れをとるわけにはいきません。",
+     "hl": [
+      "lag behind",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 190.792,
+     "end": 193.486,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "We can't afford to lag behind our competitors.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "lag behind",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 194.136,
+     "end": 196.83,
+     "audio": "09_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 197.48,
+     "end": 200.48,
+     "audio": "09_05.wav"
+    },
+    {
+     "en": "proof of concept.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "proof of concept",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 201.13,
+     "end": 202.174,
+     "audio": "09_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 202.824,
+     "end": 205.324,
+     "audio": "09_07.wav"
+    },
+    {
+     "en": "Let's start with a small proof of concept.",
+     "jp": "まずは小さな試験導入から始めましょう。",
+     "hl": [
+      "proof of concept",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 205.974,
+     "end": 208.071,
+     "audio": "09_08.wav"
+    },
+    {
+     "en": "Let's start with a small proof of concept.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "proof of concept",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 208.721,
+     "end": 210.817,
+     "audio": "09_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 211.467,
+     "end": 214.467,
+     "audio": "09_10.wav"
+    },
+    {
+     "en": "roll out.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "roll out",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 215.117,
+     "end": 215.808,
+     "audio": "09_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 216.458,
+     "end": 218.958,
+     "audio": "09_12.wav"
+    },
+    {
+     "en": "We plan to roll out the new system in April.",
+     "jp": "新しいシステムは4月に展開する予定です。",
+     "hl": [
+      "roll out",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 219.608,
+     "end": 221.94,
+     "audio": "09_13.wav"
+    },
+    {
+     "en": "We plan to roll out the new system in April.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "roll out",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 222.59,
+     "end": 224.924,
+     "audio": "09_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 225.574,
+     "end": 228.574,
+     "audio": "09_15.wav"
+    }
+   ],
+   "start": 183.127,
+   "end": 229.574
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "lag behind",
+     "proof of concept",
+     "roll out"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 230.174,
+     "end": 233.148,
+     "audio": "10_00.wav"
+    }
+   ],
+   "start": 229.574,
+   "end": 234.148
+  }
+ ],
+ "total": 234.148,
+ "portrait": null
+}

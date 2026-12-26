@@ -1,0 +1,1163 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG NUMBER",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "World coal use in 2026",
+    "value": 8.9,
+    "decimals": 1,
+    "suffix": "Bt",
+    "tag": "record high",
+    "sub": "2026年の世界の石炭消費量(約89億トン)",
+    "src": "Source: IEA, Coal 2026 (Dec 2026)",
+    "art": "coal",
+    "num_at": 1,
+    "tag_at": 3
+   },
+   "beats": [
+    {
+     "en": "Coal was supposed to be on its way out.",
+     "jp": "石炭は、もう退場に向かうはずでした。",
+     "hl": [
+      "on its way out",
+      "退場に向かう"
+     ],
+     "start": 0.6,
+     "end": 2.504,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "But in 2026, the world is using more coal than ever.",
+     "jp": "でも2026年、世界はかつてないほど石炭を使っています。",
+     "hl": [
+      "more coal than ever",
+      "かつてないほど"
+     ],
+     "start": 3.154,
+     "end": 6.846,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "About 8.9 billion tonnes, says the International Energy Agency.",
+     "jp": "国際エネルギー機関(IEA)によると、約89億トンです。",
+     "hl": [
+      "8.9 billion tonnes",
+      "89億トン"
+     ],
+     "start": 7.496,
+     "end": 12.157,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "That is another all-time record.",
+     "jp": "またしても過去最高の更新です。",
+     "hl": [
+      "all-time record",
+      "過去最高"
+     ],
+     "start": 12.807,
+     "end": 14.503,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "Today: why coal came back, who uses it, and what it means for Japan.",
+     "jp": "今日は、石炭が戻った理由、使う国、日本への意味を見ます。",
+     "hl": [
+      "why coal came back",
+      "戻った理由"
+     ],
+     "start": 15.153,
+     "end": 19.228,
+     "audio": "00_04.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 20.228
+  },
+  {
+   "id": "trend",
+   "chapter": "THE NUMBERS",
+   "vis": {
+    "type": "bars",
+    "title": "World coal demand (billion tonnes)",
+    "title_jp": "世界の石炭需要(10億トン)",
+    "items": [
+     {
+      "label": "2025",
+      "value": 8.83,
+      "display": "8.83",
+      "decimals": 2,
+      "color": "navy"
+     },
+     {
+      "label": "2026",
+      "value": 8.9,
+      "display": "8.9",
+      "decimals": 1,
+      "color": "red"
+     },
+     {
+      "label": "2031 (forecast)",
+      "value": 8.64,
+      "display": "8.64",
+      "decimals": 2,
+      "color": "muted"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's look at the numbers.",
+     "jp": "数字を見てみましょう。",
+     "hl": [
+      "numbers",
+      "数字"
+     ],
+     "start": 20.828,
+     "end": 22.026,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "In 2025, the world used about 8.83 billion tonnes of coal.",
+     "jp": "2025年、世界は約88.3億トンの石炭を使いました。",
+     "hl": [
+      "8.83 billion tonnes",
+      "88.3億トン"
+     ],
+     "start": 22.676,
+     "end": 27.769,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "In 2026, demand rises by another 65 million tonnes.",
+     "jp": "2026年は、さらに6,500万トン増えます。",
+     "hl": [
+      "65 million tonnes",
+      "6,500万トン"
+     ],
+     "start": 28.419,
+     "end": 33.188,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "That is less than one percent. But it is still a record.",
+     "jp": "伸びは1%未満。それでも記録です。",
+     "hl": [
+      "still a record",
+      "記録"
+     ],
+     "start": 33.838,
+     "end": 36.898,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "The IEA expects a slow fall to 8.64 billion tonnes by 2031.",
+     "jp": "IEAは、2031年に86.4億トンまでゆっくり減る見通しを示しています。",
+     "hl": [
+      "a slow fall",
+      "ゆっくり減る"
+     ],
+     "start": 37.548,
+     "end": 43.096,
+     "audio": "01_04.wav"
+    }
+   ],
+   "start": 20.228,
+   "end": 44.096
+  },
+  {
+   "id": "why",
+   "chapter": "WHY?",
+   "vis": {
+    "type": "flow",
+    "title": "Why coal came back",
+    "title_jp": "なぜ石炭が戻ったのか",
+    "items": [
+     {
+      "title": "Hormuz disrupted",
+      "jp": "ホルムズの輸送が混乱",
+      "color": "navy"
+     },
+     {
+      "title": "LNG prices jump",
+      "jp": "LNG価格が上昇",
+      "color": "navy"
+     },
+     {
+      "title": "Gas power costs more",
+      "jp": "ガス火力が割高に",
+      "color": "navy"
+     },
+     {
+      "title": "Coal plants run more",
+      "jp": "石炭火力の稼働増",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "The main reason is natural gas.",
+     "jp": "主な理由は、天然ガスです。",
+     "hl": [
+      "natural gas",
+      "天然ガス"
+     ],
+     "start": 44.696,
+     "end": 46.665,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "The Middle East conflict disrupted energy shipping through Hormuz.",
+     "jp": "中東の紛争で、ホルムズ海峡を通るエネルギー輸送が乱れました。",
+     "hl": [
+      "energy shipping",
+      "エネルギー輸送"
+     ],
+     "start": 47.315,
+     "end": 51.186,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "Prices for liquefied natural gas, or LNG, went up.",
+     "jp": "液化天然ガス、つまりLNGの価格が上がりました。",
+     "hl": [
+      "went up",
+      "上がりました"
+     ],
+     "start": 51.836,
+     "end": 55.327,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "Power companies that import gas looked for a cheaper fuel.",
+     "jp": "ガスを輸入する電力会社は、安い燃料を探しました。",
+     "hl": [
+      "cheaper fuel",
+      "安い燃料"
+     ],
+     "start": 55.977,
+     "end": 59.338,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "Many of them simply ran their coal plants more.",
+     "jp": "多くは、石炭火力をもっと動かしました。",
+     "hl": [
+      "coal plants",
+      "石炭火力"
+     ],
+     "start": 59.988,
+     "end": 62.506,
+     "audio": "02_04.wav"
+    }
+   ],
+   "start": 44.096,
+   "end": 63.506
+  },
+  {
+   "id": "switch",
+   "chapter": "GAS TO COAL",
+   "vis": {
+    "type": "cards",
+    "title": "Power in 2026: what grows?",
+    "title_jp": "2026年の発電:何が増える?",
+    "items": [
+     {
+      "title": "Electricity demand",
+      "jp": "電力需要",
+      "value": "+3%",
+      "note": "IEA forecast",
+      "color": "green"
+     },
+     {
+      "title": "Gas power",
+      "jp": "ガス火力の発電量",
+      "value": "−0.5%",
+      "note": "IEA forecast",
+      "color": "navy"
+     },
+     {
+      "title": "Coal power",
+      "jp": "石炭火力の発電量",
+      "value": "+1.3%",
+      "note": "IEA forecast",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "Experts call this gas-to-coal switching.",
+     "jp": "これを「ガスから石炭への切り替え」と呼びます。",
+     "hl": [
+      "gas-to-coal switching",
+      "ガスから石炭への切り替え"
+     ],
+     "start": 64.106,
+     "end": 66.082,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "World electricity demand grows about 3 percent this year.",
+     "jp": "今年、世界の電力需要は約3%増えます。",
+     "hl": [
+      "3 percent",
+      "3%"
+     ],
+     "start": 66.732,
+     "end": 70.487,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "But power from gas is expected to fall slightly.",
+     "jp": "でも、ガス火力の発電は少し減る見通しです。",
+     "hl": [
+      "fall slightly",
+      "少し減る"
+     ],
+     "start": 71.137,
+     "end": 73.961,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "Power from coal rises by 1.3 percent.",
+     "jp": "石炭火力の発電は1.3%増えます。",
+     "hl": [
+      "1.3 percent",
+      "1.3%"
+     ],
+     "start": 74.611,
+     "end": 77.389,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "Even so, renewables still cover most of the new demand.",
+     "jp": "それでも、新しい需要の大半は再生可能エネルギーがまかないます。",
+     "hl": [
+      "renewables",
+      "再生可能エネルギー"
+     ],
+     "start": 78.039,
+     "end": 81.224,
+     "audio": "03_04.wav"
+    }
+   ],
+   "start": 63.506,
+   "end": 82.224
+  },
+  {
+   "id": "map",
+   "chapter": "WHO SWITCHED?",
+   "vis": {
+    "type": "map",
+    "title": "Who leaned on coal in 2026?",
+    "title_jp": "2026年、石炭に頼った国",
+    "markers": [
+     {
+      "label": "Germany",
+      "jp": "ドイツ",
+      "lat": 51,
+      "lon": 10,
+      "color": "red"
+     },
+     {
+      "label": "Japan",
+      "jp": "日本",
+      "lat": 36,
+      "lon": 138,
+      "color": "red",
+      "dy": 70
+     },
+     {
+      "label": "Korea",
+      "jp": "韓国",
+      "lat": 37,
+      "lon": 127,
+      "color": "red",
+      "dx": -200,
+      "dy": -30
+     },
+     {
+      "label": "India +7%",
+      "jp": "インド",
+      "lat": 21,
+      "lon": 78,
+      "color": "red",
+      "dx": -250,
+      "dy": 60
+     },
+     {
+      "label": "US −8%",
+      "jp": "米国",
+      "lat": 39,
+      "lon": -98,
+      "color": "navy"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "So, who switched to coal?",
+     "jp": "では、誰が石炭に切り替えたのでしょう?",
+     "hl": [
+      "switched to coal",
+      "石炭に切り替えた"
+     ],
+     "start": 82.824,
+     "end": 84.125,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Germany burned more coal to use less LNG.",
+     "jp": "ドイツは、LNGを減らすために石炭を増やしました。",
+     "hl": [
+      "use less LNG",
+      "LNGを減らす"
+     ],
+     "start": 84.775,
+     "end": 87.569,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "Japan and Korea did the same, using imported coal.",
+     "jp": "日本と韓国も同じく、輸入した石炭で対応しました。",
+     "hl": [
+      "imported coal",
+      "輸入した石炭"
+     ],
+     "start": 88.219,
+     "end": 91.4,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "India's demand jumps about 7 percent, after a weak monsoon cut hydropower.",
+     "jp": "弱いモンスーンで水力が減り、インドの需要は約7%増えます。",
+     "hl": [
+      "7 percent",
+      "7%"
+     ],
+     "start": 92.05,
+     "end": 97.14,
+     "audio": "04_03.wav"
+    },
+    {
+     "en": "In the US, cheap home-grown gas cuts coal use by about 8 percent.",
+     "jp": "米国では安い国産ガスのおかげで、石炭は約8%減ります。",
+     "hl": [
+      "home-grown gas",
+      "国産ガス"
+     ],
+     "start": 97.79,
+     "end": 102.016,
+     "audio": "04_04.wav"
+    }
+   ],
+   "start": 82.224,
+   "end": 103.016
+  },
+  {
+   "id": "share",
+   "chapter": "THE BIG USERS",
+   "vis": {
+    "type": "meter",
+    "title": "Who uses the world's coal? (2025)",
+    "title_jp": "世界の石炭を使うのは?(2025年)",
+    "total": 100,
+    "total_label": "World = 100%",
+    "items": [
+     {
+      "label": "China",
+      "jp": "中国",
+      "value": 56,
+      "display": "56%",
+      "color": "red"
+     },
+     {
+      "label": "India",
+      "jp": "インド",
+      "value": 15,
+      "display": "15%",
+      "color": "navy"
+     },
+     {
+      "label": "Rest of the world",
+      "jp": "その他",
+      "value": 29,
+      "display": "29%",
+      "color": "#B8BCC6"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3
+    ],
+    "count": "71%",
+    "count_sub": "中国+インド",
+    "count_at": 3
+   },
+   "beats": [
+    {
+     "en": "Still, the biggest player is China.",
+     "jp": "それでも、最大の使い手は中国です。",
+     "hl": [
+      "China",
+      "中国"
+     ],
+     "start": 103.616,
+     "end": 105.303,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "China burns 56 percent of the world's coal.",
+     "jp": "中国は、世界の石炭の56%を燃やしています。",
+     "hl": [
+      "56 percent",
+      "56%"
+     ],
+     "start": 105.953,
+     "end": 108.672,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "India is second, with 15 percent.",
+     "jp": "2位はインドで、15%です。",
+     "hl": [
+      "15 percent",
+      "15%"
+     ],
+     "start": 109.322,
+     "end": 111.572,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "Together, they use more than two-thirds.",
+     "jp": "2か国で、3分の2を超えます。",
+     "hl": [
+      "two-thirds",
+      "3分の2"
+     ],
+     "start": 112.222,
+     "end": 114.297,
+     "audio": "05_03.wav"
+    },
+    {
+     "en": "So their choices decide where coal goes next.",
+     "jp": "だから、この2か国の選択が石炭の行方を決めます。",
+     "hl": [
+      "their choices",
+      "2か国の選択"
+     ],
+     "start": 114.947,
+     "end": 117.368,
+     "audio": "05_04.wav"
+    }
+   ],
+   "start": 103.016,
+   "end": 118.368
+  },
+  {
+   "id": "price",
+   "chapter": "PRICES",
+   "vis": {
+    "type": "versus",
+    "title": "Coal prices rose in 2026",
+    "title_jp": "2026年、石炭価格も上昇",
+    "left": {
+     "title": "Power-plant coal",
+     "jp": "発電用(1月→11月)",
+     "value": "+40%",
+     "color": "red"
+    },
+    "right": {
+     "title": "Steelmaking coal",
+     "jp": "製鉄用(1トン, 11月)",
+     "value": "$270",
+     "color": "navy"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Higher demand also lifted coal prices.",
+     "jp": "需要が増えて、石炭の価格も上がりました。",
+     "hl": [
+      "coal prices",
+      "石炭の価格"
+     ],
+     "start": 118.968,
+     "end": 121.468,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "Power-plant coal was about 40 percent higher in November than in January.",
+     "jp": "発電用の石炭は、11月には年初より約40%高くなりました。",
+     "hl": [
+      "40 percent higher",
+      "約40%高く"
+     ],
+     "start": 122.118,
+     "end": 126.826,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "Coal for steelmaking rose from about 230 to 270 dollars a tonne.",
+     "jp": "製鉄用の石炭は、1トン約230ドルから270ドルへ。",
+     "hl": [
+      "270 dollars",
+      "270ドル"
+     ],
+     "start": 127.476,
+     "end": 132.936,
+     "audio": "06_02.wav"
+    },
+    {
+     "en": "Still, prices are below the peaks of 2022 and 2023.",
+     "jp": "それでも、2022〜23年のピークよりは低い水準です。",
+     "hl": [
+      "below the peaks",
+      "ピークよりは低い"
+     ],
+     "start": 133.586,
+     "end": 138.096,
+     "audio": "06_03.wav"
+    }
+   ],
+   "start": 118.368,
+   "end": 139.096
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR JAPAN",
+   "vis": {
+    "type": "cards",
+    "title": "What it means for Japan",
+    "title_jp": "日本への意味",
+    "items": [
+     {
+      "title": "Fuel from abroad",
+      "jp": "石炭もLNGも輸入",
+      "value": "Import",
+      "color": "navy"
+     },
+     {
+      "title": "Backup fuel",
+      "jp": "発電の予備",
+      "value": "Coal",
+      "color": "navy"
+     },
+     {
+      "title": "Trade-off",
+      "jp": "電気代 vs 排出",
+      "value": "CO₂ ↑",
+      "color": "red"
+     },
+     {
+      "title": "Plan B",
+      "jp": "燃料の備え",
+      "value": "Plan B",
+      "color": "green"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for Japan?",
+     "jp": "日本にとっての意味は?",
+     "hl": [
+      "Japan",
+      "日本"
+     ],
+     "start": 139.696,
+     "end": 141.16,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "Japan buys almost all of its coal and gas from abroad.",
+     "jp": "日本は、石炭もガスもほぼすべて海外から買っています。",
+     "hl": [
+      "from abroad",
+      "海外から"
+     ],
+     "start": 141.81,
+     "end": 145.159,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "When LNG gets expensive, coal becomes a backup fuel for power.",
+     "jp": "LNGが高くなると、石炭が発電の予備の燃料になります。",
+     "hl": [
+      "backup fuel",
+      "予備の燃料"
+     ],
+     "start": 145.809,
+     "end": 149.955,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "It may help hold down power costs, but it adds emissions.",
+     "jp": "電気代は抑えられるかもしれませんが、排出は増えます。",
+     "hl": [
+      "adds emissions",
+      "排出は増え"
+     ],
+     "start": 150.605,
+     "end": 153.854,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "For companies, energy plans now need a plan B for fuel.",
+     "jp": "企業のエネルギー計画にも、燃料の「プランB」が必要です。",
+     "hl": [
+      "plan B",
+      "プランB"
+     ],
+     "start": 154.504,
+     "end": 157.994,
+     "audio": "07_04.wav"
+    }
+   ],
+   "start": 139.096,
+   "end": 158.994
+  },
+  {
+   "id": "quote",
+   "chapter": "THE IEA'S VIEW",
+   "vis": {
+    "type": "quote",
+    "text": "The Middle East conflict has dealt an unprecedented shock to energy markets…",
+    "jp": "中東の紛争は、エネルギー市場に前例のない衝撃を与え…",
+    "by": "Shinichi Kihara, IEA Director of Energy Markets and Security (Dec 2026)"
+   },
+   "beats": [
+    {
+     "en": "The IEA's Shinichi Kihara called it an unprecedented shock to energy markets.",
+     "jp": "IEAの木原晋一氏は、エネルギー市場への「前例のない衝撃」と表現しました。",
+     "hl": [
+      "unprecedented shock",
+      "前例のない衝撃"
+     ],
+     "start": 159.594,
+     "end": 164.763,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "Coal filled the gap when gas became too expensive.",
+     "jp": "ガスが高すぎたとき、石炭が穴を埋めました。",
+     "hl": [
+      "filled the gap",
+      "穴を埋めました"
+     ],
+     "start": 165.413,
+     "end": 168.359,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "But he also said coal demand could start to decline slowly.",
+     "jp": "ただ、石炭需要はゆっくり減り始める可能性がある、とも述べています。",
+     "hl": [
+      "decline slowly",
+      "ゆっくり減り始める"
+     ],
+     "start": 169.009,
+     "end": 172.502,
+     "audio": "08_02.wav"
+    }
+   ],
+   "start": 158.994,
+   "end": 173.502
+  },
+  {
+   "id": "views",
+   "chapter": "TWO VIEWS",
+   "vis": {
+    "type": "versus",
+    "title": "Is coal really back?",
+    "title_jp": "石炭は本当に復活?",
+    "left": {
+     "title": "Here to stay",
+     "jp": "しばらく続く",
+     "value": "Backup",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Just a bump",
+     "jp": "一時的な山",
+     "value": "Stopgap",
+     "color": "red"
+    },
+    "at": [
+     1,
+     3
+    ]
+   },
+   "beats": [
+    {
+     "en": "There are two ways to see this.",
+     "jp": "見方は2つあります。",
+     "hl": [
+      "two ways",
+      "2つ"
+     ],
+     "start": 174.102,
+     "end": 175.536,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "One view: coal is a reliable backup, and that will not change soon.",
+     "jp": "1つ目:石炭は頼れる予備で、それはすぐには変わらない。",
+     "hl": [
+      "reliable backup",
+      "頼れる予備"
+     ],
+     "start": 176.186,
+     "end": 180.1,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "New gas power plants can take up to seven years to build.",
+     "jp": "新しいガス火力は、建設に最長7年かかることもあります。",
+     "hl": [
+      "seven years",
+      "7年"
+     ],
+     "start": 180.75,
+     "end": 184.059,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "The other view: this is a stopgap, not a comeback.",
+     "jp": "もう1つ:これは復活ではなく、一時しのぎだ。",
+     "hl": [
+      "stopgap",
+      "一時しのぎ"
+     ],
+     "start": 184.709,
+     "end": 187.59,
+     "audio": "09_03.wav"
+    },
+    {
+     "en": "The IEA assumes LNG prices return to normal in 2028.",
+     "jp": "IEAは、LNG価格が2028年に元に戻ると想定しています。",
+     "hl": [
+      "return to normal",
+      "元に戻る"
+     ],
+     "start": 188.24,
+     "end": 193.014,
+     "audio": "09_04.wav"
+    },
+    {
+     "en": "And China's coal share of power may fall below half in 2028.",
+     "jp": "中国の発電に占める石炭も、2028年に半分を切る見通しです。",
+     "hl": [
+      "below half",
+      "半分を切る"
+     ],
+     "start": 193.664,
+     "end": 197.779,
+     "audio": "09_05.wav"
+    }
+   ],
+   "start": 173.502,
+   "end": 198.779
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "fall back on",
+      "jp": "(いざという時に)〜に頼る",
+      "key": "fall back on",
+      "ex": "If the new supplier is late, we can fall back on our old one.",
+      "ex_jp": "新しい仕入れ先が遅れたら、前の仕入れ先に頼れます。"
+     },
+     {
+      "en": "stopgap",
+      "jp": "一時しのぎ(の策)",
+      "key": "stopgap",
+      "ex": "This is only a stopgap until the new system is ready.",
+      "ex_jp": "これは新しいシステムができるまでの、一時しのぎにすぎません。"
+     },
+     {
+      "en": "trade-off",
+      "jp": "兼ね合い・代償",
+      "key": "trade-off",
+      "ex": "There is a trade-off between cost and speed here.",
+      "ex_jp": "ここでは、コストとスピードの兼ね合いがあります。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 199.379,
+     "end": 201.124,
+     "audio": "10_00.wav"
+    },
+    {
+     "en": "fall back on.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "fall back on",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 201.774,
+     "end": 202.642,
+     "audio": "10_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 203.292,
+     "end": 205.792,
+     "audio": "10_02.wav"
+    },
+    {
+     "en": "If the new supplier is late, we can fall back on our old one.",
+     "jp": "新しい仕入れ先が遅れたら、前の仕入れ先に頼れます。",
+     "hl": [
+      "fall back on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 206.442,
+     "end": 209.856,
+     "audio": "10_03.wav"
+    },
+    {
+     "en": "If the new supplier is late, we can fall back on our old one.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "fall back on",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 210.506,
+     "end": 213.923,
+     "audio": "10_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 214.573,
+     "end": 217.573,
+     "audio": "10_05.wav"
+    },
+    {
+     "en": "stopgap.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "stopgap",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 218.223,
+     "end": 218.947,
+     "audio": "10_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 219.597,
+     "end": 222.097,
+     "audio": "10_07.wav"
+    },
+    {
+     "en": "This is only a stopgap until the new system is ready.",
+     "jp": "これは新しいシステムができるまでの、一時しのぎにすぎません。",
+     "hl": [
+      "stopgap",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 222.747,
+     "end": 225.85,
+     "audio": "10_08.wav"
+    },
+    {
+     "en": "This is only a stopgap until the new system is ready.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "stopgap",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 226.5,
+     "end": 229.603,
+     "audio": "10_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 230.253,
+     "end": 233.253,
+     "audio": "10_10.wav"
+    },
+    {
+     "en": "trade-off.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "trade-off",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 233.903,
+     "end": 234.535,
+     "audio": "10_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 235.185,
+     "end": 237.685,
+     "audio": "10_12.wav"
+    },
+    {
+     "en": "There is a trade-off between cost and speed here.",
+     "jp": "ここでは、コストとスピードの兼ね合いがあります。",
+     "hl": [
+      "trade-off",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 238.335,
+     "end": 240.75,
+     "audio": "10_13.wav"
+    },
+    {
+     "en": "There is a trade-off between cost and speed here.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "trade-off",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 241.4,
+     "end": 243.815,
+     "audio": "10_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 244.465,
+     "end": 247.465,
+     "audio": "10_15.wav"
+    }
+   ],
+   "start": 198.779,
+   "end": 248.465
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "fall back on",
+     "stopgap",
+     "trade-off"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 249.065,
+     "end": 252.04,
+     "audio": "11_00.wav"
+    }
+   ],
+   "start": 248.465,
+   "end": 253.04
+  }
+ ],
+ "total": 253.04,
+ "portrait": null
+}

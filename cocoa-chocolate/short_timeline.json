@@ -1,0 +1,106 @@
+{
+ "scenes": [
+  {
+   "id": "gap",
+   "chapter": "",
+   "vis": {
+    "type": "versus",
+    "title": "Cocoa vs. chocolate",
+    "title_jp": "カカオとチョコの値段",
+    "left": {
+     "title": "Cocoa",
+     "jp": "カカオの卸値(ピーク比)",
+     "value": "−70%",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Chocolate",
+     "jp": "米国のチョコ店頭価格(前年比・2026年初め)",
+     "value": "+14%",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "Cocoa, the bean behind chocolate, has dropped about 70% from its peak.",
+     "jp": "チョコの原料カカオは、ピークから約70%下落。",
+     "hl": [
+      "about 70%",
+      "約70%"
+     ],
+     "start": 0.6,
+     "end": 5.29,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "But in early 2026, US chocolate prices were 14% higher than a year before.",
+     "jp": "でも2026年初め、米国のチョコは前年比14%高。",
+     "hl": [
+      "14% higher",
+      "14%高"
+     ],
+     "start": 5.941,
+     "end": 11.907,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "Makers still face high costs, so they pass them on to shoppers.",
+     "jp": "メーカーはまだ高いコストを抱え、それを買い手に転嫁しています。",
+     "hl": [
+      "pass them on",
+      "転嫁"
+     ],
+     "start": 12.557,
+     "end": 16.053,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "At work: We can't pass on all of the cost increase to customers.",
+     "jp": "仕事なら「コスト上昇分をすべてお客様に転嫁することはできません」。",
+     "hl": [
+      "pass on",
+      "転嫁"
+     ],
+     "start": 16.703,
+     "end": 20.074,
+     "audio": "00_03.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 21.074
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "We can't pass on all of it.",
+    "jp": "すべては転嫁できない",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "So why does chocolate stay expensive? Watch the full video.",
+     "jp": "では、なぜチョコは高いまま? くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ],
+     "start": 21.674,
+     "end": 25.117,
+     "audio": "01_00.wav"
+    }
+   ],
+   "start": 21.074,
+   "end": 26.117
+  }
+ ],
+ "total": 26.117,
+ "portrait": {
+  "head": "<div class='q'>コストを<b>価格に転嫁</b>。<br>英語で?</div><div class='e'>pass on</div>"
+ }
+}

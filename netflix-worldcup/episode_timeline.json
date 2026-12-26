@@ -1,0 +1,1183 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "THE BIG DEAL",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Netflix's reported price for 2 World Cups (US)",
+    "value": 4,
+    "decimals": 0,
+    "prefix": "up to $",
+    "suffix": "B",
+    "tag": "2030 + 2034 World Cups",
+    "sub": "米国での2大会の放映権(米メディア報道)",
+    "src": "Source: FIFA (Dec 17, 2026); price: US media via AFP",
+    "art": "screen",
+    "art_label": "LIVE",
+    "num_at": 1,
+    "tag_at": 2
+   },
+   "beats": [
+    {
+     "en": "The World Cup is the biggest sports event on the planet.",
+     "jp": "ワールドカップは、地球上で最大のスポーツイベントです。",
+     "hl": [
+      "biggest sports event",
+      "最大のスポーツイベント"
+     ],
+     "start": 0.6,
+     "end": 3.65,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "Now Netflix has bought the US rights to two of them.",
+     "jp": "そのうち2大会の米国での放映権を、ネットフリックスが買いました。",
+     "hl": [
+      "US rights",
+      "米国での放映権"
+     ],
+     "start": 4.3,
+     "end": 7.192,
+     "audio": "00_01.wav"
+    },
+    {
+     "en": "The 2030 and 2034 men's tournaments, FIFA announced on December 17.",
+     "jp": "2030年と2034年の男子大会だと、FIFAが12月17日に発表しました。",
+     "hl": [
+      "2030 and 2034",
+      "2030年と2034年"
+     ],
+     "start": 7.842,
+     "end": 13.788,
+     "audio": "00_02.wav"
+    },
+    {
+     "en": "US media say the price is up to four billion dollars.",
+     "jp": "米メディアによると、価格は最大40億ドルです。",
+     "hl": [
+      "four billion dollars",
+      "40億ドル"
+     ],
+     "start": 14.438,
+     "end": 17.742,
+     "audio": "00_03.wav"
+    },
+    {
+     "en": "Today: why sports are moving from TV to streaming.",
+     "jp": "今日は、スポーツがテレビから配信へ移る理由の話です。",
+     "hl": [
+      "from TV to streaming",
+      "テレビから配信へ"
+     ],
+     "start": 18.392,
+     "end": 21.374,
+     "audio": "00_04.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 22.374
+  },
+  {
+   "id": "deal",
+   "chapter": "WHAT HAPPENED",
+   "vis": {
+    "type": "cards",
+    "title": "What Netflix bought",
+    "title_jp": "ネットフリックスが買ったもの",
+    "items": [
+     {
+      "title": "Matches",
+      "jp": "試合",
+      "value": "104",
+      "note": "every match, per tournament",
+      "color": "navy"
+     },
+     {
+      "title": "Languages",
+      "jp": "言語",
+      "value": "EN + ES",
+      "note": "English and Spanish",
+      "color": "navy"
+     },
+     {
+      "title": "Plans",
+      "jp": "料金プラン",
+      "value": "All",
+      "note": "every subscription tier",
+      "color": "green"
+     },
+     {
+      "title": "Women's World Cup",
+      "jp": "女子W杯",
+      "value": "2027·31",
+      "note": "already bought in 2024",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Let's look at the deal.",
+     "jp": "契約の中身を見てみましょう。",
+     "hl": [
+      "the deal",
+      "契約の中身"
+     ],
+     "start": 22.974,
+     "end": 24.017,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "Netflix gets every match, 104 games in each tournament.",
+     "jp": "全試合、1大会104試合が対象です。",
+     "hl": [
+      "every match",
+      "全試合"
+     ],
+     "start": 24.667,
+     "end": 28.636,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "It will stream them in both English and Spanish.",
+     "jp": "英語とスペイン語の両方で配信します。",
+     "hl": [
+      "English and Spanish",
+      "英語とスペイン語"
+     ],
+     "start": 29.286,
+     "end": 31.74,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "FIFA says the games will be on every Netflix plan.",
+     "jp": "FIFAによると、すべての料金プランで見られます。",
+     "hl": [
+      "every Netflix plan",
+      "すべての料金プラン"
+     ],
+     "start": 32.39,
+     "end": 35.233,
+     "audio": "01_03.wav"
+    },
+    {
+     "en": "Netflix already holds the US rights to the next two Women's World Cups.",
+     "jp": "次の女子W杯2大会の米国での権利も、すでに持っています。",
+     "hl": [
+      "Women's World Cups",
+      "女子W杯"
+     ],
+     "start": 35.883,
+     "end": 40.204,
+     "audio": "01_04.wav"
+    }
+   ],
+   "start": 22.374,
+   "end": 41.204
+  },
+  {
+   "id": "map",
+   "chapter": "WHERE THE GAMES ARE",
+   "vis": {
+    "type": "map",
+    "title": "From the host countries to US screens",
+    "title_jp": "開催国から、米国の画面へ",
+    "markers": [
+     {
+      "label": "Spain · Portugal · Morocco",
+      "jp": "2030",
+      "lat": 38.0,
+      "lon": -5.0,
+      "color": "navy",
+      "dx": 0,
+      "dy": -20
+     },
+     {
+      "label": "Saudi Arabia",
+      "jp": "2034",
+      "lat": 24.7,
+      "lon": 46.7,
+      "color": "navy",
+      "dx": 0,
+      "dy": 40
+     },
+     {
+      "label": "Uruguay · Argentina · Paraguay",
+      "jp": "2030 opening games",
+      "lat": -34.9,
+      "lon": -56.2,
+      "color": "green",
+      "dx": 20,
+      "dy": 20
+     },
+     {
+      "label": "US viewers",
+      "jp": "米国の視聴者",
+      "lat": 39.0,
+      "lon": -98.0,
+      "color": "red",
+      "dx": -120,
+      "dy": 100
+     }
+    ],
+    "arcs": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "arc_at": [
+     4,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Where will the games be played?",
+     "jp": "試合はどこで行われるのでしょう?",
+     "hl": [
+      "played",
+      "行われる"
+     ],
+     "start": 41.804,
+     "end": 43.244,
+     "audio": "02_00.wav"
+    },
+    {
+     "en": "In 2030, Spain, Portugal and Morocco will host.",
+     "jp": "2030年は、スペイン、ポルトガル、モロッコが開催国です。",
+     "hl": [
+      "host",
+      "開催国"
+     ],
+     "start": 43.894,
+     "end": 47.492,
+     "audio": "02_01.wav"
+    },
+    {
+     "en": "In 2034, the tournament goes to Saudi Arabia.",
+     "jp": "2034年は、サウジアラビアで行われます。",
+     "hl": [
+      "Saudi Arabia",
+      "サウジアラビア"
+     ],
+     "start": 48.142,
+     "end": 51.588,
+     "audio": "02_02.wav"
+    },
+    {
+     "en": "Three South American countries will host the opening games of 2030.",
+     "jp": "2030年の開幕の試合は、南米の3か国でも行われます。",
+     "hl": [
+      "opening games",
+      "開幕の試合"
+     ],
+     "start": 52.238,
+     "end": 56.592,
+     "audio": "02_03.wav"
+    },
+    {
+     "en": "Wherever they play, Americans will watch them on Netflix.",
+     "jp": "どこで試合があっても、米国の人はネットフリックスで見ることになります。",
+     "hl": [
+      "on Netflix",
+      "ネットフリックスで"
+     ],
+     "start": 57.242,
+     "end": 60.552,
+     "audio": "02_04.wav"
+    }
+   ],
+   "start": 41.204,
+   "end": 61.552
+  },
+  {
+   "id": "steps",
+   "chapter": "NETFLIX GOES LIVE",
+   "vis": {
+    "type": "cards",
+    "title": "Netflix's path into live sports",
+    "title_jp": "ネットフリックスのライブスポーツへの道",
+    "items": [
+     {
+      "title": "First live events",
+      "jp": "初めてのライブ配信",
+      "value": "2023",
+      "note": "November",
+      "color": "navy"
+     },
+     {
+      "title": "NFL on Christmas",
+      "jp": "NFLのクリスマス試合",
+      "value": "2024",
+      "note": "weekly WWE from 2025",
+      "color": "navy"
+     },
+     {
+      "title": "WBC in Japan",
+      "jp": "日本でWBCを独占配信",
+      "value": "2026",
+      "note": "all 47 games",
+      "color": "red"
+     },
+     {
+      "title": "Men's World Cup",
+      "jp": "男子W杯(米国)",
+      "value": "2030",
+      "note": "and 2034",
+      "color": "red"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "Netflix did not start with sports.",
+     "jp": "ネットフリックスは、スポーツから始めたわけではありません。",
+     "hl": [
+      "did not start",
+      "始めたわけではない"
+     ],
+     "start": 62.152,
+     "end": 64.004,
+     "audio": "03_00.wav"
+    },
+    {
+     "en": "It began live events in November 2023.",
+     "jp": "2023年11月に、ライブ配信を始めました。",
+     "hl": [
+      "live events",
+      "ライブ配信"
+     ],
+     "start": 64.654,
+     "end": 67.653,
+     "audio": "03_01.wav"
+    },
+    {
+     "en": "Then came NFL games on Christmas Day, and weekly wrestling.",
+     "jp": "次に、クリスマスのNFLの試合や、毎週のプロレスが来ました。",
+     "hl": [
+      "NFL games",
+      "NFLの試合"
+     ],
+     "start": 68.303,
+     "end": 71.994,
+     "audio": "03_02.wav"
+    },
+    {
+     "en": "In March 2026, it streamed the World Baseball Classic in Japan.",
+     "jp": "2026年3月には、日本でWBCを配信しました。",
+     "hl": [
+      "World Baseball Classic",
+      "WBC"
+     ],
+     "start": 72.644,
+     "end": 77.304,
+     "audio": "03_03.wav"
+    },
+    {
+     "en": "The men's World Cup is its largest live sports deal so far.",
+     "jp": "男子W杯は、これまでで最大のライブスポーツの契約です。",
+     "hl": [
+      "largest",
+      "最大"
+     ],
+     "start": 77.954,
+     "end": 81.641,
+     "audio": "03_04.wav"
+    }
+   ],
+   "start": 61.552,
+   "end": 82.641
+  },
+  {
+   "id": "why",
+   "chapter": "WHY LIVE SPORTS",
+   "vis": {
+    "type": "flow",
+    "title": "Why streamers want live sports",
+    "title_jp": "配信会社がライブスポーツを欲しがる理由",
+    "items": [
+     {
+      "title": "Huge live crowds",
+      "jp": "大勢が同時に見る",
+      "color": "navy"
+     },
+     {
+      "title": "New sign-ups",
+      "jp": "新しい会員",
+      "color": "navy"
+     },
+     {
+      "title": "Ads and sponsors",
+      "jp": "広告とスポンサー",
+      "color": "green"
+     },
+     {
+      "title": "Higher prices for rights",
+      "jp": "放映権料が上がる",
+      "color": "red"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Why do streamers want sports so much?",
+     "jp": "なぜ配信会社は、これほどスポーツを欲しがるのでしょう?",
+     "hl": [
+      "want sports",
+      "スポーツを欲しがる"
+     ],
+     "start": 83.241,
+     "end": 85.258,
+     "audio": "04_00.wav"
+    },
+    {
+     "en": "Most shows can be watched any time, but sports are live.",
+     "jp": "多くの番組はいつでも見られますが、スポーツは生中継です。",
+     "hl": [
+      "live",
+      "生中継"
+     ],
+     "start": 85.908,
+     "end": 89.088,
+     "audio": "04_01.wav"
+    },
+    {
+     "en": "Nearly 40 million Americans watched this year's World Cup final.",
+     "jp": "今年のW杯決勝は、米国で4,000万人近くが見ました。",
+     "hl": [
+      "40 million",
+      "4,000万人"
+     ],
+     "start": 89.738,
+     "end": 93.85,
+     "audio": "04_02.wav"
+    },
+    {
+     "en": "Big live events can bring new members and advertisers.",
+     "jp": "大きなライブイベントは、新しい会員や広告主を呼び込めます。",
+     "hl": [
+      "new members",
+      "新しい会員"
+     ],
+     "start": 94.5,
+     "end": 97.758,
+     "audio": "04_03.wav"
+    },
+    {
+     "en": "So the bidding gets tougher, and rights prices go up.",
+     "jp": "だから入札が激しくなり、放映権の価格が上がります。",
+     "hl": [
+      "rights prices",
+      "放映権の価格"
+     ],
+     "start": 98.408,
+     "end": 101.122,
+     "audio": "04_04.wav"
+    }
+   ],
+   "start": 82.641,
+   "end": 102.122
+  },
+  {
+   "id": "wbc",
+   "chapter": "IT ALREADY HAPPENED IN JAPAN",
+   "vis": {
+    "type": "bars",
+    "title": "WBC rights fee in Japan (reported, billion yen)",
+    "title_jp": "WBCの日本での放映権料(報道ベース・億円)",
+    "items": [
+     {
+      "label": "2023 (TV)",
+      "value": 30,
+      "display": "¥3B",
+      "color": "navy"
+     },
+     {
+      "label": "2026 (Netflix)",
+      "value": 150,
+      "display": "¥15B",
+      "color": "red"
+     }
+    ],
+    "at": [
+     2,
+     3
+    ],
+    "note": "Source: Mainichi Shimbun via Asia Business Daily (Mar 2026)"
+   },
+   "beats": [
+    {
+     "en": "Japan has already seen this change.",
+     "jp": "日本は、すでにこの変化を経験しています。",
+     "hl": [
+      "already seen",
+      "すでに経験"
+     ],
+     "start": 102.722,
+     "end": 104.481,
+     "audio": "05_00.wav"
+    },
+    {
+     "en": "Netflix streamed all 47 games of the 2026 WBC in Japan.",
+     "jp": "ネットフリックスは、2026年のWBC全47試合を日本で配信しました。",
+     "hl": [
+      "all 47 games",
+      "全47試合"
+     ],
+     "start": 105.131,
+     "end": 111.121,
+     "audio": "05_01.wav"
+    },
+    {
+     "en": "For 2023, the fee was about three billion yen, the Mainichi reported.",
+     "jp": "毎日新聞によると、2023年の権利料は約30億円でした。",
+     "hl": [
+      "three billion yen",
+      "約30億円"
+     ],
+     "start": 111.771,
+     "end": 116.616,
+     "audio": "05_02.wav"
+    },
+    {
+     "en": "Netflix reportedly paid about 15 billion yen, five times more.",
+     "jp": "ネットフリックスは約150億円、5倍を払ったと報じられました。",
+     "hl": [
+      "five times",
+      "5倍"
+     ],
+     "start": 117.266,
+     "end": 121.545,
+     "audio": "05_03.wav"
+    },
+    {
+     "en": "Japan's TV networks were outbid, so the games were not on regular TV.",
+     "jp": "日本のテレビ局は競り負け、試合は地上波で放送されませんでした。",
+     "hl": [
+      "outbid",
+      "競り負け"
+     ],
+     "start": 122.195,
+     "end": 127.038,
+     "audio": "05_04.wav"
+    }
+   ],
+   "start": 102.122,
+   "end": 128.038
+  },
+  {
+   "id": "views",
+   "chapter": "DID PEOPLE WATCH?",
+   "vis": {
+    "type": "cards",
+    "title": "WBC 2026 on Netflix in Japan",
+    "title_jp": "ネットフリックスでのWBC 2026(日本)",
+    "items": [
+     {
+      "title": "Total views",
+      "jp": "全47試合の合計視聴",
+      "value": "31.4M",
+      "note": "cumulative, not unique viewers",
+      "color": "red"
+     },
+     {
+      "title": "Japan vs Australia",
+      "jp": "日本対オーストラリア",
+      "value": "17.9M",
+      "note": "Netflix Japan's top program ever",
+      "color": "navy"
+     },
+     {
+      "title": "Watched on a TV",
+      "jp": "テレビ画面で視聴",
+      "value": "85%",
+      "note": "share of viewing",
+      "color": "green"
+     }
+    ],
+    "at": [
+     1,
+     2,
+     4
+    ]
+   },
+   "beats": [
+    {
+     "en": "So, did people still watch?",
+     "jp": "では、それでも人は見たのでしょうか?",
+     "hl": [
+      "still watch",
+      "それでも見た"
+     ],
+     "start": 128.638,
+     "end": 130.108,
+     "audio": "06_00.wav"
+    },
+    {
+     "en": "Netflix counted 31.4 million views across all games in Japan.",
+     "jp": "ネットフリックスは、日本で全試合の合計3,140万の視聴を数えました。",
+     "hl": [
+      "31.4 million",
+      "3,140万"
+     ],
+     "start": 130.758,
+     "end": 135.783,
+     "audio": "06_01.wav"
+    },
+    {
+     "en": "Japan versus Australia became its most-watched program ever in Japan.",
+     "jp": "日本対オーストラリアは、日本で過去最も見られた番組になりました。",
+     "hl": [
+      "most-watched",
+      "最も見られた"
+     ],
+     "start": 136.433,
+     "end": 141.074,
+     "audio": "06_02.wav"
+    },
+    {
+     "en": "More than 30% of viewing came from people under 35.",
+     "jp": "視聴の3割超は、35歳未満の人でした。",
+     "hl": [
+      "under 35",
+      "35歳未満"
+     ],
+     "start": 141.724,
+     "end": 145.71,
+     "audio": "06_03.wav"
+    },
+    {
+     "en": "And 85% of viewing was on a TV screen, not a phone.",
+     "jp": "そして視聴の85%は、スマホではなくテレビ画面でした。",
+     "hl": [
+      "TV screen",
+      "テレビ画面"
+     ],
+     "start": 146.36,
+     "end": 150.495,
+     "audio": "06_04.wav"
+    }
+   ],
+   "start": 128.038,
+   "end": 151.495
+  },
+  {
+   "id": "japan",
+   "chapter": "WHAT IT MEANS FOR YOU",
+   "vis": {
+    "type": "flow",
+    "title": "Lessons for Japanese business",
+    "title_jp": "日本のビジネスへの教訓",
+    "items": [
+     {
+      "title": "Rare content wins",
+      "jp": "代わりがない中身",
+      "color": "navy"
+     },
+     {
+      "title": "Own the customer",
+      "jp": "顧客と直接つながる",
+      "color": "navy"
+     },
+     {
+      "title": "Sponsors follow viewers",
+      "jp": "広告は視聴者を追う",
+      "color": "amber"
+     },
+     {
+      "title": "Watch the backlash",
+      "jp": "反発にも注意",
+      "color": "red"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "What does this mean for your work?",
+     "jp": "あなたの仕事には、どんな意味があるでしょう?",
+     "hl": [
+      "your work",
+      "あなたの仕事"
+     ],
+     "start": 152.095,
+     "end": 153.542,
+     "audio": "07_00.wav"
+    },
+    {
+     "en": "First, rare content, like live sports, has strong pricing power.",
+     "jp": "まず、ライブスポーツのような代わりのない中身は、価格の力が強い。",
+     "hl": [
+      "pricing power",
+      "価格の力"
+     ],
+     "start": 154.192,
+     "end": 158.046,
+     "audio": "07_01.wav"
+    },
+    {
+     "en": "Streamers sell directly to members, so they know their customers well.",
+     "jp": "配信会社は会員に直接売るので、顧客をよく知っています。",
+     "hl": [
+      "directly",
+      "直接"
+     ],
+     "start": 158.696,
+     "end": 162.54,
+     "audio": "07_02.wav"
+    },
+    {
+     "en": "For sponsors and ad buyers, the audience is moving to new screens.",
+     "jp": "スポンサーや広告の担当者にとって、視聴者は新しい画面へ移っています。",
+     "hl": [
+      "new screens",
+      "新しい画面"
+     ],
+     "start": 163.19,
+     "end": 167.314,
+     "audio": "07_03.wav"
+    },
+    {
+     "en": "But putting free events behind a fee can anger fans.",
+     "jp": "でも、無料だったものを有料にすると、ファンが怒ることもあります。",
+     "hl": [
+      "anger fans",
+      "ファンが怒る"
+     ],
+     "start": 167.964,
+     "end": 170.978,
+     "audio": "07_04.wav"
+    }
+   ],
+   "start": 151.495,
+   "end": 171.978
+  },
+  {
+   "id": "quote",
+   "chapter": "THE OTHER VIEW",
+   "vis": {
+    "type": "quote",
+    "text": "A sucker punch to American sports fans.",
+    "jp": "「米国のスポーツファンへの不意打ちだ」",
+    "by": "National Association of Broadcasters (via AFP)"
+   },
+   "beats": [
+    {
+     "en": "Not everyone is happy.",
+     "jp": "全員が喜んでいるわけではありません。",
+     "hl": [
+      "happy",
+      "喜んで"
+     ],
+     "start": 172.578,
+     "end": 173.972,
+     "audio": "08_00.wav"
+    },
+    {
+     "en": "Fox Sports, this year's main US broadcaster, said it was disappointed.",
+     "jp": "今年の米国の主な放送局だったFOXスポーツは、「残念だ」と述べました。",
+     "hl": [
+      "disappointed",
+      "残念"
+     ],
+     "start": 174.622,
+     "end": 179.018,
+     "audio": "08_01.wav"
+    },
+    {
+     "en": "A US broadcasters' group called the deal a sucker punch to fans.",
+     "jp": "米国の放送事業者の団体は、ファンへの不意打ちだと呼びました。",
+     "hl": [
+      "sucker punch",
+      "不意打ち"
+     ],
+     "start": 179.668,
+     "end": 183.621,
+     "audio": "08_02.wav"
+    },
+    {
+     "en": "Their worry is that fans without Netflix will be left out.",
+     "jp": "心配は、ネットフリックスに入っていないファンが取り残されることです。",
+     "hl": [
+      "left out",
+      "取り残される"
+     ],
+     "start": 184.271,
+     "end": 187.33,
+     "audio": "08_03.wav"
+    },
+    {
+     "en": "Netflix plans free viewing in tens of thousands of bars and restaurants.",
+     "jp": "ネットフリックスは、数万のバーやレストランで無料で見られるようにする計画です。",
+     "hl": [
+      "free viewing",
+      "無料で見られる"
+     ],
+     "start": 187.98,
+     "end": 192.379,
+     "audio": "08_04.wav"
+    }
+   ],
+   "start": 171.978,
+   "end": 193.379
+  },
+  {
+   "id": "views2",
+   "chapter": "TWO VIEWS",
+   "vis": {
+    "type": "versus",
+    "title": "Two ways to see it",
+    "title_jp": "2つの見方",
+    "left": {
+     "title": "Streaming view",
+     "jp": "配信を歓迎する見方",
+     "value": "Growth",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Fans' worry",
+     "jp": "ファンの心配",
+     "value": "Access",
+     "color": "red"
+    },
+    "at": [
+     0,
+     1
+    ]
+   },
+   "beats": [
+    {
+     "en": "One view: streaming brings new money and new young fans to sports.",
+     "jp": "1つの見方:配信はスポーツに新しいお金と若いファンを呼びます。",
+     "hl": [
+      "new money",
+      "新しいお金"
+     ],
+     "start": 193.979,
+     "end": 197.788,
+     "audio": "09_00.wav"
+    },
+    {
+     "en": "The other view: big events should stay easy for everyone to watch.",
+     "jp": "もう1つの見方:大きなイベントは、誰でも見やすいままであるべきです。",
+     "hl": [
+      "easy for everyone",
+      "誰でも見やすい"
+     ],
+     "start": 198.438,
+     "end": 202.032,
+     "audio": "09_01.wav"
+    },
+    {
+     "en": "The 2030 World Cup is still years away, so details may change.",
+     "jp": "2030年のW杯はまだ数年先なので、細かい点は変わるかもしれません。",
+     "hl": [
+      "years away",
+      "数年先"
+     ],
+     "start": 202.682,
+     "end": 206.851,
+     "audio": "09_02.wav"
+    },
+    {
+     "en": "But the direction is clear: live sports are going online.",
+     "jp": "でも方向ははっきりしています。ライブスポーツはネットへ移っています。",
+     "hl": [
+      "going online",
+      "ネットへ移って"
+     ],
+     "start": 207.501,
+     "end": 210.816,
+     "audio": "09_03.wav"
+    }
+   ],
+   "start": 193.379,
+   "end": 211.816
+  },
+  {
+   "id": "phrases",
+   "chapter": "TODAY'S ENGLISH",
+   "vis": {
+    "type": "phrases",
+    "items": [
+     {
+      "en": "outbid",
+      "jp": "(入札で)〜に競り勝つ",
+      "key": "outbid",
+      "ex": "A bigger rival outbid us for the contract.",
+      "ex_jp": "大手の競合に、契約を競り負けました。"
+     },
+     {
+      "en": "exclusive rights",
+      "jp": "独占権",
+      "key": "exclusive rights",
+      "ex": "We hold the exclusive rights to sell this brand in Japan.",
+      "ex_jp": "このブランドを日本で売る独占権は、当社にあります。"
+     },
+     {
+      "en": "reach a wider audience",
+      "jp": "より多くの人に届く",
+      "key": "reach a wider audience",
+      "ex": "A free trial could help us reach a wider audience.",
+      "ex_jp": "無料お試しで、より多くの人に届くかもしれません。"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "en": "Three phrases for your next meeting.",
+     "jp": "次の会議で使える英語を3つ。",
+     "hl": [
+      "Three phrases",
+      "英語を3つ"
+     ],
+     "step": "intro",
+     "ph": -1,
+     "start": 212.416,
+     "end": 214.161,
+     "audio": "10_00.wav"
+    },
+    {
+     "en": "outbid.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "outbid",
+      ""
+     ],
+     "step": "say",
+     "ph": 0,
+     "start": 214.811,
+     "end": 215.45,
+     "audio": "10_01.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 0,
+     "hold": 2.5,
+     "start": 216.1,
+     "end": 218.6,
+     "audio": "10_02.wav"
+    },
+    {
+     "en": "A bigger rival outbid us for the contract.",
+     "jp": "大手の競合に、契約を競り負けました。",
+     "hl": [
+      "outbid",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "start": 219.25,
+     "end": 221.67,
+     "audio": "10_03.wav"
+    },
+    {
+     "en": "A bigger rival outbid us for the contract.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "outbid",
+      ""
+     ],
+     "step": "ex",
+     "ph": 0,
+     "repeat": true,
+     "start": 222.32,
+     "end": 224.74,
+     "audio": "10_04.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 0,
+     "hold": 3.0,
+     "start": 225.39,
+     "end": 228.39,
+     "audio": "10_05.wav"
+    },
+    {
+     "en": "exclusive rights.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "exclusive rights",
+      ""
+     ],
+     "step": "say",
+     "ph": 1,
+     "start": 229.04,
+     "end": 230.119,
+     "audio": "10_06.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 1,
+     "hold": 2.5,
+     "start": 230.769,
+     "end": 233.269,
+     "audio": "10_07.wav"
+    },
+    {
+     "en": "We hold the exclusive rights to sell this brand in Japan.",
+     "jp": "このブランドを日本で売る独占権は、当社にあります。",
+     "hl": [
+      "exclusive rights",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "start": 233.919,
+     "end": 237.082,
+     "audio": "10_08.wav"
+    },
+    {
+     "en": "We hold the exclusive rights to sell this brand in Japan.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "exclusive rights",
+      ""
+     ],
+     "step": "ex",
+     "ph": 1,
+     "repeat": true,
+     "start": 237.732,
+     "end": 240.896,
+     "audio": "10_09.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 1,
+     "hold": 3.0,
+     "start": 241.546,
+     "end": 244.546,
+     "audio": "10_10.wav"
+    },
+    {
+     "en": "reach a wider audience.",
+     "jp": "この英語の意味は?",
+     "hl": [
+      "reach a wider audience",
+      ""
+     ],
+     "step": "say",
+     "ph": 2,
+     "start": 245.196,
+     "end": 246.515,
+     "audio": "10_11.wav"
+    },
+    {
+     "en": "",
+     "jp": "考えてみよう",
+     "hl": [],
+     "step": "think",
+     "ph": 2,
+     "hold": 2.5,
+     "start": 247.165,
+     "end": 249.665,
+     "audio": "10_12.wav"
+    },
+    {
+     "en": "A free trial could help us reach a wider audience.",
+     "jp": "無料お試しで、より多くの人に届くかもしれません。",
+     "hl": [
+      "reach a wider audience",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "start": 250.315,
+     "end": 253.011,
+     "audio": "10_13.wav"
+    },
+    {
+     "en": "A free trial could help us reach a wider audience.",
+     "jp": "もう一度。声に出して言ってみよう",
+     "hl": [
+      "reach a wider audience",
+      ""
+     ],
+     "step": "ex",
+     "ph": 2,
+     "repeat": true,
+     "start": 253.661,
+     "end": 256.357,
+     "audio": "10_14.wav"
+    },
+    {
+     "en": "",
+     "jp": "(あなたの番)",
+     "hl": [],
+     "step": "ex",
+     "ph": 2,
+     "hold": 3.0,
+     "start": 257.007,
+     "end": 260.007,
+     "audio": "10_15.wav"
+    }
+   ],
+   "start": 211.816,
+   "end": 261.007
+  },
+  {
+   "id": "outro",
+   "chapter": "",
+   "vis": {
+    "type": "outro",
+    "items": [
+     "outbid",
+     "exclusive rights",
+     "reach a wider audience"
+    ]
+   },
+   "beats": [
+    {
+     "en": "Which one will you use this week? Tell us in the comments.",
+     "jp": "今週使うのはどれですか? コメントで教えてください。",
+     "hl": [
+      "this week",
+      "今週"
+     ],
+     "start": 261.607,
+     "end": 264.581,
+     "audio": "11_00.wav"
+    }
+   ],
+   "start": 261.007,
+   "end": 265.581
+  }
+ ],
+ "total": 265.581,
+ "portrait": null
+}

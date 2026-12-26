@@ -1,0 +1,149 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "chapter": "",
+   "vis": {
+    "type": "bigstat",
+    "kicker": "Global debt, end of September 2026",
+    "value": 372,
+    "prefix": "$",
+    "suffix": "tn",
+    "tag": "+$16tn in nine months",
+    "sub": "世界の債務残高(2026年9月末)",
+    "src": "Source: IIF Global Debt Monitor, via Reuters (Dec 8, 2026)",
+    "art": "debt",
+    "num_at": 0,
+    "tag_at": 0
+   },
+   "beats": [
+    {
+     "en": "The world owes a record $372 trillion.",
+     "jp": "世界の借金は、過去最高の372兆ドル。",
+     "hl": [
+      "$372 trillion",
+      "372兆ドル"
+     ],
+     "start": 0.6,
+     "end": 4.306,
+     "audio": "00_00.wav"
+    },
+    {
+     "en": "Governments and AI firms both want more.",
+     "jp": "政府もAI企業も、もっと借りたい。",
+     "hl": [
+      "AI firms",
+      "AI企業"
+     ],
+     "start": 4.956,
+     "end": 7.264,
+     "audio": "00_01.wav"
+    }
+   ],
+   "start": 0.0,
+   "end": 8.264
+  },
+  {
+   "id": "compete",
+   "chapter": "",
+   "vis": {
+    "type": "versus",
+    "title": "Share of global savings absorbed by government deficits",
+    "title_jp": "世界の貯蓄のうち、政府の赤字に回る割合",
+    "left": {
+     "title": "2003–07 average",
+     "jp": "2003〜07年の平均",
+     "value": "8%",
+     "color": "navy"
+    },
+    "right": {
+     "title": "Now",
+     "jp": "現在",
+     "value": "~20%",
+     "color": "red"
+    },
+    "at": [
+     1,
+     2
+    ]
+   },
+   "beats": [
+    {
+     "en": "So they compete for the same money.",
+     "jp": "だから、同じお金を奪い合います。",
+     "hl": [
+      "compete for",
+      "奪い合い"
+     ],
+     "start": 8.864,
+     "end": 10.432,
+     "audio": "01_00.wav"
+    },
+    {
+     "en": "From 2003 to 2007, deficits used 8 percent of world savings.",
+     "jp": "2003〜07年、政府の赤字は世界の貯蓄の8%。",
+     "hl": [
+      "8 percent",
+      "8%"
+     ],
+     "start": 11.082,
+     "end": 16.436,
+     "audio": "01_01.wav"
+    },
+    {
+     "en": "Now, about a fifth.",
+     "jp": "今は約5分の1。",
+     "hl": [
+      "a fifth",
+      "5分の1"
+     ],
+     "start": 17.086,
+     "end": 18.158,
+     "audio": "01_02.wav"
+    },
+    {
+     "en": "At work: We're competing for the same engineers as big tech.",
+     "jp": "仕事なら「同じエンジニアを奪い合っています」。",
+     "hl": [
+      "competing for",
+      "奪い合って"
+     ],
+     "start": 18.808,
+     "end": 22.202,
+     "audio": "01_03.wav"
+    }
+   ],
+   "start": 8.264,
+   "end": 23.202
+  },
+  {
+   "id": "cta",
+   "chapter": "",
+   "vis": {
+    "type": "cta",
+    "en": "The world's debt mountain.",
+    "jp": "世界の借金の山",
+    "btn": "続きは本編で"
+   },
+   "beats": [
+    {
+     "en": "Who is borrowing, and why? Watch the full video.",
+     "jp": "誰が、なぜ借りているのか。くわしくは本編で。",
+     "hl": [
+      "full video",
+      "本編"
+     ],
+     "start": 23.802,
+     "end": 26.427,
+     "audio": "02_00.wav"
+    }
+   ],
+   "start": 23.202,
+   "end": 27.427
+  }
+ ],
+ "total": 27.427,
+ "portrait": {
+  "head": "<div class='q'>お金や人材を<br>「<b>奪い合う</b>」英語で?</div><div class='e'>compete for</div>"
+ }
+}
