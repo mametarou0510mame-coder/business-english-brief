@@ -3,7 +3,7 @@
 ## CURRENT FORMAT (owner, 2026-12-26) — read `studio/listening/README.md`
 
 The channel now makes **会議の英語耳**: one whole English meeting as a story, 30–40 lines, each heard four times, then the whole
-meeting replayed. **One long video a week on YouTube**, nothing else. Open with a listening test in the first second (no
+meeting replayed. **One long video a week on YouTube** (Sundays 20:00 JST), nothing else. Open with a listening test in the first second (no
 explanation first); thumbnails promise one curious, readable thing. Every video is published only after the owner has said
 yes to it. The first one is https://youtu.be/Tc2wj_t84Fg.
 

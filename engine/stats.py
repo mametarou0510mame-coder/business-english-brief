@@ -23,6 +23,9 @@ def main():
         for i, s in enumerate(r.get("shorts") or []):
             if s:
                 ids.append((ep, f"short{i + 1}", s))
+    lis = os.path.join(ROOT, "studio/listening/published.json")  # 会議の英語耳
+    if os.path.exists(lis):
+        ids += [(slug, "listening", r["long"]) for slug, r in json.load(open(lis, encoding="utf-8")).items() if r.get("long")]
     for k in range(0, len(ids), 50):
         chunk = ids[k:k + 50]
         _, j = Y._req("GET", f"{Y.API}/videos?part=statistics,snippet,status,contentDetails&id=" + ",".join(x[2] for x in chunk), headers=H)
@@ -55,6 +58,19 @@ def main():
         for row in out["youtube"]:
             if row["id"] in by:
                 row["analytics"] = by[row["id"]]
+        # 会議の英語耳: views in the first 7 days (Pacific dates; Sunday 20:00 JST is early Sunday there). Data lags 2-3 days.
+        for row in out["youtube"]:
+            if row["kind"] != "listening" or row["privacy"] != "public":
+                continue
+            t0 = dt.datetime.fromisoformat(row["published"].replace("Z", "+00:00"))
+            d0 = (t0 - dt.timedelta(hours=8)).date()
+            q7 = {"ids": "channel==MINE", "startDate": d0.isoformat(), "endDate": (d0 + dt.timedelta(days=6)).isoformat(),
+                  "metrics": "views,averageViewPercentage", "filters": f"video=={row['id']}"}
+            _, a7 = Y._req("GET", "https://youtubeanalytics.googleapis.com/v2/reports?" + up.urlencode(q7), headers=H)
+            r7 = (a7.get("rows") or [[0, None]])[0]
+            row["first7"] = {"views": r7[0], "viewPercentage": r7[1], "from": q7["startDate"], "to": q7["endDate"],
+                             "final": dt.date.today() >= d0 + dt.timedelta(days=10)}
+            print(f"LISTENING {row['ep']} first7={row['first7']}")
         q2 = dict(q, dimensions="insightTrafficSourceType", metrics="views", sort="-views")
         q2.pop("maxResults")
         _, t_ = Y._req("GET", "https://youtubeanalytics.googleapis.com/v2/reports?" + up.urlencode(q2), headers=H)
