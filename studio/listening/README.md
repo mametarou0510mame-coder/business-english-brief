@@ -18,6 +18,12 @@ node render.js episodes/meeting-ears/build --out out.mp4       # needs playwrigh
 node thumb.js episodes/meeting-ears/thumb_a.html episodes/meeting-ears/thumb_a.jpg   # a, b, c = three candidates
 ```
 
+## Schedule
+
+Made on Thursdays, public on **Sundays 20:00 JST**, after the owner's yes to that video. A late yes moves it to the first 20:00 JST
+after it. #2 2027-01-03, #3 01-10, #4 01-17, compilation of #1–4 01-24, then one a week. Views: `stats/latest.json`, rows with kind
+`listening`; `first7` = first 7 days, settled once `final` is true.
+
 ## Publishing (only after the owner's yes to that video)
 
 `.github/workflows/listening-publish.yml` runs when `publish_request.json` is pushed to a `claude/**` branch or `main`.
@@ -25,7 +31,8 @@ node thumb.js episodes/meeting-ears/thumb_a.html episodes/meeting-ears/thumb_a.j
 1. `publish.md` holds the title and description (`## 題名`, `## 説明文`, with chapters).
 2. GitHub refuses files over 100 MB, so split the approved mp4: `split -b 45M -d out.mp4 media/<slug>/long.mp4.part`. Commit and push
    each part to the working branch.
-3. Commit `publish_request.json`: `{"slug", "thumb": "thumb_a.jpg", "sha256": "<of the whole mp4>", "tags": [...]}`, then push. The
-   video goes public at once. The workflow stops if the hash differs, and never uploads a slug that is in `published.json`.
+3. Commit `publish_request.json`: `{"slug", "thumb": "thumb_a.jpg", "sha256": "<of the whole mp4>", "tags": [...],
+   "publish_at": "2027-01-03T20:00:00+09:00"}`, then push. The video is uploaded private and YouTube makes it public at that time.
+   The workflow stops if the hash differs or `publish_at` is missing or less than 15 minutes ahead, and never uploads a slug that is in `published.json`.
 4. The run's annotations give the link. Then pull, delete `media/` and `publish_request.json`, and open a pull request. **Squash-merge**
    it, so the video parts never reach `main`.
