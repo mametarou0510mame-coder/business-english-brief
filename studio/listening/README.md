@@ -41,5 +41,6 @@ in English, every line should come back as written; in Japanese, the hook phrase
 3. Commit `publish_request.json`: `{"slug", "thumb": "thumb_a.jpg", "sha256": "<of the whole mp4>", "tags": [...],
    "publish_at": "2027-01-03T20:00:00+09:00"}`, then push. The video is uploaded private and YouTube makes it public at that time.
    The workflow stops if the hash differs or `publish_at` is missing or less than 15 minutes ahead, and never uploads a slug that is in `published.json`.
-4. The run's annotations give the link. Then pull, delete `media/` and `publish_request.json`, and open a pull request. **Squash-merge**
-   it, so the video parts never reach `main`.
+4. The run's annotations give the link. Then pull, delete `media/` and `publish_request.json`, and take the video parts out of the branch's
+   history before opening a pull request (`git reset --soft <last commit before the parts>`, one new commit, `git push --force-with-lease`; only
+   on your own branch with no pull request yet). Then any kind of merge keeps the parts out of `main`.
