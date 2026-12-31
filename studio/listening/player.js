@@ -21,12 +21,14 @@ function act(tl, t, v, mood) {
 function gallery(p, small) {
   const W = 880, H = 428; return FOUR.map((w, i) => tile(p, w, 68 + (i % 2) * (W + 24), 30 + (i >> 1) * (H + 22), W, H, "150 40 940 560"));
 }
+// a silent h is drawn pale
+const word = w => w.h ? `<span style="opacity:.32">${w.t[0]}</span>${w.t.slice(1)}` : w.t;
 // words of a line; mode: "strong" | "all"; v = voice clip for the running highlight
 function wordsHTML(line, mode, v, t) {
   let now = -1;
   if (v && v.words) v.words.forEach(([a], i) => { if (t - v.start >= a) now = i; });
   if (v && t > v.end + .1) now = -1;
-  return line.words.map((w, i) => `<span class="w ${w.s ? "s" : ""} ${mode === "strong" && !w.s ? "dot" : ""} ${i === now && !(mode === "strong" && !w.s) ? "now" : ""}">${w.t}</span>`).join("");
+  return line.words.map((w, i) => `<span class="w ${w.s ? "s" : ""} ${mode === "strong" && !w.s ? "dot" : ""} ${i === now && !(mode === "strong" && !w.s) ? "now" : ""}">${word(w)}</span>`).join("");
 }
 function fit(box, max) { const d = box.firstElementChild; d.style.transform = ""; const w = d.scrollWidth; d.style.transform = w > max ? `scale(${max / w})` : ""; }
 // one subtitle line, never two
@@ -45,19 +47,20 @@ const MAKE = {
             wv.style.display = e.subs ? "none" : "flex"; wave(wv, v, t);
       let cur = null; if (e.subs) for (const b of e.beats) if (t >= b.start - .12) cur = b;
       sub.style.display = cur ? "block" : "none";
-      if (cur) { const l = TL.lines[cur.line]; put(sub.children[0], l.words.map(w => w.s ? `<span style="color:var(--red)">${w.t}</span>` : `<span style="color:#77726A;font-weight:600">${w.t}</span>`).join(" ")); put(sub.children[1], l.jp); shrink(sub.children[0]); }
+      if (cur) { const l = TL.lines[cur.line]; put(sub.children[0], l.words.map(w => w.s ? `<span style="color:var(--red)">${w.t}</span>` : `<span style="color:#77726A;font-weight:600">${word(w)}</span>`).join(" ")); put(sub.children[1], l.jp); shrink(sub.children[0]); }
     };
   },
   hook(p) {
-    const full = w => tile(p, w, 0, 0, 1920, 1080, "0 0 1240 697"), G = full("grace"), H = full("haru"), g = gallery(p);
+    const full = w => tile(p, w, 0, 0, 1920, 1080, "0 0 1240 697"), G = full(TL.hook.who), H = full("haru"), g = gallery(p);
     for (const x of [G, H]) { x.n.style.borderRadius = 0; x.n.style.boxShadow = "none"; x.n.querySelector(".name").remove(); }
+    if (TL.hook.mishear) { const s = H.n.querySelector("svg"); s.querySelector("g").remove(); s.querySelector("rect").remove(); s.lastElementChild.remove(); H.n.style.background = "#FFD84D"; } // bright backdrop
     const paper = $(`<div style="position:absolute;inset:0;background:var(--paper)"></div>`, p), nina = tile(p, "host", 70, 700, 300, 300, "330 60 580 580"); nina.n.style.borderRadius = "50%";
     const ov = $(`<div style="position:absolute;inset:0"></div>`, p), cap = $(`<div style="position:absolute;white-space:nowrap;font-weight:900"></div>`, p), wv = $(`<div class="wave" style="top:900px;background:#fff;border-radius:99px;padding:0 60px;height:130px;box-shadow:0 10px 30px rgba(0,0,0,.2)"></div>`, p);
-    const show = (n, on) => n.style.display = on ? (n === wv ? "flex" : "block") : "none", W = TL.hook.words;
+    const show = (n, on) => n.style.display = on ? (n === wv ? "flex" : "block") : "none", W = TL.hook.words, mis = TL.hook.mishear || { text: "レタス?", art: "lettuce" }, join = TL.hook.join;
     const plate = (h, s, y, k, bg = "#fff", c = "var(--ink)") => `<div style="position:absolute;left:0;right:0;top:${y}px;text-align:center"><span style="display:inline-block;transform:scale(${(.7 + .3 * k).toFixed(3)});background:${bg};color:${c};font-size:${s}px;font-weight:900;line-height:1.25;padding:14px 54px 20px;border-radius:26px;box-shadow:0 14px 40px rgba(0,0,0,.22)">${h}</span></div>`;
     return (t, e) => {
       let b = e.beats[0]; for (const x of e.beats) if (t >= x.start) b = x;
-      const first = e.beats.find(x => x.show === b.show).start, u = t - first, v = voiceAt(t), s = b.show, k = back(u / .32), card = ["reveal", "squeeze", "again"].includes(s);
+      const first = e.beats.find(x => x.show === b.show).start, u = t - first, v = voiceAt(t), s = b.show === "mishear" ? "lettuce" : b.show, k = back(u / .32), card = ["reveal", "squeeze", "again"].includes(s);
       show(G.n, s === "test"); show(H.n, s === "lettuce"); g.forEach(x => show(x.n, s === "stakes")); show(paper, card || s === "plan"); show(nina.n, card || s === "plan"); show(wv, s === "test");
       if (s === "test") { act(G, t, v, "neutral"); wave(wv, v, t); G.n.firstChild.style.transform = `scale(${1 + .05 * u / 3})`; G.n.classList.remove("on"); }
       if (s === "lettuce") { H.draw(t, { mood: "worry", look: 1.2 }); H.n.classList.remove("on"); }
@@ -65,8 +68,15 @@ const MAKE = {
       if (card || s === "plan") act(nina, t, v && v.who === "host" ? v : null, "smile");
       let h = "";
       if (s === "test") h = plate(`この英語、<span style="color:var(--red)">聞き取れますか?</span>`, 104, 56, 1);
-      if (s === "lettuce") h = `<svg viewBox="0 0 1920 1080" style="position:absolute;inset:0"><g transform="translate(1440 330) scale(${k.toFixed(3)})"><ellipse rx="330" ry="235" fill="#fff"/><circle cx="-300" cy="200" r="38" fill="#fff"/><circle cx="-365" cy="258" r="21" fill="#fff"/><g transform="scale(2.05) rotate(${(Math.sin(t * 5) * 5).toFixed(1)})">${lettuce}</g></g></svg>` + `<div style="position:absolute;left:90px;top:250px;font-size:190px;font-weight:900;color:#fff;-webkit-text-stroke:26px #14161F;paint-order:stroke;transform:scale(${k.toFixed(3)}) rotate(-4deg)">レタス?</div>`;
-      if (card) {
+      if (s === "lettuce") h = `<svg viewBox="0 0 1920 1080" style="position:absolute;inset:0"><g transform="translate(1440 330) scale(${k.toFixed(3)})"><ellipse rx="330" ry="235" fill="#fff"/><circle cx="-300" cy="200" r="38" fill="#fff"/><circle cx="-365" cy="258" r="21" fill="#fff"/><g transform="scale(2.05) rotate(${(Math.sin(t * 5) * 5).toFixed(1)})">${mis.art === "cola" ? cola : lettuce}</g></g></svg>` + `<div style="position:absolute;left:60px;top:250px;font-size:180px;font-weight:900;color:#fff;-webkit-text-stroke:26px #14161F;paint-order:stroke;transform:scale(${k.toFixed(3)}) rotate(-4deg)">${mis.text}</div>`;
+      if (card && join) { // two words that melt into one: the h fades and the gap closes
+        const q = s === "reveal" ? 0 : s === "squeeze" ? out(u / .7) : 1, z = s === "squeeze" ? out((u - .7) / .6) : q; let now = -1; const lv = s === "again" && VO.filter(x => x.line === -1)[1];
+        if (lv && t >= lv.start && t < lv.end + .1) lv.words.forEach(([a], i) => { if (t - lv.start >= a) now = i; });
+        const n = s === "reveal" ? Math.floor(u / .11) : 99, S = 118 + 70 * q, bg = i => i === now ? "background:linear-gradient(transparent 60%,var(--yellow) 60%);" : "";
+        const span = (w, i) => { const j = join.includes(i); return `<span style="visibility:${i <= n ? "visible" : "hidden"};font-weight:900;letter-spacing:-.02em;font-size:${j ? S : 118 - 50 * q}px;color:${j ? "var(--red)" : q ? "#9A9388" : "var(--ink)"};${bg(i)}${i === join[1] ? `margin-left:${-30 * z}px` : ""}">${w.h ? `<span style="display:inline-block;overflow:hidden;vertical-align:bottom;opacity:${1 - .8 * q};width:${(.62 - .1 * z).toFixed(3)}em">${w.t[0]}</span>${w.t.slice(1)}` : w.t}</span>`; };
+        const row = (a, y) => `<div style="display:flex;justify-content:center;align-items:baseline;gap:30px;height:215px">${W.slice(a, y).map((w, i) => span(w, i + a)).join("")}</div>`;
+        h = `<div style="position:absolute;left:0;right:0;top:120px">${row(0, join[1] + 1)}${row(join[1] + 1, W.length)}</div>` + (q ? `<div style="position:absolute;left:0;right:0;top:572px;text-align:center;font-size:56px;font-weight:900;color:var(--ink);opacity:${z}">${TL.hook.note}</div>` : "");
+      } else if (card) {
         const q = s === "reveal" ? 0 : s === "squeeze" ? out(u / .6) : 1; let now = -1; const lv = s === "again" && VO.filter(x => x.line === -1)[1];
         if (lv && t >= lv.start && t < lv.end + .1) lv.words.forEach(([a], i) => { if (t - lv.start >= a) now = i; });
         const n = s === "reveal" ? Math.floor(u / .11) : 99;

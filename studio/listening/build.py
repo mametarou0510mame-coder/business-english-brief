@@ -13,8 +13,8 @@ _K = None
 
 
 def words_of(line):
-    """'*Hi, can you' -> [{'t': 'Hi,', 's': 1}, ...]"""
-    return [{"t": w.lstrip("*"), "s": int(w.startswith("*"))} for w in line.split()]
+    """'*Hi, tell ~her' -> [{'t': 'Hi,', 's': 1}, {'t': 'tell', 's': 0}, {'t': 'her', 's': 0, 'h': 1}]   * strong, ~ silent h"""
+    return [dict({"t": w.lstrip("*~"), "s": int(w.startswith("*"))}, **({"h": 1} if "~" in w else {})) for w in line.split()]
 
 
 def norm(w):
@@ -100,21 +100,21 @@ def main():
     ep = json.load(open(os.path.join(a.episode, "script.json"), encoding="utf-8"))
     out = os.path.join(a.episode, "build"); cache = os.path.join(out, "voices"); os.makedirs(cache, exist_ok=True)
     cast, L, F = ep["cast"], ep["lines"], ep["finale"]
-    plain = lambda l: l["en"].replace("*", "")
+    plain = lambda l: l["en"].replace("*", "").replace("~", "")
 
     def job(who, text, slow=False, ph=None):
         c = cast[who]
         return (text, c["voice"], c["lang"], round(c["speed"] * SLOW, 3) if slow else c["speed"], ph, a.models, cache)
     host = [x["en"] for x in ep["hook"]["beats"] if "en" in x] + [F["a"]["en"], F["b"]["en"]] + [x["en"] for x in F["out"]]
-    jobs = [job(l["who"], plain(l), s) for l in L for s in (False, True)] + [job("host", t) for t in host] + [job(ep["hook"]["line"]["who"], plain(ep["hook"]["line"]), ph=ep["hook"]["line"].get("ph"))]
+    jobs = [job(l["who"], plain(l), s, l.get("ph")) for l in L for s in (False, True)] + [job("host", t) for t in host] + [job(ep["hook"]["line"]["who"], plain(ep["hook"]["line"]), ph=ep["hook"]["line"].get("ph"))]
     with cf.ProcessPoolExecutor(4) as ex:
         paths = dict(zip([j[:5] for j in jobs], ex.map(synth, jobs)))
 
     def get(who, text, slow=False, ph=None):
         p = paths[job(who, text, slow, ph)[:5]]
         return sf.read(p + ".wav", dtype="float32")[0], json.load(open(p + ".json"))
-    nat = [get(l["who"], plain(l)) for l in L]
-    slow = [get(l["who"], plain(l), True) for l in L]
+    nat = [get(l["who"], plain(l), ph=l.get("ph")) for l in L]
+    slow = [get(l["who"], plain(l), True, l.get("ph")) for l in L]
 
     t, ev, voice, tracks = 0.0, [], [], []
 
@@ -139,7 +139,7 @@ def main():
         else:
             t = say("host", get("host", x["en"]), t + .05) + .28 + x.get("gap", 0)
         beats.append(dict(x, start=round(b0, 3), end=round(t, 3)))
-        if x["show"] == "lettuce":
+        if x["show"] in ("lettuce", "mishear"):
             tracks.append((b0, tone([523.3, 784], .4, .05)))
     t += .5
     add("hook", 0, t, beats=beats); s0 = next(x["start"] for x in beats if x["show"] == "stakes")
@@ -193,7 +193,7 @@ def main():
     for n, v in (("strong", S), ("weak", W)):
         v = np.array(v); print(n, len(v), "mean sec %.3f  rms %.3f" % tuple(v.mean(0)))
     ratio = round(float(np.mean([x[0] for x in S]) / np.mean([x[0] for x in W])), 1)
-    hook = dict(hl, en=plain(hl), words=words_of(hl["en"]))
+    hook = dict({k: v for k, v in H.items() if k not in ("line", "beats")}, **dict(hl, en=plain(hl), words=words_of(hl["en"])))
     json.dump(dict(hook=hook, total=round(t, 3), fps=FPS, ratio=ratio, cast=cast, scenes=ep["scenes"], lines=lines, events=ev, voice=voice),
               open(os.path.join(out, "timeline.json"), "w", encoding="utf-8"), ensure_ascii=False)
     open(os.path.join(out, "chapters.txt"), "w", encoding="utf-8").write("\n".join(f"{int(s) // 60}:{int(s) % 60:02d} {n}" for s, n in chapters))

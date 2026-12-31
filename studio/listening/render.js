@@ -1,5 +1,6 @@
 // node render.js <build dir> [--stills 1,2,3 | --out out.mp4] [--workers 4]   Frames are JPEGs piped to ffmpeg.
 const { chromium } = require("playwright"), { spawn, execFileSync } = require("child_process"), fs = require("fs"), path = require("path");
+if (!execFileSync("fc-match", ["Noto Sans CJK JP"]).toString().includes("Noto Sans CJK")) throw Error("install fonts-noto-cjk first: the Japanese text would fall back to another font");
 const dir = path.resolve(process.argv[2]), opt = k => { const i = process.argv.indexOf("--" + k); return i > 0 ? process.argv[i + 1] : null; };
 const tl = JSON.parse(fs.readFileSync(path.join(dir, "timeline.json"), "utf8"));
 async function open() {

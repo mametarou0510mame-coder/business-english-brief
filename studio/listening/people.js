@@ -98,6 +98,9 @@ function person(who, svg) {
   };
 }
 
+// a glass of cola with ice and a straw, about 190 x 200, centred on 0,0
+const cola = `<path d="M22-52L44-104l34-8" fill="none" stroke="#D9472B" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M-62-70H62L46 92q-2 10-12 10h-68q-10 0-12-10z" fill="#DDEBF2"/><path d="M-57-40H57L44 86q-1 8-9 8h-70q-8 0-9-8z" fill="#4A1E12"/><path d="M-57-40H57l-2 17q-14 10-28 0t-28 0-28 0-26 0z" fill="#E9C79B"/><g fill="#A9603C" stroke="#D9A07A" stroke-width="4"><rect x="-36" y="-14" width="32" height="32" rx="7" transform="rotate(-12 -20 2)"/><rect x="6" y="-4" width="32" height="32" rx="7" transform="rotate(14 22 12)"/></g><g fill="#C98A62"><circle cx="-18" cy="52" r="5"/><circle cx="10" cy="66" r="4"/><circle cx="24" cy="48" r="5"/><circle cx="-6" cy="78" r="4"/></g><path d="M-44-24l9 96" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/><path d="M-62-70H62L46 92q-2 10-12 10h-68q-10 0-12-10z" fill="none" stroke="#8FB0BF" stroke-width="6" stroke-linejoin="round"/>`;
+
 // a frilly lettuce, 200 x 180, centred on 0,0
 const lettuce = (() => { const fr = (r, n, a, c, dy) => { let d = ""; for (let i = 0; i <= n * 6; i++) { const th = i / (n * 6) * Math.PI * 2, q = r + Math.sin(th * n) * a; d += (i ? "L" : "M") + (Math.cos(th) * q * 1.1).toFixed(1) + " " + (Math.sin(th) * q * .92 + dy).toFixed(1); } return `<path d="${d}Z" fill="${c}"/>`; };
   return fr(86, 17, 7, "#4E9A3B", 4) + fr(74, 15, 7, "#6DB84A", 0) + fr(58, 13, 6, "#93D063", -4) + fr(41, 11, 5, "#B9E588", -7) + `<g fill="none" stroke="#DDF5B8" stroke-width="5" stroke-linecap="round"><path d="M0 74Q-4 20 0-22M-4 40Q-34 24-50-8M2 40Q34 22 50-10M-2 10Q-16-6-22-26M2 10Q16-6 22-26"/></g>`; })();
