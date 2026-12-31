@@ -1,0 +1,533 @@
+{
+ "title": "会議の英語耳",
+ "cast": {
+  "host": {
+   "name": "Nina",
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 0.96
+  },
+  "grace": {
+   "name": "Grace",
+   "role": "リーダー / New York",
+   "voice": "af_bella",
+   "lang": "en-us",
+   "speed": 1.08
+  },
+  "ben": {
+   "name": "Ben",
+   "role": "営業 / Chicago",
+   "voice": "am_michael",
+   "lang": "en-us",
+   "speed": 1.12
+  },
+  "emma": {
+   "name": "Emma",
+   "role": "経理 / London",
+   "voice": "bf_emma",
+   "lang": "en-gb",
+   "speed": 1.08
+  },
+  "haru": {
+   "name": "Haru",
+   "role": "開発 / Tokyo",
+   "voice": "am_puck",
+   "lang": "en-us",
+   "speed": 1.05
+  }
+ },
+ "hook": {
+  "mishear": {
+   "text": "コーラ?",
+   "art": "cola"
+  },
+  "join": [
+   2,
+   3
+  ],
+  "note": "h が消えて「コーラ」に",
+  "line": {
+   "who": "emma",
+   "en": "Could you *call ~her this *afternoon?",
+   "jp": "今日の午後、彼女に電話してもらえますか?",
+   "ph": "kʊd juː kˈɔːlə ðɪs ˌaftənˈuːn?"
+  },
+  "beats": [
+   {
+    "show": "test",
+    "play": "line"
+   },
+   {
+    "show": "mishear",
+    "en": "Did you hear \"cola\"?",
+    "jp": "「コーラ」って聞こえませんでしたか?",
+    "gap": 0.75
+   },
+   {
+    "show": "reveal",
+    "en": "It's \"call her\". Easy words, right?",
+    "jp": "正解は call her。「彼女に電話する」です。",
+    "gap": 0.5
+   },
+   {
+    "show": "squeeze",
+    "en": "In fast English, the H in \"her\" often disappears.",
+    "jp": "速い英語では、her の H がよく消えます。",
+    "gap": 0.4
+   },
+   {
+    "show": "squeeze",
+    "en": "So it sounds like one word. Listen again.",
+    "jp": "だから、1つの単語に聞こえます。もう一度どうぞ。",
+    "gap": 0.3
+   },
+   {
+    "show": "again",
+    "play": "line"
+   },
+   {
+    "show": "again",
+    "en": "Better, right?",
+    "jp": "さっきより、聞こえませんか?"
+   },
+   {
+    "show": "stakes",
+    "en": "Now try a real meeting.",
+    "jp": "では、会議になるとどうでしょう?"
+   },
+   {
+    "show": "stakes",
+    "play": [
+     22,
+     23
+    ]
+   },
+   {
+    "show": "plan",
+    "en": "We'll take it line by line. Then you'll hear it all, with no subtitles.",
+    "jp": "1文ずつ練習。最後は、会議をまるごと字幕なしで。",
+    "gap": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "title": "緊急の呼び出し",
+   "en": "An urgent call",
+   "level": 1,
+   "text": "大事なお客様、オリビアが怒っています。<br>ハルは、急な会議に呼ばれました。"
+  },
+  {
+   "title": "何が起きた?",
+   "en": "What went wrong",
+   "level": 2,
+   "text": "原因を知っているのは、担当のダニエル。<br>でも、本人が会議にいません。"
+  },
+  {
+   "title": "どうやって謝る?",
+   "en": "Winning her back",
+   "level": 3,
+   "text": "値引きか、メールか。<br>意見が割れたとき、ハルが口を開きます。"
+  },
+  {
+   "title": "だれが電話する?",
+   "en": "Making the call",
+   "level": 3,
+   "text": "だれが、いつ、何をするのか。<br>ハルに大事な役目が回ってきます。"
+  }
+ ],
+ "lines": [
+  {
+   "s": 0,
+   "who": "grace",
+   "mood": "neutral",
+   "en": "*Thanks for *joining on such *short *notice.",
+   "jp": "急な呼び出しなのに、集まってくれてありがとう。",
+   "ch": "ありがとう 参加してくれて / こんなに急な連絡で",
+   "key": "joining on",
+   "kana": "ジョイニンゴン"
+  },
+  {
+   "s": 0,
+   "who": "ben",
+   "mood": "worry",
+   "en": "No *worries. What's *going *on?",
+   "jp": "大丈夫です。何があったんですか?",
+   "ch": "大丈夫です / 何が起きているんですか",
+   "key": "going on",
+   "kana": "ゴウインゴン"
+  },
+  {
+   "s": 0,
+   "who": "grace",
+   "mood": "worry",
+   "en": "*Olivia *called me last *night, and she's *not *happy.",
+   "jp": "昨夜オリビアから電話がありました。怒っています。",
+   "ch": "オリビアが電話してきました 昨夜 / そして彼女は / 喜んでいません",
+   "key": "called me",
+   "kana": "コールドミ"
+  },
+  {
+   "s": 0,
+   "who": "emma",
+   "mood": "worry",
+   "en": "Oh *no. What did she *say?",
+   "jp": "それは大変。彼女は何と言っていましたか?",
+   "ch": "ああ それは大変 / 何を 彼女は言いましたか",
+   "key": "What did she",
+   "kana": "ウォッディッシ"
+  },
+  {
+   "s": 0,
+   "who": "grace",
+   "mood": "worry",
+   "en": "Her *dashboard was *down for *three *hours.",
+   "jp": "管理画面が3時間も止まっていたんです。",
+   "ch": "彼女の管理画面が / 止まっていました / 3時間",
+   "key": "down for",
+   "kana": "ダウンフォ"
+  },
+  {
+   "s": 0,
+   "who": "ben",
+   "mood": "worry",
+   "en": "Did *anybody *tell ~her *why?",
+   "jp": "だれか、彼女に理由を伝えましたか?",
+   "ch": "だれか / 彼女に伝えましたか / 理由を",
+   "key": "tell her",
+   "kana": "テラー",
+   "ph": "dˈɪd ˈɛnɪbˌɑːdi tˈɛlɚ wˈaɪ?"
+  },
+  {
+   "s": 0,
+   "who": "haru",
+   "mood": "worry",
+   "en": "I *don't *think so. I *only *heard about it *today.",
+   "jp": "伝えていないと思います。私も今日聞いたばかりで。",
+   "ch": "そうは思いません / 私もやっと / それを聞きました 今日",
+   "key": "heard about it",
+   "kana": "ハーダバウディッ",
+   "ph": "aɪ dˈoʊnt θˈɪŋk sˈoʊ. aɪ ˈoʊnli hˈɜːd ɐbˌaʊɾ ɪt tədˈeɪ."
+  },
+  {
+   "s": 0,
+   "who": "grace",
+   "mood": "neutral",
+   "en": "*That's the *problem. She had to *find *out by *herself.",
+   "jp": "そこが問題です。彼女は自分で気づくしかなかった。",
+   "ch": "それが問題です / 彼女は気づくしかなかった / 自分で",
+   "key": "find out by",
+   "kana": "ファインダウッバイ"
+  },
+  {
+   "s": 0,
+   "who": "haru",
+   "mood": "worry",
+   "en": "I'm *really *sorry. How can I *help?",
+   "jp": "本当にすみません。何をすればいいですか?",
+   "ch": "本当にすみません / どうやって / 手伝えますか",
+   "key": "can I",
+   "kana": "キャナイ"
+  },
+  {
+   "s": 1,
+   "who": "emma",
+   "mood": "neutral",
+   "en": "So *who was *looking *after the *system?",
+   "jp": "では、システムの担当はだれでしたか?",
+   "ch": "それで だれが / 担当していましたか / システムを",
+   "key": "looking after",
+   "kana": "ルッキンガフタ"
+  },
+  {
+   "s": 1,
+   "who": "haru",
+   "mood": "worry",
+   "en": "*Daniel was, but ~he's *off *today.",
+   "jp": "ダニエルです。でも、今日は休みなんです。",
+   "ch": "ダニエルでした / でも彼は休みです / 今日",
+   "key": "but he's",
+   "kana": "バディーズ",
+   "ph": "dˈænjəl wʌz, bəɾiz ˈɔf tədˈeɪ."
+  },
+  {
+   "s": 1,
+   "who": "ben",
+   "mood": "neutral",
+   "en": "Is ~he *back *tomorrow?",
+   "jp": "明日は戻ってきますか?",
+   "ch": "彼は戻っていますか / 明日",
+   "key": "Is he",
+   "kana": "イズィ",
+   "ph": "ɪzi bˈæk təmˈɑːɹoʊ?"
+  },
+  {
+   "s": 1,
+   "who": "haru",
+   "mood": "neutral",
+   "en": "*Yep. I'll *ask ~him for the *details *then.",
+   "jp": "はい。くわしいことは、そのとき彼に聞きます。",
+   "ch": "はい / 彼に聞きます 詳細を / そのとき",
+   "key": "ask him",
+   "kana": "アスキム",
+   "ph": "jˈɛp. aɪl ˈæskɪm fɚðə diːtˈeɪlz ðˈɛn."
+  },
+  {
+   "s": 1,
+   "who": "grace",
+   "mood": "neutral",
+   "en": "What do we *know so *far?",
+   "jp": "今のところ、何がわかっていますか?",
+   "ch": "何を / 私たちは知っていますか / ここまでで",
+   "key": "What do we",
+   "kana": "ワッドゥウィ"
+  },
+  {
+   "s": 1,
+   "who": "haru",
+   "mood": "worry",
+   "en": "*Daniel *updated the *server, and it *didn't *go as *planned.",
+   "jp": "ダニエルがサーバーを更新したら、予定どおりに進まなかったんです。",
+   "ch": "ダニエルは更新しました サーバーを / でもそれは / 予定どおりに進まなかった",
+   "key": "go as planned",
+   "kana": "ゴウアズプランド"
+  },
+  {
+   "s": 1,
+   "who": "emma",
+   "mood": "worry",
+   "en": "Did ~he *test it *first?",
+   "jp": "彼は先にテストをしましたか?",
+   "ch": "彼は / それをテストしましたか / 先に",
+   "key": "Did he",
+   "kana": "ディディ",
+   "ph": "dˈɪdi tˈɛst ɪt fˈɜːst?"
+  },
+  {
+   "s": 1,
+   "who": "haru",
+   "mood": "worry",
+   "en": "*Yes, but *not with *enough *data.",
+   "jp": "はい。でも、データの量が足りませんでした。",
+   "ch": "はい / でも十分ではない / データで",
+   "key": "with enough",
+   "kana": "ウィズィナフ"
+  },
+  {
+   "s": 1,
+   "who": "ben",
+   "mood": "worry",
+   "en": "So it could *happen *again?",
+   "jp": "では、また起きるかもしれない?",
+   "ch": "それでは / 起こりうる / もう一度",
+   "key": "happen again",
+   "kana": "ハプナゲン"
+  },
+  {
+   "s": 1,
+   "who": "haru",
+   "mood": "neutral",
+   "en": "*Not *anymore. We've *already *fixed it.",
+   "jp": "もう起きません。すでに直しました。",
+   "ch": "もうありません / すでに / 直しました",
+   "key": "fixed it",
+   "kana": "フィクスティッ"
+  },
+  {
+   "s": 2,
+   "who": "grace",
+   "mood": "neutral",
+   "en": "So, *how do we *win ~her *back?",
+   "jp": "では、どうすれば信頼を取り戻せますか?",
+   "ch": "それで どうやって / 取り戻しますか 彼女を",
+   "key": "win her back",
+   "kana": "ウィナバック",
+   "ph": "sˈoʊ, hˌaʊ dˈuː wiː wˈɪnɚ bˈæk?"
+  },
+  {
+   "s": 2,
+   "who": "ben",
+   "mood": "smile",
+   "en": "We could *give ~her a *discount.",
+   "jp": "値引きをするのはどうでしょう。",
+   "ch": "私たちはできます / 彼女にあげる / 値引きを",
+   "key": "give her a",
+   "kana": "ギヴァラ",
+   "ph": "wiː kʊd ɡˈɪvɚɹ ɐ dˈɪskaʊnt."
+  },
+  {
+   "s": 2,
+   "who": "emma",
+   "mood": "worry",
+   "en": "*Hold *on. That would *cost us a *fortune.",
+   "jp": "待ってください。ものすごい金額になります。",
+   "ch": "待って / それはかかります 私たちに / 大金が",
+   "key": "cost us a",
+   "kana": "コスタサ"
+  },
+  {
+   "s": 2,
+   "who": "ben",
+   "mood": "neutral",
+   "en": "Then *why don't we *send ~her an *email?",
+   "jp": "それなら、メールを送りませんか?",
+   "ch": "それなら どうでしょう / 彼女に送るのは / メールを",
+   "key": "send her an",
+   "kana": "センダラン",
+   "ph": "ðˈɛn wˌaɪ dˈoʊnt wiː sˈɛndɚɹ ən ˈiːmeɪl?"
+  },
+  {
+   "s": 2,
+   "who": "grace",
+   "mood": "worry",
+   "en": "An *email? I *don't think that's *enough.",
+   "jp": "メール? それでは足りないと思います。",
+   "ch": "メール? / 思いません / それで十分だとは",
+   "key": "that's enough",
+   "kana": "ダッツィナフ"
+  },
+  {
+   "s": 2,
+   "who": "emma",
+   "mood": "neutral",
+   "en": "Do we *even *know what she *wants?",
+   "jp": "そもそも、彼女が何を求めているか知っていますか?",
+   "ch": "私たちは そもそも知っていますか / 彼女が何をほしいか",
+   "key": "what she wants",
+   "kana": "ウォッシウォンツ"
+  },
+  {
+   "s": 2,
+   "who": "haru",
+   "mood": "worry",
+   "en": "*Sorry, but I *don't think it's about *money.",
+   "jp": "すみません、お金の話ではないと思うんです。",
+   "ch": "すみません でも / 思いません / お金のことだとは",
+   "key": "it's about",
+   "kana": "イッツァバウッ"
+  },
+  {
+   "s": 2,
+   "who": "ben",
+   "mood": "neutral",
+   "en": "So what *is it about?",
+   "jp": "では、何の話でしょう?",
+   "ch": "それでは / 何についてですか",
+   "key": "is it about",
+   "kana": "イズィダバウッ"
+  },
+  {
+   "s": 2,
+   "who": "haru",
+   "mood": "neutral",
+   "en": "I'm not *sure. *Why don't we just *ask ~her?",
+   "jp": "わかりません。本人に聞いてみませんか?",
+   "ch": "わかりません / どうでしょう ただ / 彼女に聞くのは",
+   "key": "ask her",
+   "kana": "アスカー",
+   "ph": "aɪm nˌɑːt ʃˈʊɹ. wˌaɪ dˈoʊnt wiː dʒˈʌst ˈæskɚ?"
+  },
+  {
+   "s": 2,
+   "who": "grace",
+   "mood": "smile",
+   "en": "You're *right. She *needs us to *listen.",
+   "jp": "そのとおり。彼女は話を聞いてほしいんです。",
+   "ch": "そのとおりです / 彼女は必要としています 私たちが / 聞くことを",
+   "key": "needs us to",
+   "kana": "ニーザストゥ"
+  },
+  {
+   "s": 3,
+   "who": "emma",
+   "mood": "smile",
+   "en": "*Haru, could you *call ~her this *afternoon?",
+   "jp": "ハル、今日の午後、彼女に電話してもらえますか?",
+   "ch": "ハル / 彼女に電話してもらえますか / 今日の午後",
+   "key": "call her",
+   "kana": "コーラ",
+   "ph": "hˈɑːɹuː, kʊd juː kˈɔːlə ðɪs ˌaftənˈuːn?"
+  },
+  {
+   "s": 3,
+   "who": "haru",
+   "mood": "worry",
+   "en": "*Me? *Okay, I'll *give it a *try.",
+   "jp": "私ですか? わかりました、やってみます。",
+   "ch": "私? / わかりました / 試してみます",
+   "key": "give it a try",
+   "kana": "ギヴィダトライ"
+  },
+  {
+   "s": 3,
+   "who": "ben",
+   "mood": "smile",
+   "en": "I'll *send you her *number *right *now.",
+   "jp": "今すぐ、彼女の番号を送ります。",
+   "ch": "あなたに送ります / 彼女の番号を / 今すぐ",
+   "key": "send you",
+   "kana": "センドユ"
+  },
+  {
+   "s": 3,
+   "who": "grace",
+   "mood": "smile",
+   "en": "Just *let ~her *talk *first, okay?",
+   "jp": "まずは彼女に話してもらってくださいね。",
+   "ch": "ただ / 彼女に話させてあげて / 最初に いいですか",
+   "key": "let her",
+   "kana": "レラー",
+   "ph": "dʒˈʌst lˈɛɾɚ tˈɔːk fˈɜːst, oʊkˈeɪ?"
+  },
+  {
+   "s": 3,
+   "who": "haru",
+   "mood": "smile",
+   "en": "*Got it. I'll *let you *know *how it *goes.",
+   "jp": "わかりました。どうなったか報告します。",
+   "ch": "わかりました / 知らせます / どう進むかを",
+   "key": "how it goes",
+   "kana": "ハウイッゴウズ"
+  },
+  {
+   "s": 3,
+   "who": "grace",
+   "mood": "smile",
+   "en": "*Perfect. Let's *talk *again *tomorrow at *ten.",
+   "jp": "完璧です。明日10時に、また話しましょう。",
+   "ch": "完璧です / また話しましょう / 明日10時に",
+   "key": "talk again",
+   "kana": "トーカゲン"
+  },
+  {
+   "s": 3,
+   "who": "ben",
+   "mood": "smile",
+   "en": "*Good *luck, *Haru. You've *got this.",
+   "jp": "がんばって、ハル。きっとできます。",
+   "ch": "幸運を ハル / あなたならできます",
+   "key": "got this",
+   "kana": "ガッディス"
+  }
+ ],
+ "finale": {
+  "a": {
+   "en": "Now, here is the whole meeting. No subtitles. Just follow the strong words.",
+   "jp": "では、会議をまるごと聞きます。字幕なし。強い音だけ追いかけてください。"
+  },
+  "b": {
+   "en": "One last time, with subtitles.",
+   "jp": "最後にもう一度。今度は字幕つきです。"
+  },
+  "out": [
+   {
+    "en": "How many of the thirty-six lines did you catch?",
+    "jp": "36問のうち、いくつ聞き取れましたか?"
+   },
+   {
+    "en": "Write your score in the comments, and come back tomorrow. You'll hear more.",
+    "jp": "点数をコメントに残して、明日もう一度。きっと、もっと聞こえます。"
+   }
+  ]
+ }
+}
