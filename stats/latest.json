@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T23:29:58.174868+00:00",
+ "at": "2027-01-02T00:52:19.044384+00:00",
  "youtube": [
   {
    "ep": "2026-10-25-amex-ai-cuts",
@@ -317,16 +317,16 @@
    "title": "「足りない部分を埋める」は英語で?fill a gapの使い方|セールスフォースがBraze買収【ビジネス英語ニュース #04】",
    "privacy": "public",
    "published": "2026-10-26T06:01:49Z",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "series": "決算と数字の英語",
    "analytics": {
     "video": "QAP4vVicOVA",
-    "views": 3,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 13,
-    "averageViewPercentage": 6.13,
+    "views": 4,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 52,
+    "averageViewPercentage": 24.09,
     "subscribersGained": 0
    }
   },
@@ -1158,10 +1158,10 @@
    "series": "決算と数字の英語",
    "analytics": {
     "video": "PB_7EGsuLno",
-    "views": 4,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 5,
-    "averageViewPercentage": 1.76,
+    "views": 7,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 4.77,
     "subscribersGained": 0
    }
   },
@@ -1358,17 +1358,17 @@
    "title": "「勢いを失う」は英語で?任天堂スイッチ2の販売が失速 #ビジネス英語 #shorts",
    "privacy": "public",
    "published": "2026-11-13T03:00:20Z",
-   "views": 246,
+   "views": 248,
    "likes": 0,
    "comments": 0,
    "series": "海外メディアが報じる日本",
    "style": "news",
    "analytics": {
     "video": "gn7FxAR03HY",
-    "views": 246,
+    "views": 247,
     "estimatedMinutesWatched": 12,
-    "averageViewDuration": 11,
-    "averageViewPercentage": 42.62,
+    "averageViewDuration": 10,
+    "averageViewPercentage": 41.76,
     "subscribersGained": 0
    }
   },
@@ -1961,7 +1961,7 @@
    "style": "quiz",
    "analytics": {
     "video": "x6EGAK_w40Y",
-    "views": 469,
+    "views": 472,
     "estimatedMinutesWatched": 34,
     "averageViewDuration": 14,
     "averageViewPercentage": 75.3,
@@ -2344,13 +2344,13 @@
    "title": "「誰かがやる」は英語で?somebody else willの使い方|ナデラCEOのAI予言【ビジネス英語ニュース #45】",
    "privacy": "public",
    "published": "2026-11-25T22:00:32Z",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "series": "経営者の一言を読む",
    "analytics": {
     "video": "M8ykwE5XTkE",
-    "views": 1,
+    "views": 2,
     "estimatedMinutesWatched": 0,
     "averageViewDuration": 0,
     "averageViewPercentage": 0,
@@ -3552,39 +3552,39 @@
   }
  ],
  "channel": {
-  "viewCount": "15740",
-  "subscriberCount": "23",
+  "viewCount": "15911",
+  "subscriberCount": "24",
   "hiddenSubscriberCount": false,
-  "videoCount": "192"
+  "videoCount": "194"
  },
  "traffic": [
   [
    "SHORTS",
-   14573
+   14939
   ],
   [
    "YT_SEARCH",
-   484
+   503
   ],
   [
    "YT_OTHER_PAGE",
-   273
+   278
   ],
   [
    "YT_CHANNEL",
-   135
+   137
   ],
   [
    "RELATED_VIDEO",
    20
   ],
   [
-   "PLAYLIST",
-   10
+   "SUBSCRIBER",
+   11
   ],
   [
-   "SUBSCRIBER",
-   8
+   "PLAYLIST",
+   10
   ],
   [
    "NO_LINK_OTHER",
@@ -3592,12 +3592,12 @@
   ],
   [
    "EXT_URL",
-   5
+   6
   ]
  ],
  "ig_account": {
   "id": "17841415781522836",
-  "followers_count": 179,
-  "media_count": 191
+  "followers_count": 181,
+  "media_count": 193
  }
 }
